@@ -4,6 +4,7 @@ const NAV = [
   { label: 'About', href: '#about' },
   { label: 'Academics', href: '#academics' },
   { label: 'Life at BKG', href: '#life' },
+  { label: 'Achievements', href: '#achievements' },
   { label: 'Campus', href: '#campus' },
   { label: 'Happenings', href: '#happenings' },
   { label: 'Parents', href: '#parents' },

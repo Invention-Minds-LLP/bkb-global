@@ -5,14 +5,15 @@
 <main>
   <!-- Hero -->
   <section class="hero" aria-labelledby="hero-title">
-    <img class="hero-bg" src="images/bkg/science-lab.jpg" width="1536" height="1025" alt="" fetchpriority="high" />
+    <img class="hero-bg" src="images/bkg/campus-front.jpg" width="2400" height="1600" alt="" fetchpriority="high" />
     <div class="hero-shade" aria-hidden="true"></div>
     <app-particles [density]="1.5" [opacity]="0.75" />
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <h1 id="hero-title">Where the <em>learning</em> begins</h1>
-        <p class="hero-lede">A CBSE day and residential school for boys and girls in Sandur, Karnataka, offering truly
-          international standards within the CBSE curriculum, from Pre-KG to Class X.</p>
+        <p class="hero-kicker">BKG Global School · Sandur</p>
+        <h1 id="hero-title">Where global education <em>shapes future leaders</em></h1>
+        <p class="hero-lede">Empowering young minds with world-class learning, innovation and values to thrive in a
+          global future. A CBSE day and residential school for boys and girls, from Pre-KG to Class X.</p>
         <div class="hero-actions">
           <a class="btn btn-gold" href="#enquiry">
             Book a campus visit
@@ -30,15 +31,18 @@
     </div>
   </section>
 
-  <!-- Admissions strip -->
-  <div class="strip">
-    <div class="wrap strip-row">
-      <p><strong>Admissions open for academic year 2026–27</strong><span class="dot" aria-hidden="true"></span>Pre-KG to Class IX</p>
-      <a href="#admissions">See the admission process
-        <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
-    </div>
-  </div>
+  <!-- Marquee ticker -->
+  <a class="ticker" href="#admissions" aria-label="Admissions open for 2026–27. See the admission process">
+    <span class="ticker-belt" aria-hidden="true">
+      @for (copy of [0, 1]; track copy) {
+        @for (t of ticker; track t) {
+          <span class="ticker-item">{{ t }}</span><span class="ticker-star">✦</span>
+        }
+      }
+    </span>
+  </a>
+
+  <app-welcome-section />
 
   <app-why-bkg-section />
 
@@ -80,8 +84,14 @@
         <div class="founder">
           <img src="images/bkg/founder.jpg" width="350" height="450" loading="lazy"
             alt="Sri B. Kumara Gouda, founder of the BKG Group" />
-          <p><strong>Sri B. Kumara Gouda</strong> (1924–2009), Founder, BKG Group.<br />
-            <em>“The best teachers of humanity are the lives of great men.” Walking in your footsteps.</em></p>
+          <div>
+            <p class="founder-label">Founder’s philosophy</p>
+            <p class="founder-quote">“The best teachers of humanity are the lives of great men.”</p>
+            <p>“Our vision is to create an institution where every child is empowered to reach their full potential,
+              combining traditional values with modern innovation to prepare our students for the challenges of the
+              21st century.”</p>
+            <p class="founder-name"><strong>Sri B. Kumara Gouda</strong> (1924–2009), Founder, BKG Group</p>
+          </div>
         </div>
       </div>
     </div>
@@ -109,11 +119,16 @@
 
   <app-smile-section />
   <app-quality-wheel-section />
+  <app-awards-section />
+  <app-achievers-section />
 
   <app-life-section />
+  <app-moments-section />
   <app-campus-section />
   <app-happenings-section />
+  <app-pu-college-section />
   <app-admissions-section [stages]="stages" />
+  <app-faq-section />
   <app-parents-section />
 </main>
 

@@ -5,15 +5,30 @@ import { RevealDirective } from '../../../shared/reveal.directive';
 /* BKG-SMILE: the five fundamental principles of the school's curriculum (Curriculum page). */
 const SMILE = [
   { letter: 'S', title: 'Spiritual resilience', text: 'Yoga, meditation, Saraswati Vandana and the chanting of slokas bring calm and focus to the day.',
-    detail: 'Aksharabhyasa, Agnihotram, pranayama, meditation with instrumental music' },
+    detail: 'Aksharabhyasa, Agnihotram, pranayama, meditation with instrumental music',
+    photos: [['smile-havan.jpg', 'Students in blazers seated with folded hands around the havan fire'],
+      ['smile-meditation.jpg', 'Students meditating cross-legged on the lawn under the trees'],
+      ['smile-puja.jpg', 'Children and parents gathered around a priest during a puja']] },
   { letter: 'M', title: 'Mental intelligence', text: 'Questioning, enquiry and independent thinking, with a scientific, solution-oriented outlook.',
-    detail: 'Seminars, debates, quizzes, research, self and peer assessment' },
+    detail: 'Seminars, debates, quizzes, research, self and peer assessment',
+    photos: [['smile-telescope.jpg', 'A student looking through a large telescope during a night sky session'],
+      ['smile-microscope.jpg', 'A student studying a slide under a microscope'],
+      ['computer-lab.jpg', 'Students with headsets working at computers in the computer lab']] },
   { letter: 'I', title: 'Infrastructure & facilities', text: 'Smart classrooms, science and English language labs, and a 4.5-acre playing area.',
-    detail: '17-acre campus, swimming pool, basketball and tennis courts' },
+    detail: '17-acre campus, swimming pool, basketball and tennis courts',
+    photos: [['campus-front.jpg', 'Aerial view of the BKG main building and the circular garden in front'],
+      ['campus-building.jpg', 'The four-storey BKG academic block under a blue sky'],
+      ['football.jpg', 'Students playing football on the ground in front of the school building']] },
   { letter: 'L', title: 'Laboratory-based teaching', text: 'Experiments, models, research and exploration: children learn by doing.',
-    detail: 'Montessori lab, science hub, model making, field visits' },
+    detail: 'Montessori lab, science hub, model making, field visits',
+    photos: [['science-lab.jpg', 'Students carrying out an experiment in the science lab'],
+      ['smile-montessori.jpg', 'A young child working with a Montessori map puzzle'],
+      ['smile-chem-lab.jpg', 'Senior students in lab coats at the chemistry benches']] },
   { letter: 'E', title: 'Emotional intelligence', text: 'Visual and performing arts, life skills and pastoral care for confident, happy children.',
-    detail: 'Arts, drama, puppetry, counselling, life-skill studio' },
+    detail: 'Arts, drama, puppetry, counselling, life-skill studio',
+    photos: [['moment-dance.jpg', 'Students in classical dance costume posed on a red stage'],
+      ['smile-kids-activity.jpg', 'Pre-primary children sorting vegetables into baskets during an activity'],
+      ['art-painting.jpg', 'A young student painting a large multicoloured umbrella']] },
 ];
 
 @Component({
@@ -46,6 +61,19 @@ const SMILE = [
             </li>
           }
         </ul>
+
+        <div class="photos" aria-live="polite">
+          @for (p of smile; track p.letter; let i = $index) {
+            <div class="set" [class.on]="i === active()" [attr.aria-hidden]="i === active() ? null : 'true'">
+              @for (ph of p.photos; track ph[0]; let j = $index) {
+                <figure [class]="'ph ph' + j">
+                  <img [src]="'images/bkg/' + ph[0]" [alt]="i === active() ? ph[1] : ''" loading="lazy" />
+                </figure>
+              }
+              <p class="set-label"><span>{{ p.letter }}</span>{{ p.title }}</p>
+            </div>
+          }
+        </div>
       </div>
     </section>
   `,

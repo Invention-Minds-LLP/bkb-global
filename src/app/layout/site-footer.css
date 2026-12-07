@@ -114,3 +114,8 @@ address {
     grid-template-columns: 1fr;
   }
 }
+
+.credit strong {
+  color: var(--gold);
+  font-weight: 700;
+}

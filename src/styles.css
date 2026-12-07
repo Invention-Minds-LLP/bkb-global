@@ -17,8 +17,8 @@
   --on-navy: #ffffff;
   --on-navy-soft: #c9d2e8;
 
-  --font-serif: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif;
-  --font-sans: 'Figtree Variable', 'Figtree', system-ui, sans-serif;
+  --font-serif: 'Times New Roman', Times, 'Liberation Serif', serif;
+  --font-sans: 'Times New Roman', Times, 'Liberation Serif', serif;
 
   --radius: 6px;
   --radius-l: 12px;

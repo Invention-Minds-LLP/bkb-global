@@ -169,3 +169,103 @@
     background-position: 30% 0;
   }
 }
+
+/* Photo collage for the spotlit principle: three photos per letter, crossfading as the spotlight moves */
+.photos {
+  display: grid;
+  margin-top: var(--space-5);
+}
+.set {
+  grid-area: 1 / 1;
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 16px;
+  height: clamp(300px, 34vw, 440px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 700ms var(--ease-out), visibility 0s 700ms;
+}
+.set.on {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 700ms var(--ease-out);
+}
+.ph {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-l);
+  background: #101f47;
+  box-shadow: 0 20px 40px rgb(0 0 0 / 0.3);
+  transform: translateY(24px) scale(0.97);
+  transition: transform 900ms var(--ease-out);
+}
+.set.on .ph {
+  transform: none;
+}
+.set.on .ph1 {
+  transition-delay: 120ms;
+}
+.set.on .ph2 {
+  transition-delay: 240ms;
+}
+.ph img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 6s linear;
+}
+.set.on .ph img {
+  transform: scale(1.06);
+}
+.ph0 {
+  grid-row: 1 / span 2;
+}
+.ph1 {
+  grid-column: 2 / span 2;
+}
+.ph2 {
+  grid-column: 2 / span 2;
+}
+.set-label {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 18px 6px 6px;
+  border-radius: 999px;
+  background: rgb(11 24 56 / 0.82);
+  color: var(--white);
+  font-family: var(--font-serif);
+  font-size: 18px;
+}
+.set {
+  position: relative;
+}
+.set-label span {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--navy-deep);
+  font-weight: 700;
+}
+@media (max-width: 760px) {
+  .set {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1.4fr 1fr;
+    height: 420px;
+  }
+  .ph0 {
+    grid-row: auto;
+    grid-column: 1 / -1;
+  }
+  .ph1,
+  .ph2 {
+    grid-column: auto;
+  }
+}
