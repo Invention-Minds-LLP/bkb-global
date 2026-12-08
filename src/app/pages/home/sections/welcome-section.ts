@@ -9,8 +9,8 @@ import { RevealDirective } from '../../../shared/reveal.directive';
     <section class="welcome" id="welcome" aria-labelledby="welcome-title">
       <div class="wrap grid">
         <figure class="media" appReveal revealFrom="left">
-          <img src="images/bkg/campus-girls-hostel.jpg" width="1600" height="1200" loading="lazy"
-            alt="The girls’ residential block at BKG Global School, white and red brick among flowering trees" />
+          <img src="images/bkg/campus-front.jpg" width="2400" height="1600" loading="lazy"
+            alt="The BKG Global School main building with its circular garden and tiled forecourt" />
           <figcaption class="seal">
             <span class="k">CBSE</span>
             <span class="v">Affiliation No. 830975</span>
