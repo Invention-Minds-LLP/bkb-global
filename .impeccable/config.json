@@ -75,6 +75,12 @@
         ],
         "createdAt": "2026-11-04T06:58:07.052Z",
         "reason": "Claude: decorative aria-hidden S-M-I-L-E letters rendered as an animated crest-gold metal shimmer; part of the SMILE animation the user asked to make more attractive"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "times new roman",
+        "createdAt": "2026-12-08T10:41:49.701Z",
+        "reason": "user confirmed: user asked for Times New Roman on all headings h1-h6 (2026-12-08)"
       }
     ]
   }

@@ -24,8 +24,8 @@ const FAQ = [
     <section class="faq" id="faq" aria-labelledby="faq-title">
       <div class="wrap grid">
         <figure class="photo" appReveal revealFrom="left">
-          <img src="images/bkg/campus-sunset.jpg" width="1536" height="1220" loading="lazy"
-            alt="The BKG Global School building at sunset, seen across the lawn" />
+          <img src="images/bkg/campus-boys-hostel.jpg" width="1400" height="1371" loading="lazy"
+            alt="The boys’ residential block at BKG Global School, red brick with a white columned portico" />
           <figcaption>
             <span class="big">Still have a question?</span>
             <a href="tel:+918395260477">Call 08395-260477</a>

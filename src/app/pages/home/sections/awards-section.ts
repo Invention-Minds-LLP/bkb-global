@@ -8,7 +8,7 @@ interface Award {
   by: string;
 }
 
-/* Certificates and awards shown in the client's Figma design ("Our Achievements and Awards", 20 certificates). */
+/* Certificates and awards shown in the client's Figma design ("Our Achievements and Awards"); BKG PU College certificates excluded, school only. */
 const AWARDS: Award[] = [
   { src: 'award-05.jpg', title: 'India No. 5, Campus Architecture & Design', by: 'EducationWorld Grand Jury Rankings 2019–20' },
   { src: 'award-06.jpg', title: 'Karnataka No. 7, Day-cum-Boarding Schools', by: 'EducationWorld India School Rankings 2019–20' },
@@ -28,8 +28,6 @@ const AWARDS: Award[] = [
   { src: 'award-11.jpg', title: 'Participation in Oxford Quality', by: 'Oxford University Press, 2026–27' },
   { src: 'award-16.jpg', title: 'Users’ Choice 2026, BKG Global School', by: 'Justdial' },
   { src: 'award-12.jpg', title: 'Trusted Business, BKG Global School', by: 'Justdial' },
-  { src: 'award-20.jpg', title: 'Users’ Choice 2026, BKG PU College', by: 'Justdial' },
-  { src: 'award-08.jpg', title: 'Trusted Business, BKG PU College', by: 'Justdial' },
 ];
 
 /* The four headline rankings, set large. */
@@ -55,7 +53,7 @@ const PREVIEW = 10;
             <h2 class="section-title light" id="awards-title" appReveal="80" revealFrom="left">Recognised for excellence, year after year</h2>
           </div>
           <p class="section-lede light" appReveal="160" revealFrom="right">National rankings, olympiad honours and
-            quality partnerships: twenty recognitions earned by our students, teachers and campus.</p>
+            quality partnerships: eighteen recognitions earned by our students, teachers and campus.</p>
         </div>
 
         <ol class="highlights" aria-label="Headline rankings">

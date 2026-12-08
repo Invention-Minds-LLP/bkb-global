@@ -71,10 +71,14 @@ blockquote {
   margin: 0;
 }
 
+/* All heading levels are always Times New Roman. */
 h1,
 h2,
-h3 {
-  font-family: var(--font-serif);
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Times New Roman', Times, 'Liberation Serif', serif;
   font-weight: 600;
   line-height: 1.12;
   letter-spacing: -0.01em;

@@ -238,9 +238,15 @@
 .chairman-photo img {
   position: relative;
   width: 100%;
+  height: auto;
   aspect-ratio: 3 / 4;
   object-fit: cover;
+  object-position: bottom;
   border-radius: var(--radius-l);
+  /* The portrait is a transparent cutout: a soft studio light on navy sits behind it. */
+  background:
+    radial-gradient(70% 55% at 50% 32%, rgb(201 162 76 / 0.38) 0%, transparent 70%),
+    linear-gradient(180deg, #e9edf6 0%, #c9d2e8 55%, var(--navy) 100%);
 }
 .chairman-words blockquote {
   margin-top: var(--space-4);
