@@ -1,8 +1,4 @@
-<a class="skip" href="#enquiry">Skip to admission enquiry</a>
-
-<app-site-header />
-
-<main>
+<div class="home">
   <!-- Hero -->
   <section class="hero" aria-labelledby="hero-title">
     <img class="hero-bg" src="images/bkg/campus-front.jpg" width="2400" height="1600" alt="" fetchpriority="high" />
@@ -79,7 +75,7 @@
             <span class="role">Chairman &amp; Managing Trustee</span>
           </footer>
         </blockquote>
-        <a class="btn btn-outline" href="https://bkgglobalschool.com/chairmans-message/">Read the full message</a>
+        <a class="btn btn-outline" routerLink="/about/chairman">Read the full message</a>
 
         <div class="founder">
           <img src="images/bkg/founder.jpg" width="350" height="450" loading="lazy"
@@ -90,7 +86,10 @@
             <p>“Our vision is to create an institution where every child is empowered to reach their full potential,
               combining traditional values with modern innovation to prepare our students for the challenges of the
               21st century.”</p>
-            <p class="founder-name"><strong>Sri B. Kumara Gouda</strong> (1924–2009), Founder, BKG Group</p>
+            <p class="founder-name">
+              <span class="name">Sri B. Kumara Gouda <small>(1924–2009)</small></span>
+              <span class="role">Founder, BKG Group</span>
+            </p>
           </div>
         </div>
       </div>
@@ -130,6 +129,4 @@
   <app-admissions-section [stages]="stages" />
   <app-faq-section />
   <app-parents-section />
-</main>
-
-<app-site-footer />
+</div>

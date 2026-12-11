@@ -27,14 +27,14 @@
       <nav aria-labelledby="footer-about" appReveal="240">
         <h2 class="col-title" id="footer-about">About BKG</h2>
         <ul class="plain links">
-          @for (link of quickLinks; track link.href) { <li><a [href]="link.href">{{ link.label }}</a></li> }
+          @for (link of quickLinks; track link.link) { <li><a [routerLink]="link.link">{{ link.label }}</a></li> }
         </ul>
       </nav>
 
       <nav aria-labelledby="footer-admissions" appReveal="360" revealFrom="right">
         <h2 class="col-title" id="footer-admissions">Admissions</h2>
         <ul class="plain links">
-          @for (link of admissionLinks; track link.href) { <li><a [href]="link.href">{{ link.label }}</a></li> }
+          @for (link of admissionLinks; track link.link) { <li><a [routerLink]="link.link">{{ link.label }}</a></li> }
         </ul>
       </nav>
     </div>
@@ -48,8 +48,8 @@
         <h2 id="notice-title">Pay the school directly, and only the school</h2>
         <p>The application fee is paid online only. School fees are paid at the accounts office (9:00 am – 4:00 pm) or into
           the “BKG Global School” bank account; hostel fees and caution deposit into the “BKG Foundation” account, as listed
-          on the fee structure page. The school does not collect fees through agents or other websites. If in doubt, call
-          08395-260477 before you pay.</p>
+          on the <a routerLink="/admissions/fees">fee structure page</a>. The school does not collect fees through agents
+          or other websites. If in doubt, call 08395-260477 before you pay.</p>
       </div>
     </section>
 

@@ -1,15 +1,30 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
   <head>
     <meta charset="utf-8" />
     <title>BKG Global School | CBSE Day & Residential School in Sandur, Karnataka</title>
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="BKG Global School is a CBSE day and residential school for boys and girls in Sandur, Karnataka, from Pre-KG to Class X. Admissions open for 2026–27." />
-    <meta name="theme-color" content="#1e3a8a" />
-    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <meta name="theme-color" content="#13285e" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BKG Global School" />
+    <meta property="og:image" content="https://bkgglobalschool.com/images/bkg/campus-front.jpg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="images/bkg/logos/bkg-crest-favicon-32.png" />
+    <link rel="apple-touch-icon" href="images/bkg/logos/bkg-crest-icon-180.png" />
   </head>
   <body>
     <app-root></app-root>
+
+    <!-- Netlify Forms detects forms from this static HTML at deploy time. The live forms are
+         rendered by Angular and post the same names and fields; these copies are never shown. -->
+    <form name="admission-enquiry" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="stage" /><input type="text" name="time" /><input type="text" name="name" />
+      <input type="text" name="contact" /><input type="text" name="page" /><input type="text" name="bot-field" />
+    </form>
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" /><input type="tel" name="mobile" /><input type="email" name="email" />
+      <input type="text" name="subject" /><textarea name="message"></textarea><input type="text" name="bot-field" />
+    </form>
   </body>
 </html>

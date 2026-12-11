@@ -304,8 +304,15 @@
   line-height: 1.3;
   color: var(--navy-deep);
 }
+/* Same name-over-role layout as the chairman's signature. */
 .founder-name {
-  margin-top: 8px;
+  display: grid;
+  margin-top: 12px;
+}
+.founder-name small {
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--ink-soft);
 }
 .founder img {
   flex: none;

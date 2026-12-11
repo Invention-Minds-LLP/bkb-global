@@ -1,29 +1,29 @@
 import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { Particles } from '../shared/particles';
 import { RevealDirective } from '../shared/reveal.directive';
 
-const OLD_SITE = 'https://bkgglobalschool.com';
-
 const QUICK_LINKS = [
-  { label: 'Chairman’s message', href: `${OLD_SITE}/chairmans-message/` },
-  { label: 'Leadership', href: `${OLD_SITE}/leadership/` },
-  { label: 'Mission & vision', href: `${OLD_SITE}/our-mission-vision/` },
-  { label: 'Curriculum', href: `${OLD_SITE}/curriculum/` },
-  { label: 'Life at BKG', href: `${OLD_SITE}/life-bkg/` },
-  { label: 'BKG Happenings', href: `${OLD_SITE}/bkg_happenings/` },
+  { label: 'About BKG', link: '/about' },
+  { label: 'Chairman’s message', link: '/about/chairman' },
+  { label: 'Leadership', link: '/about/leadership' },
+  { label: 'Campus & Sandur', link: '/about/campus' },
+  { label: 'Curriculum & BKG-SMILE', link: '/academics/curriculum' },
+  { label: 'Residential life', link: '/boarding' },
 ];
 
 const ADMISSION_LINKS = [
-  { label: 'Admission procedure', href: `${OLD_SITE}/admissions/` },
-  { label: 'Fee structure', href: `${OLD_SITE}/fees-structure/` },
-  { label: 'Front office', href: `${OLD_SITE}/front-office/` },
-  { label: 'Mandatory public disclosure', href: `${OLD_SITE}/mandatory-public-disclosure/` },
-  { label: 'Blog', href: `${OLD_SITE}/blog/` },
+  { label: 'Admission process', link: '/admissions' },
+  { label: 'Apply online', link: '/admissions/apply' },
+  { label: 'Fee structure', link: '/admissions/fees' },
+  { label: 'Admission FAQ', link: '/admissions/faq' },
+  { label: 'Contact & directions', link: '/contact' },
+  { label: 'Mandatory public disclosure', link: '/mandatory-public-disclosure' },
 ];
 
 @Component({
   selector: 'app-site-footer',
-  imports: [Particles, RevealDirective],
+  imports: [Particles, RevealDirective, RouterLink],
   templateUrl: './site-footer.html',
   styleUrl: './site-footer.css',
 })

@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { RevealDirective } from '../../../shared/reveal.directive';
 
 /* Residential and safety facts from the school's Life @ BKG page. */
@@ -13,7 +14,7 @@ const CARE = [
 
 @Component({
   selector: 'app-life-section',
-  imports: [RevealDirective],
+  imports: [RevealDirective, RouterLink],
   template: `
     <section class="life" id="life" aria-labelledby="life-title">
       <div class="wrap">
@@ -48,7 +49,7 @@ const CARE = [
                 </li>
               }
             </ul>
-            <a class="more" href="https://bkgglobalschool.com/life-bkg/">More about residential life</a>
+            <a class="more" routerLink="/boarding">More about residential life</a>
           </div>
         </div>
       </div>

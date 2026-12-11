@@ -5,6 +5,235 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# Old WordPress addresses move permanently to their new pages (keeps search rankings and bookmarks).
+[[redirects]]
+  from = "/chairmans-message"
+  to = "/about/chairman"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/chairmans-message/"
+  to = "/about/chairman"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/leadership"
+  to = "/about/leadership"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/leadership/"
+  to = "/about/leadership"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/our-mission-vision"
+  to = "/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/our-mission-vision/"
+  to = "/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/why-bkg"
+  to = "/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/why-bkg/"
+  to = "/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/campus"
+  to = "/about/campus"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/campus/"
+  to = "/about/campus"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/vr-tour"
+  to = "/about/virtual-tour"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/vr-tour/"
+  to = "/about/virtual-tour"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/curriculum"
+  to = "/academics/curriculum"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/curriculum/"
+  to = "/academics/curriculum"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/foundation"
+  to = "/academics/early-years"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/foundation/"
+  to = "/academics/early-years"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/early-year"
+  to = "/academics/primary"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/early-year/"
+  to = "/academics/primary"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/middle-year"
+  to = "/academics/middle-high"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/middle-year/"
+  to = "/academics/middle-high"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/kkare"
+  to = "/academics/kkare"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/kkare/"
+  to = "/academics/kkare"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/life-bkg"
+  to = "/boarding"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/life-bkg/"
+  to = "/boarding"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/front-office"
+  to = "/admissions"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/front-office/"
+  to = "/admissions"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/apply-now"
+  to = "/admissions/apply"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/apply-now/"
+  to = "/admissions/apply"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fees-structure"
+  to = "/admissions/fees"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fees-structure/"
+  to = "/admissions/fees"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fee-structure"
+  to = "/admissions/fees"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fee-structure/"
+  to = "/admissions/fees"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact-us"
+  to = "/contact"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact-us/"
+  to = "/contact"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/student-life"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/student-life/"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mandatory-public-disclosure-2"
+  to = "/mandatory-public-disclosure"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mandatory-public-disclosure-2/"
+  to = "/mandatory-public-disclosure"
+  status = 301
+  force = true
+
 # Single-page app: let Angular's router handle every path.
 [[redirects]]
   from = "/*"
@@ -16,7 +245,7 @@
   [headers.values]
     # Only this site's own files may run or load. Angular adds component styles at runtime,
     # so inline styles are allowed; inline scripts are not (inlineCritical is off in angular.json).
-    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; object-src 'none'; frame-src https://www.youtube-nocookie.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
     # Browsers must always use HTTPS for this domain (two years). Submit to hstspreload.org once the custom domain is final.
     Strict-Transport-Security = "max-age=63072000; includeSubDomains; preload"
     X-Frame-Options = "DENY"
@@ -46,3 +275,8 @@
   for = "/images/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/docs/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"

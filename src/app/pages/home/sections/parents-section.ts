@@ -1,25 +1,18 @@
 import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { RevealDirective } from '../../../shared/reveal.directive';
-
-const OLD_SITE = 'https://bkgglobalschool.com';
-
-/* School timings from the Contact page; accounts office hours from the Fees page. */
-const TIMINGS = [
-  { who: 'Pre-primary (Pre-KG, LKG, UKG)', when: 'Monday to Friday, 8:30 am – 12:30 pm', note: 'All Saturdays off' },
-  { who: 'Class 1 onwards', when: 'Monday to Friday, 8:30 am – 3:30 pm · Saturday, 8:30 am – 12:30 pm', note: 'Second Saturdays off' },
-  { who: 'Accounts office (fee payment)', when: 'Every working day, 9:00 am – 4:00 pm', note: '' },
-];
+import { TIMINGS } from '../../../shared/school-data';
 
 const LINKS = [
-  { label: 'Fee structure', href: `${OLD_SITE}/fees-structure/` },
-  { label: 'Front office', href: `${OLD_SITE}/front-office/` },
-  { label: 'BKG Happenings', href: `${OLD_SITE}/bkg_happenings/` },
-  { label: 'Mandatory public disclosure', href: `${OLD_SITE}/mandatory-public-disclosure/` },
+  { label: 'Fee structure', link: '/admissions/fees' },
+  { label: 'Admission process', link: '/admissions' },
+  { label: 'Contact & directions', link: '/contact' },
+  { label: 'Mandatory public disclosure', link: '/mandatory-public-disclosure' },
 ];
 
 @Component({
   selector: 'app-parents-section',
-  imports: [RevealDirective],
+  imports: [RevealDirective, RouterLink],
   template: `
     <section class="parents" id="parents" aria-labelledby="parents-title">
       <div class="wrap grid">
@@ -35,8 +28,8 @@ const LINKS = [
           </dl>
         </div>
         <nav class="links" aria-label="Parent resources">
-          @for (l of links; track l.href; let i = $index) {
-            <a [href]="l.href" appReveal="{{ i * 110 }}" revealFrom="right">
+          @for (l of links; track l.link; let i = $index) {
+            <a [routerLink]="l.link" appReveal="{{ i * 110 }}" revealFrom="right">
               {{ l.label }}
               <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>

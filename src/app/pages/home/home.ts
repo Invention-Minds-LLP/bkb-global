@@ -1,6 +1,5 @@
 import { Component } from '@angular/core';
-import { SiteFooter } from '../../layout/site-footer';
-import { SiteHeader } from '../../layout/site-header';
+import { RouterLink } from '@angular/router';
 import { CountUpDirective } from '../../shared/count-up.directive';
 import { Particles } from '../../shared/particles';
 import { RevealDirective } from '../../shared/reveal.directive';
@@ -18,24 +17,8 @@ import { QualityWheelSection } from './sections/quality-wheel-section';
 import { SmileSection } from './sections/smile-section';
 import { WelcomeSection } from './sections/welcome-section';
 import { WhyBkgSection } from './sections/why-bkg-section';
-import { StageOption, VisitForm } from './visit-form';
-
-interface Stage extends StageOption {
-  numeral: string;
-  summary: string;
-}
-
-/* Stages and descriptions from bkgglobalschool.com (Foundation, Key Stage 1, Key Stage 2 pages). */
-export const STAGES: Stage[] = [
-  { id: 'pre-primary', numeral: 'I', name: 'Pre-Primary', classes: 'Pre-KG, LKG, UKG',
-    summary: 'Hands-on discovery in a Montessori lab, story junction, science hub, sandpit and toys museum.' },
-  { id: 'primary', numeral: 'II', name: 'Primary', classes: 'Class 1 to 5',
-    summary: 'Scientific temper through observation and experiment, and a love of reading that lasts a lifetime.' },
-  { id: 'middle', numeral: 'III', name: 'Middle School', classes: 'Class 6 to 8',
-    summary: 'Collaborative learning, projects, debates and experiments that build curiosity and confidence.' },
-  { id: 'high', numeral: 'IV', name: 'High School', classes: 'Class 9 and 10',
-    summary: 'CBSE board years, with the board syllabus taught alongside a competitive-exam approach.' },
-];
+import { STAGES } from '../../shared/school-data';
+import { VisitForm } from '../../shared/visit-form';
 
 /* Campus figures from the client's Figma design and the school's Life @ BKG page. */
 const FIGURES = [
@@ -55,7 +38,7 @@ const TICKER = [
 @Component({
   selector: 'app-home',
   imports: [
-    SiteHeader, SiteFooter, VisitForm, RevealDirective, CountUpDirective, Particles,
+    RouterLink, VisitForm, RevealDirective, CountUpDirective, Particles,
     WelcomeSection, WhyBkgSection, SmileSection, QualityWheelSection, AwardsSection, AchieversSection,
     LifeSection, MomentsSection, CampusSection, HappeningsSection, PuCollegeSection,
     AdmissionsSection, FaqSection, ParentsSection,

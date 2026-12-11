@@ -4,13 +4,27 @@
       <circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="1.5"/>
       <path d="M12 21l5 5 11-12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>
-    <p class="done-lead">Thank you{{ firstName() ? ', ' + firstName() : '' }}. This is a preview.</p>
-    <p>Online enquiries are not connected yet, so your details were not sent. Please call the school on
-      <a href="tel:+918395260477">08395-260477</a> or <a href="tel:+919482684477">094826 84477</a>.</p>
-    <button type="button" class="link" (click)="reset()">Start again</button>
+    <p class="done-lead">Thank you{{ firstName() ? ', ' + firstName() : '' }}.</p>
+    <p>Your enquiry has reached the admissions office, and they will call you back. For anything urgent, call <a [href]="contact.phone1.href">{{ contact.phone1.label }}</a>.</p>
+    <button type="button" class="link" (click)="reset()">Send another enquiry</button>
+  </div>
+} @else if (status() === 'failed') {
+  <div class="done failed" role="alert">
+    <svg class="done-mark" aria-hidden="true" viewBox="0 0 40 40" width="40" height="40">
+      <circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M20 11v12M20 28v1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </svg>
+    <p class="done-lead">Your enquiry could not be sent.</p>
+    <p>Please try again in a moment, or call the school on <a [href]="contact.phone1.href">{{ contact.phone1.label }}</a>
+      or <a [href]="contact.phone2.href">{{ contact.phone2.label }}</a>.</p>
+    <button type="button" class="link" (click)="status.set('idle')">Try again</button>
   </div>
 } @else {
   <form [formGroup]="form" (ngSubmit)="submit()" novalidate aria-label="Admission enquiry">
+    <p class="hp" aria-hidden="true">
+      <label>Leave this empty <input type="text" formControlName="botField" tabindex="-1" autocomplete="off" /></label>
+    </p>
+
     <div class="field" [class.has-error]="invalid('stage')">
       <label [for]="idPrefix() + '-stage'">Admission sought for</label>
       <select [id]="idPrefix() + '-stage'" formControlName="stage"

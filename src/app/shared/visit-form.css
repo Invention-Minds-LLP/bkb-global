@@ -29,6 +29,9 @@ legend {
 }
 
 input[type='text'],
+input[type='tel'],
+input[type='email'],
+textarea,
 select {
   width: 100%;
   min-height: 48px;
@@ -43,7 +46,13 @@ select {
   appearance: none;
   transition: border-color 160ms var(--ease-out), box-shadow 160ms var(--ease-out);
 }
-input::placeholder {
+textarea {
+  min-height: 132px;
+  resize: vertical;
+  line-height: 1.5;
+}
+input::placeholder,
+textarea::placeholder {
   color: #6b7389;
   opacity: 1;
 }
@@ -56,10 +65,16 @@ select {
   text-overflow: ellipsis;
 }
 input[type='text']:hover,
+input[type='tel']:hover,
+input[type='email']:hover,
+textarea:hover,
 select:hover {
   border-color: #aeb7cc;
 }
 input[type='text']:focus-visible,
+input[type='tel']:focus-visible,
+input[type='email']:focus-visible,
+textarea:focus-visible,
 select:focus-visible {
   outline: none;
   border-color: var(--navy);
@@ -67,6 +82,7 @@ select:focus-visible {
 }
 
 .has-error input,
+.has-error textarea,
 .has-error select {
   border-color: var(--red);
 }
@@ -144,6 +160,49 @@ select:focus-visible {
 .done a {
   color: var(--navy);
   font-weight: 600;
+}
+.done.failed .done-mark {
+  color: var(--red);
+}
+/* Spam trap: hidden from people, filled in only by bots. */
+.hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+@media (max-width: 560px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+}
+.optional {
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+.consent {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.consent input {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin: 2px 0 0;
+  accent-color: var(--navy);
 }
 .link {
   justify-self: start;

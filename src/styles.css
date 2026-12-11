@@ -250,6 +250,494 @@ app-particles ~ * {
   color: var(--white);
 }
 
+/* ==========================================================================
+   Inner pages. Same tokens and rhythm as the homepage sections.
+   ========================================================================== */
+.eyebrow {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-text);
+}
+.eyebrow + .section-title {
+  margin-top: 10px;
+}
+.pg-section {
+  padding: var(--space-6) var(--gutter);
+  background: var(--white);
+}
+.pg-section.paper {
+  background: var(--paper);
+}
+.pg-section.soft {
+  background: var(--navy-soft);
+}
+.pg-section.navy {
+  background: var(--navy);
+  color: var(--white);
+}
+.pg-section.navy .eyebrow {
+  color: var(--gold);
+}
+.pg-section.navy h2,
+.pg-section.navy h3 {
+  color: var(--white);
+}
+.pg-section.tight {
+  padding-top: var(--space-5);
+  padding-bottom: var(--space-5);
+}
+.pg-head {
+  margin-bottom: var(--space-5);
+}
+.pg-head.center {
+  text-align: center;
+}
+.pg-head.center .section-title::after,
+.pg-head.center .section-lede {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Text and photo side by side */
+.pg-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(40px, 6vw, 96px);
+  align-items: center;
+}
+.pg-split.reverse > :first-child {
+  order: 2;
+}
+.pg-split.top {
+  align-items: start;
+}
+.prose {
+  display: grid;
+  gap: var(--space-2);
+  max-width: 64ch;
+  font-size: 18px;
+  color: var(--ink-soft);
+}
+.prose strong {
+  color: var(--navy-deep);
+}
+.pg-section.navy .prose {
+  color: var(--on-navy-soft);
+}
+
+/* Photo with the chairman-style gold offset frame */
+.pg-photo {
+  position: relative;
+  margin: 0;
+}
+.pg-photo::before {
+  content: '';
+  position: absolute;
+  inset: 18px -18px -18px 18px;
+  border: 1.5px solid var(--gold);
+  border-radius: var(--radius-l);
+}
+.pg-photo img {
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-l);
+  box-shadow: 0 24px 48px rgb(11 24 56 / 0.12);
+}
+.pg-photo figcaption {
+  position: relative;
+  margin-top: 28px;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+/* Card grid (stage-card style: thin rule that grows gold on hover) */
+.pg-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.pg-cards.three {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+}
+.pg-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 30px 28px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 300ms var(--ease-out), box-shadow 300ms var(--ease-out), transform 300ms var(--ease-out);
+}
+.pg-card::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 28px;
+  right: 28px;
+  height: 3px;
+  background: var(--gold);
+  transform: scaleX(0.25);
+  transform-origin: left;
+  transition: transform 400ms var(--ease-out);
+}
+.pg-card:hover {
+  border-color: #c3cbe0;
+  box-shadow: 0 20px 40px rgb(11 24 56 / 0.08);
+  transform: translateY(-4px);
+}
+.pg-card:hover::before {
+  transform: scaleX(1);
+}
+.pg-card h3 {
+  font-size: 23px;
+}
+.pg-card p {
+  font-size: 16px;
+  color: var(--ink-soft);
+}
+.pg-card .num {
+  font-family: var(--font-serif);
+  font-size: 38px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--gold-deep);
+}
+.pg-card .meta {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--navy);
+}
+.pg-card .more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--navy);
+}
+.pg-card .more svg {
+  color: var(--gold-deep);
+  transition: transform 240ms var(--ease-out);
+}
+.pg-card:hover .more svg {
+  transform: translateX(4px);
+}
+.pg-section.navy .pg-card {
+  background: rgb(255 255 255 / 0.06);
+  border-color: rgb(255 255 255 / 0.16);
+  color: var(--white);
+}
+.pg-section.navy .pg-card p {
+  color: var(--on-navy-soft);
+}
+.pg-section.navy .pg-card .num {
+  color: var(--gold);
+}
+
+/* Icon badge used at the top of a card */
+.pg-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--gold-soft);
+  color: var(--gold-deep);
+}
+.pg-section.navy .pg-icon {
+  background: rgb(201 162 76 / 0.16);
+  color: var(--gold);
+}
+
+/* Checklist with gold ticks */
+.pg-list {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.pg-list.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-4);
+}
+.pg-list li {
+  position: relative;
+  padding-left: 36px;
+  color: var(--ink-soft);
+}
+.pg-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--gold-soft);
+}
+.pg-list li::after {
+  content: '';
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  width: 6px;
+  height: 10px;
+  border: solid var(--gold-deep);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.pg-list strong {
+  color: var(--navy-deep);
+}
+.pg-section.navy .pg-list li {
+  color: var(--on-navy-soft);
+}
+.pg-section.navy .pg-list li::before {
+  background: rgb(201 162 76 / 0.2);
+}
+.pg-section.navy .pg-list li::after {
+  border-color: var(--gold);
+}
+.pg-section.navy .pg-list strong {
+  color: var(--white);
+}
+
+/* Large serif quote */
+.pg-quote {
+  font-family: var(--font-serif);
+  font-size: clamp(26px, 2.8vw, 40px);
+  font-style: italic;
+  line-height: 1.28;
+  color: var(--navy-deep);
+}
+.pg-section.navy .pg-quote {
+  color: var(--white);
+}
+.pg-quote cite {
+  display: block;
+  margin-top: var(--space-2);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--gold-text);
+}
+.pg-section.navy .pg-quote cite {
+  color: var(--gold);
+}
+
+/* Highlighted note */
+.pg-note {
+  display: flex;
+  gap: var(--space-2);
+  align-items: flex-start;
+  padding: 22px 26px;
+  background: var(--gold-soft);
+  border: 1px solid rgb(201 162 76 / 0.45);
+  border-radius: var(--radius);
+  color: var(--ink);
+}
+.pg-note svg {
+  flex: none;
+  color: var(--gold-deep);
+}
+.pg-note h3 {
+  font-size: 20px;
+}
+.pg-note p {
+  margin-top: 4px;
+  color: var(--ink-soft);
+}
+
+/* Facts row (label over big serif value), like the campus distances */
+.pg-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-5);
+  margin: 0;
+}
+.pg-facts div {
+  padding-left: 14px;
+  border-left: 2px solid var(--gold);
+}
+.pg-facts dt {
+  font-size: 14px;
+  letter-spacing: 0.03em;
+  color: var(--ink-soft);
+}
+.pg-facts dd {
+  margin: 2px 0 0;
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--navy-deep);
+}
+.pg-section.navy .pg-facts dt {
+  color: var(--on-navy-soft);
+}
+.pg-section.navy .pg-facts dd {
+  color: var(--white);
+}
+
+/* Numbered steps (admissions-section style) */
+.pg-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.pg-steps li {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: var(--space-2);
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+.pg-steps li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.pg-steps .n {
+  font-family: var(--font-serif);
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--gold-deep);
+}
+.pg-steps h3 {
+  font-size: 22px;
+}
+.pg-steps p {
+  margin-top: 4px;
+  color: var(--ink-soft);
+}
+
+/* Sticky form card used beside long content */
+.pg-form-card {
+  position: sticky;
+  top: 110px;
+  padding: clamp(24px, 3vw, 40px);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  box-shadow: 0 24px 48px rgb(11 24 56 / 0.08);
+}
+.pg-form-card h2,
+.pg-form-card h3 {
+  font-size: 28px;
+}
+.pg-form-card > p {
+  margin: 8px 0 var(--space-3);
+  color: var(--ink-soft);
+}
+
+/* Navy figures band with count-up numbers (same as the homepage figures) */
+.pg-figures {
+  padding: var(--space-5) var(--gutter);
+  background: var(--navy);
+}
+.pg-figures ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+.pg-figures li {
+  padding: 8px clamp(16px, 2.4vw, 36px);
+  border-left: 1px solid rgb(255 255 255 / 0.18);
+}
+.pg-figures li:first-child {
+  border-left: 0;
+  padding-left: 0;
+}
+.pg-figures .value {
+  font-family: var(--font-serif);
+  font-size: clamp(40px, 4.4vw, 60px);
+  font-weight: 600;
+  line-height: 1;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+}
+.pg-figures .value small {
+  margin-left: 8px;
+  font-size: 0.4em;
+  font-weight: 500;
+  color: var(--white);
+}
+.pg-figures .label {
+  margin-top: 10px;
+  font-size: 15px;
+  color: var(--on-navy-soft);
+}
+@media (max-width: 860px) {
+  .pg-figures ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: var(--space-4);
+  }
+  .pg-figures li:nth-child(odd) {
+    border-left: 0;
+    padding-left: 0;
+  }
+}
+
+/* Photo strip: three photos in a row */
+.pg-strip {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.pg-strip img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-l);
+}
+
+@media (max-width: 960px) {
+  .pg-split {
+    grid-template-columns: 1fr;
+  }
+  .pg-split.reverse > :first-child {
+    order: 0;
+  }
+  .pg-photo {
+    max-width: 640px;
+  }
+  .pg-form-card {
+    position: static;
+  }
+}
+@media (max-width: 700px) {
+  .pg-list.two {
+    grid-template-columns: 1fr;
+  }
+  .pg-strip {
+    grid-template-columns: 1fr 1fr;
+  }
+  .pg-strip li:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
 /* Reveal on scroll (RevealDirective). Content is visible by default; motion arms only with JS. */
 .reveal-armed {
   opacity: 0;

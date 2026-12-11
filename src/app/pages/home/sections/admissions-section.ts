@@ -1,6 +1,7 @@
 import { Component, input } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { RevealDirective } from '../../../shared/reveal.directive';
-import { StageOption, VisitForm } from '../visit-form';
+import { StageOption, VisitForm } from '../../../shared/visit-form';
 
 /* The school's published admission procedure. */
 const STEPS = [
@@ -12,7 +13,7 @@ const STEPS = [
 
 @Component({
   selector: 'app-admissions-section',
-  imports: [RevealDirective, VisitForm],
+  imports: [RevealDirective, VisitForm, RouterLink],
   template: `
     <section class="admissions" id="admissions" aria-labelledby="admissions-title">
       <div class="wrap grid">
@@ -29,8 +30,8 @@ const STEPS = [
             }
           </ol>
           <div class="actions">
-            <a class="btn btn-navy" href="https://bkgglobalschool.com/admissions/">Admission procedure</a>
-            <a class="btn btn-outline" href="https://bkgglobalschool.com/fees-structure/">Fee structure</a>
+            <a class="btn btn-navy" routerLink="/admissions">Admission procedure</a>
+            <a class="btn btn-outline" routerLink="/admissions/fees">Fee structure</a>
           </div>
         </div>
 
