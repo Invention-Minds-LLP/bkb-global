@@ -43,7 +43,7 @@ export const routes: Routes = [
   { path: 'admissions', title: T('Admissions 2027–28'), loadComponent: () => import('./pages/admissions/admissions').then((m) => m.AdmissionsPage),
     data: { description: 'Admissions open for 2027–28 at BKG Global School, Sandur, Pre-KG to Class IX: how to apply, the entrance test, interview and campus visits.' } },
   { path: 'admissions/apply', title: T('Apply online'), loadComponent: () => import('./pages/admissions/apply').then((m) => m.ApplyPage),
-    data: { description: 'Apply online to BKG Global School, Sandur: what you need, how to fill in the form and how the application fee is paid.' } },
+    data: { description: 'Apply online to BKG Global School, Sandur: what you need and how to fill in the form.' } },
   { path: 'admissions/fees', title: T('Fee structure'), loadComponent: () => import('./pages/admissions/fees').then((m) => m.FeesPage),
     data: { description: 'BKG Global School fee structure, payment modes, official bank accounts and fee rules. Accounts office open 9 am to 4 pm.' } },
   { path: 'admissions/faq', title: T('Admission FAQ'), loadComponent: () => import('./pages/admissions/faq').then((m) => m.AdmissionFaqPage),

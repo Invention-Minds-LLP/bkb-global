@@ -20,7 +20,7 @@ const RULES = [
   'Fill in the application form with care. If entries are found to be incorrect at any stage, the application can be rejected.',
   'Original documents are checked only after the child qualifies for the interview or admission test.',
   'The date of birth given on the form cannot be changed later, on any ground.',
-  'The online application fee is paid online only. Cash is not accepted.',
+  'The application fee is not accepted in cash.',
   'Keep a copy of the application form and the fee receipt for future reference.',
 ];
 
@@ -42,8 +42,8 @@ const RULES = [
           <li class="pg-card" appReveal revealFrom="left">
             <span class="pg-icon"><app-icon name="monitor" /></span>
             <h3>Online</h3>
-            <p>Fill in the student registration form online and pay the application fee by net banking, debit card or
-              credit card.</p>
+            <p>Fill in the application form on this website in four short steps. The admissions office will contact you
+              about the application fee and the entrance test.</p>
             <a class="more" routerLink="/admissions/apply">How to apply online
               <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </li>

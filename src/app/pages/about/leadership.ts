@@ -22,6 +22,7 @@ const PEOPLE: Person[] = [
     link: { label: 'Read his message', to: '/about/chairman' } },
   { name: 'Sri B. Naganagouda', role: 'Trustee', initials: 'BN' },
   { name: 'Sri B. K. Basavaraj', role: 'Trustee', photo: 'images/bkg/people/trustee-bk-basavaraj.jpg', initials: 'KB' },
+  { name: 'Sri K V Mohan Rao', role: 'Principal', note: 'M.Sc, B.Ed', initials: 'MR' },
 ];
 
 @Component({

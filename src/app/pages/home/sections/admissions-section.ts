@@ -5,7 +5,7 @@ import { StageOption, VisitForm } from '../../../shared/visit-form';
 
 /* The school's published admission procedure. */
 const STEPS = [
-  { title: 'Application', text: 'Download the application form, fill it in and pay the application fee online. Cash is not accepted.' },
+  { title: 'Application', text: 'Fill in the application form online or at the school office. The application fee is not accepted in cash.' },
   { title: 'Entrance test', text: 'English, Mathematics, Language and Intelligence, for Classes I to IX.' },
   { title: 'Interview', text: 'The child and parents meet the school, followed by a medical examination.' },
   { title: 'Admission', text: 'Pay the school fee and collect your child’s kit from the front office.' },

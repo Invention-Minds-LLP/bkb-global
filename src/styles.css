@@ -89,6 +89,8 @@ h6 {
 img {
   display: block;
   max-width: 100%;
+  /* Width/height attributes reserve space; CSS (aspect-ratio, cover frames) decides the shape. */
+  height: auto;
 }
 
 a {

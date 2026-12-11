@@ -35,7 +35,6 @@ export const CONTACT = {
 };
 
 /** The school's existing online application form (BKG Group admissions portal). */
-export const APPLICATION_FORM_URL = 'https://bkgedu.in/school-application-form/';
 
 /* School timings from the Contact page; accounts office hours from the Fees page. */
 export const TIMINGS = [

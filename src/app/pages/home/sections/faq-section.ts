@@ -16,7 +16,7 @@ export const HOME_FAQ: FaqItem[] = [
   { q: 'What is the food policy for residential students?',
     a: 'Meals are vegetarian and planned by dieticians, using produce from our own farms.' },
   { q: 'What is the admission procedure?',
-    a: 'Fill in the application form and pay the application fee online. Children applying for Classes I to IX take an entrance test in English, Mathematics, Language and Intelligence, followed by an interview with the parents and a medical examination.' },
+    a: 'Fill in the application form online or at the school office. Children applying for Classes I to IX take an entrance test in English, Mathematics, Language and Intelligence, followed by an interview with the parents and a medical examination.' },
 ];
 
 @Component({

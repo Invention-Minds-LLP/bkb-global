@@ -17,3 +17,16 @@ export async function sendNetlifyForm(formName: string, values: Record<string, s
     return false;
   }
 }
+
+/** Same as sendNetlifyForm, as multipart data so a file (the student's photo) can go with it. */
+export async function sendNetlifyFormWithFiles(formName: string, values: Record<string, string | File>): Promise<boolean> {
+  const body = new FormData();
+  body.append('form-name', formName);
+  for (const [k, v] of Object.entries(values)) body.append(k, v);
+  try {
+    const res = await fetch('/', { method: 'POST', body });
+    return res.ok;
+  } catch {
+    return false;
+  }
+}
