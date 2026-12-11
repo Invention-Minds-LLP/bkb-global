@@ -1,28 +1,27 @@
 import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { Particles } from '../../../shared/particles';
 import { RevealDirective } from '../../../shared/reveal.directive';
-
-const OLD_SITE = 'https://bkgglobalschool.com';
 
 /* Events listed on the school's Happenings pages; posts from the school blog with their published dates. */
 const RECENT = ['Krishna Janmashtami', 'Varamahalakshmi', 'Kargil Diwas', 'Nagara Panchami'];
 const ANNUAL = ['Founder’s Day', 'Sports Day', 'Graduation Day'];
 const POSTS = [
-  { title: 'Board exam preparation checklist for students and parents', date: '29 June 2026' },
-  { title: 'How CBSE education supports competitive exam preparation', date: '23 June 2026' },
-  { title: 'Top 10 practical life skills every student should learn early', date: '22 May 2026' },
+  { title: 'Board exam preparation checklist for students and parents', date: '29 June 2026', slug: 'board-exam-preparation-checklist' },
+  { title: 'How CBSE education supports competitive exam preparation', date: '23 June 2026', slug: 'cbse-education-for-competitive-exam-preparation' },
+  { title: 'Top 10 practical life skills every student should learn early', date: '22 May 2026', slug: 'top-10-practical-life-skills-every-student-should-learn-early' },
 ];
 
 @Component({
   selector: 'app-happenings-section',
-  imports: [RevealDirective, Particles],
+  imports: [RevealDirective, Particles, RouterLink],
   template: `
     <section class="happenings has-particles" id="happenings" aria-labelledby="happenings-title">
       <app-particles rgb="19, 40, 94" [density]="1" [opacity]="0.3" />
       <div class="wrap">
         <div class="head">
           <h2 class="section-title" id="happenings-title" appReveal revealFrom="left">Happenings at BKG</h2>
-          <a class="btn btn-outline" [href]="site + '/bkg_happenings/'" appReveal="150" revealFrom="right">View all happenings</a>
+          <a class="btn btn-outline" routerLink="/happenings" appReveal="150" revealFrom="right">View all happenings</a>
         </div>
 
         <div class="grid">
@@ -42,10 +41,10 @@ const POSTS = [
             <h3>From the BKG blog</h3>
             <ul class="posts">
               @for (p of posts; track p.title) {
-                <li><a [href]="site + '/blog/'"><time>{{ p.date }}</time>{{ p.title }}</a></li>
+                <li><a [routerLink]="['/blog', p.slug]"><time>{{ p.date }}</time>{{ p.title }}</a></li>
               }
             </ul>
-            <a class="more" [href]="site + '/blog/'">Read the blog</a>
+            <a class="more" routerLink="/blog">Read the blog</a>
           </article>
         </div>
       </div>
@@ -90,7 +89,6 @@ const POSTS = [
   `,
 })
 export class HappeningsSection {
-  protected readonly site = OLD_SITE;
   protected readonly recent = RECENT;
   protected readonly annual = ANNUAL;
   protected readonly posts = POSTS;

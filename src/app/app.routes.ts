@@ -1,4 +1,4 @@
-import { Routes } from '@angular/router';
+import { ActivatedRouteSnapshot, Routes } from '@angular/router';
 import { HomePage } from './pages/home/home';
 
 const T = (page: string) => `${page} | BKG Global School, Sandur`;
@@ -48,6 +48,25 @@ export const routes: Routes = [
     data: { description: 'BKG Global School fee structure, payment modes, official bank accounts and fee rules. Accounts office open 9 am to 4 pm.' } },
   { path: 'admissions/faq', title: T('Admission FAQ'), loadComponent: () => import('./pages/admissions/faq').then((m) => m.AdmissionFaqPage),
     data: { description: 'Answers to common questions about admission, fees, boarding and school life at BKG Global School, Sandur.' } },
+
+  // Achievements and happenings
+  { path: 'achievements', title: T('Achievements'), loadComponent: () => import('./pages/achievements/achievements').then((m) => m.AchievementsPage),
+    data: { description: '100% CBSE Class X pass rate three years running, national school rankings, olympiad honours and student achievers at BKG, Sandur.', image: 'images/bkg/school-champions.jpg' } },
+  { path: 'happenings', title: T('Happenings'), loadComponent: () => import('./pages/happenings/happenings').then((m) => m.HappeningsPage),
+    data: { description: 'Events, celebrations and photos from BKG Global School, Sandur, and what is coming up in the 2026–27 school calendar.', image: 'images/bkg/moment-folk-dance.jpg' } },
+  { path: 'happenings/calendar', title: T('Academic calendar 2026–27'), loadComponent: () => import('./pages/happenings/calendar').then((m) => m.CalendarPage),
+    data: { description: 'BKG Global School academic calendar 2026–27: assessments, parent–teacher meetings, holidays and celebrations, month by month.' } },
+  { path: 'blog', title: T('Blog'), loadComponent: () => import('./pages/blog/blog').then((m) => m.BlogPage),
+    data: { description: 'Articles for parents from BKG Global School, Sandur: early childhood, CBSE learning, board exam preparation and life skills.' } },
+  { path: 'blog/:slug', loadComponent: () => import('./pages/blog/post').then((m) => m.PostPage),
+    title: (r) => import('./pages/blog/posts').then((m) => T(m.POSTS.find((p) => p.slug === r.params['slug'])?.title ?? 'Blog')),
+    resolve: {
+      description: (r: ActivatedRouteSnapshot) => import('./pages/blog/posts').then((m) => m.POSTS.find((p) => p.slug === r.params['slug'])?.description),
+      image: (r: ActivatedRouteSnapshot) => import('./pages/blog/posts').then((m) => {
+        const p = m.POSTS.find((x) => x.slug === r.params['slug']);
+        return p ? `images/bkg/${p.image}` : undefined;
+      }),
+    } },
 
   // Contact and compliance
   { path: 'contact', title: T('Contact & directions'), loadComponent: () => import('./pages/contact/contact').then((m) => m.ContactPage),

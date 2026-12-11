@@ -234,6 +234,186 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/bkg_happenings"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/bkg_happenings/"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/past"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/past/"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/present"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/present/"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/krishna-janmashtami"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/krishna-janmashtami/"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/varamahalakshmi"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/varamahalakshmi/"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/kargil-diwas"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/kargil-diwas/"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/nagara-panchami"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/nagara-panchami/"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/culturals"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/culturals/"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/founders-day"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/founders-day/"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/graduation-day"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/graduation-day/"
+  to = "/happenings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/calendar"
+  to = "/happenings/calendar"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/calendar/"
+  to = "/happenings/calendar"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/events"
+  to = "/happenings/calendar"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/events/"
+  to = "/happenings/calendar"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/top-10-practical-life-skills-every-student-should-learn-early"
+  to = "/blog/top-10-practical-life-skills-every-student-should-learn-early"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/top-10-practical-life-skills-every-student-should-learn-early/"
+  to = "/blog/top-10-practical-life-skills-every-student-should-learn-early"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/what-is-lorem-ipsum"
+  to = "/blog"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/what-is-lorem-ipsum/"
+  to = "/blog"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/category/*"
+  to = "/blog"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/testimonial-item/*"
+  to = "/"
+  status = 301
+  force = true
+
 # Single-page app: let Angular's router handle every path.
 [[redirects]]
   from = "/*"

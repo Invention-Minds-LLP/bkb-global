@@ -1,4 +1,4 @@
-/* Site navigation. Achievements and Happenings point at homepage sections until their own pages are built. */
+/* Site navigation. */
 
 export interface NavLink {
   label: string;
@@ -43,7 +43,11 @@ export const NAV: NavGroup[] = [
     { label: 'Fee structure', link: '/admissions/fees' },
     { label: 'Admission FAQ', link: '/admissions/faq' },
   ] },
-  { key: 'achievements', label: 'Achievements', base: '/achievements', link: '/', fragment: 'achievements' },
-  { key: 'happenings', label: 'Happenings', base: '/happenings', link: '/', fragment: 'happenings' },
+  { key: 'achievements', label: 'Achievements', base: '/achievements', link: '/achievements' },
+  { key: 'happenings', label: 'Happenings', base: '/happenings', children: [
+    { label: 'Events & gallery', link: '/happenings', note: 'What’s on and recent moments' },
+    { label: 'Academic calendar 2026–27', link: '/happenings/calendar' },
+    { label: 'Blog', link: '/blog' },
+  ] },
   { key: 'contact', label: 'Contact', base: '/contact', link: '/contact' },
 ];
