@@ -28,7 +28,7 @@ const RULES = [
   selector: 'app-admissions-page',
   imports: [PageHero, CtaBand, VisitForm, RevealDirective, Particles, RouterLink, Icon],
   template: `
-    <app-page-hero title="Admissions 2026–27" kicker="Pre-KG to Class IX" image="school-champions.jpg" focus="50% 30%"
+    <app-page-hero title="Admissions 2027–28" kicker="Pre-KG to Class IX" image="school-champions.jpg" focus="50% 30%"
       lede="BKG admits students from Pre-KG to Class IX on merit in the entrance examination and an interview. Here is how to apply."
       [crumbs]="[{ label: 'Admissions' }]" />
 

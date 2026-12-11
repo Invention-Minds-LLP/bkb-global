@@ -42,7 +42,7 @@ import { POSTS } from './posts';
 
           <aside class="side">
             <div class="pg-form-card">
-              <p class="eyebrow">Admissions 2026–27</p>
+              <p class="eyebrow">Admissions 2027–28</p>
               <h2 class="side-title">See how BKG teaches</h2>
               <p class="side-lede">Book a campus visit in Sandur and meet the teachers.</p>
               <app-visit-form idPrefix="post" [stages]="stages" />

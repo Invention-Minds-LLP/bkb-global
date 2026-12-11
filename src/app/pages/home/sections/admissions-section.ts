@@ -18,7 +18,7 @@ const STEPS = [
     <section class="admissions" id="admissions" aria-labelledby="admissions-title">
       <div class="wrap grid">
         <div appReveal revealFrom="left">
-          <h2 class="section-title" id="admissions-title">Admissions 2026–27</h2>
+          <h2 class="section-title" id="admissions-title">Admissions 2027–28</h2>
           <p class="section-lede">BKG admits students from Pre-KG to Class IX on the basis of the entrance examination
             and an interview.</p>
           <ol class="steps">

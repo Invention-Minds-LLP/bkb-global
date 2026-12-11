@@ -38,7 +38,7 @@ export const NAV: NavGroup[] = [
     { label: 'Safety, health & food', link: '/boarding/safety-health' },
   ] },
   { key: 'admissions', label: 'Admissions', base: '/admissions', children: [
-    { label: 'Admission process', link: '/admissions', note: 'Admissions open for 2026–27' },
+    { label: 'Admission process', link: '/admissions', note: 'Admissions open for 2027–28' },
     { label: 'Apply online', link: '/admissions/apply' },
     { label: 'Fee structure', link: '/admissions/fees' },
     { label: 'Admission FAQ', link: '/admissions/faq' },

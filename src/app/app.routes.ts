@@ -5,7 +5,7 @@ const T = (page: string) => `${page} | BKG Global School, Sandur`;
 
 export const routes: Routes = [
   { path: '', component: HomePage, title: 'BKG Global School | CBSE Day & Residential School in Sandur, Karnataka',
-    data: { description: 'BKG Global School is a CBSE day and residential school for boys and girls in Sandur, Karnataka, from Pre-KG to Class X. Admissions open for 2026–27.' } },
+    data: { description: 'BKG Global School is a CBSE day and residential school for boys and girls in Sandur, Karnataka, from Pre-KG to Class X. Admissions open for 2027–28.' } },
 
   // About
   { path: 'about', title: T('About BKG'), loadComponent: () => import('./pages/about/about').then((m) => m.AboutPage),
@@ -40,8 +40,8 @@ export const routes: Routes = [
     data: { description: 'How BKG Global School keeps children safe and healthy: 24/7 CCTV, RFID, GPS buses, doctor on call and vegetarian meals planned by dieticians.' } },
 
   // Admissions
-  { path: 'admissions', title: T('Admissions 2026–27'), loadComponent: () => import('./pages/admissions/admissions').then((m) => m.AdmissionsPage),
-    data: { description: 'Admissions open for 2026–27 at BKG Global School, Sandur, Pre-KG to Class IX: how to apply, the entrance test, interview and campus visits.' } },
+  { path: 'admissions', title: T('Admissions 2027–28'), loadComponent: () => import('./pages/admissions/admissions').then((m) => m.AdmissionsPage),
+    data: { description: 'Admissions open for 2027–28 at BKG Global School, Sandur, Pre-KG to Class IX: how to apply, the entrance test, interview and campus visits.' } },
   { path: 'admissions/apply', title: T('Apply online'), loadComponent: () => import('./pages/admissions/apply').then((m) => m.ApplyPage),
     data: { description: 'Apply online to BKG Global School, Sandur: what you need, how to fill in the form and how the application fee is paid.' } },
   { path: 'admissions/fees', title: T('Fee structure'), loadComponent: () => import('./pages/admissions/fees').then((m) => m.FeesPage),

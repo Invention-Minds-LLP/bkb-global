@@ -16,7 +16,7 @@ import { CONTACT } from './school-data';
       <app-particles [density]="1.3" [opacity]="0.6" />
       <div class="wrap row">
         <div appReveal revealFrom="left">
-          <p class="eyebrow">Admissions 2026–27</p>
+          <p class="eyebrow">Admissions 2027–28</p>
           <h2 id="cta-title">{{ heading() }}</h2>
           <p class="text">{{ text() }}</p>
         </div>

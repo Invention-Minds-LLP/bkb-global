@@ -31,8 +31,8 @@ const NEEDED = [
   selector: 'app-apply-page',
   imports: [PageHero, CtaBand, RevealDirective, RouterLink, Icon],
   template: `
-    <app-page-hero title="Apply online" kicker="Admissions 2026–27" image="computer-lab.jpg" focus="50% 45%"
-      lede="Register your child for 2026–27 using the online application form. Read these guidelines before you begin."
+    <app-page-hero title="Apply online" kicker="Admissions 2027–28" image="computer-lab.jpg" focus="50% 45%"
+      lede="Register your child for 2027–28 using the online application form. Read these guidelines before you begin."
       [crumbs]="[{ label: 'Admissions', link: '/admissions' }, { label: 'Apply online' }]" />
 
     <section class="pg-section" aria-labelledby="guide-title">

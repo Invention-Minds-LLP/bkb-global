@@ -29,7 +29,7 @@ const FIGURES = [
 ];
 
 const TICKER = [
-  'Admissions open for 2026–27',
+  'Admissions open for 2027–28',
   'Click here for registration',
   'World-class learning',
   'Where global education shapes future leaders',
