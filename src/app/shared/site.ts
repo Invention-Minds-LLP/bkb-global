@@ -74,23 +74,27 @@ export interface SiteConfig {
 
 export const SITE = new InjectionToken<SiteConfig>('SITE');
 
-/** Campuses in the switcher, marking the one this site belongs to. */
 /* Where each website lives, for links from one site to the other (campus switch, PU section on the school home).
  * - Local testing (localhost): the two dev servers, `npm start` on 4200 and `npm run start:pu` on 4300.
- * - Deployed: the SCHOOL_URL and PU_URL environment variables set on Netlify, passed in by scripts/build-site.mjs.
- *   Set them to the test addresses (e.g. https://bkg-school.netlify.app) while testing, and to the real domains at launch.
- * - Neither set: the real domains. */
+ * - Netlify test sites (*.netlify.app): each other's netlify.app address (TEST below).
+ * - Optional override: SCHOOL_URL and PU_URL environment variables on Netlify, passed in by scripts/build-site.mjs.
+ * - Anywhere else (the real domains after launch): bkgglobalschool.com and bkgpucollege.com. */
 declare const SCHOOL_URL: string | undefined;
 declare const PU_URL: string | undefined;
 const LIVE = { school: 'https://bkgglobalschool.com', pu: 'https://bkgpucollege.com' };
 const LOCAL = { school: 'http://localhost:4200', pu: 'http://localhost:4300' };
+/** The Netlify test sites, used whenever a page is opened on a netlify.app address (including deploy previews). */
+const TEST = { school: 'https://bkg-global.netlify.app', pu: 'https://bkg-global-pu.netlify.app' };
 
 export function siteUrl(id: SiteConfig['id']): string {
-  if (typeof location !== 'undefined' && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) return LOCAL[id];
+  const host = typeof location !== 'undefined' ? location.hostname : '';
+  if (/^(localhost|127\.0\.0\.1)$/.test(host)) return LOCAL[id];
   const built = id === 'school' ? (typeof SCHOOL_URL !== 'undefined' ? SCHOOL_URL : '') : typeof PU_URL !== 'undefined' ? PU_URL : '';
-  return (built || LIVE[id]).replace(/\/$/, '');
+  if (built) return built.replace(/\/$/, '');
+  return host.endsWith('.netlify.app') ? TEST[id] : LIVE[id];
 }
 
+/** Campuses in the switcher, marking the one this site belongs to. */
 export function campuses(current: SiteConfig['id']): Campus[] {
   return [
     { label: 'BKG Global School', url: siteUrl('school'), current: current === 'school' },
