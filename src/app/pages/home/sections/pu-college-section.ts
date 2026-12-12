@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { RevealDirective } from '../../../shared/reveal.directive';
+import { siteUrl } from '../../../shared/site';
 
 /* "Explore BKG PU College: A New Dimension of Learning" from the client's Figma design. */
 const STREAMS = ['Science and Commerce', 'KCET, NEET, JEE & COMEDK', 'CA Foundation & Company Secretary', 'BITSAT, NATA & IAT'];
@@ -23,7 +24,7 @@ const STREAMS = ['Science and Commerce', 'KCET, NEET, JEE & COMEDK', 'CA Foundat
           <ul>
             @for (s of streams; track s) { <li>{{ s }}</li> }
           </ul>
-          <a class="btn btn-gold" href="https://bkgpucollege.com" target="_blank" rel="noopener">
+          <a class="btn btn-gold" [href]="puUrl" target="_blank" rel="noopener">
             Visit BKG PU College
             <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
@@ -79,4 +80,5 @@ const STREAMS = ['Science and Commerce', 'KCET, NEET, JEE & COMEDK', 'CA Foundat
 })
 export class PuCollegeSection {
   protected readonly streams = STREAMS;
+  protected readonly puUrl = siteUrl('pu');
 }

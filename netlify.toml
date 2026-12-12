@@ -11,3 +11,8 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+# Campus switch links (set on BOTH Netlify sites, in Site configuration > Environment variables):
+#   SCHOOL_URL = the school site's address, PU_URL = the PU site's address.
+#   While testing use the Netlify test addresses (e.g. https://bkg-school.netlify.app); change them to
+#   https://bkgglobalschool.com and https://bkgpucollege.com at launch and redeploy. Unset = the real domains.
