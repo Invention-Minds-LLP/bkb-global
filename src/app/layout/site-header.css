@@ -15,8 +15,43 @@
   gap: var(--space-3);
   min-height: 38px;
 }
+.utility-left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
 .affiliation {
   letter-spacing: 0.02em;
+}
+/* Campus switcher: the two BKG websites, current one filled in gold. */
+.switch {
+  display: inline-flex;
+  flex: none;
+  padding: 3px;
+  border: 1px solid rgb(201 162 76 / 0.45);
+  border-radius: 999px;
+}
+.switch a,
+.switch .on {
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.switch a {
+  color: var(--on-navy-soft);
+  transition: color 160ms var(--ease-out), background-color 160ms var(--ease-out);
+}
+.switch a:hover {
+  color: var(--white);
+  background: rgb(255 255 255 / 0.08);
+}
+.switch .on {
+  background: var(--gold);
+  color: var(--navy-deep);
 }
 .contact {
   display: flex;
@@ -307,7 +342,19 @@
     justify-content: space-between;
     gap: var(--space-2);
   }
-  .contact li:last-child {
+  .utility-row {
+    flex-wrap: wrap;
+    row-gap: 6px;
+    padding: 7px 0;
+  }
+  .utility-left {
+    width: 100%;
+    justify-content: center;
+  }
+  .contact {
+    justify-content: center;
+  }
+  .contact .extra {
     display: none;
   }
   .masthead-row {

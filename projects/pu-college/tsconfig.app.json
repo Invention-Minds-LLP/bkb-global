@@ -1,0 +1,10 @@
+/* BKG PU College app. Shares src/app/shared, src/app/layout and src/styles.css with the school app. */
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../../out-tsc/pu-college",
+    "types": []
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["src/**/*.spec.ts"]
+}

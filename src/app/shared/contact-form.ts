@@ -1,10 +1,9 @@
 import { Component, inject, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { sendNetlifyForm } from './netlify-forms';
-import { CONTACT } from './school-data';
+import { SITE } from './site';
 
 const MOBILE = /^[+()\d\s-]{10,}$/;
-const SUBJECTS = ['Admissions', 'Fees and payments', 'Residential (hostel)', 'Transport', 'Something else'];
 
 type Field = 'name' | 'mobile' | 'email' | 'subject' | 'message' | 'consent';
 
@@ -18,7 +17,7 @@ type Field = 'name' | 'mobile' | 'email' | 'subject' | 'message' | 'consent';
       <div class="done" role="status">
         <svg class="done-mark" aria-hidden="true" viewBox="0 0 40 40" width="40" height="40"><circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 21l5 5 11-12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <p class="done-lead">Thank you. Your message has been sent.</p>
-        <p>The school office will reply by phone or email. For anything urgent, call <a [href]="contact.phone1.href">{{ contact.phone1.label }}</a>.</p>
+        <p>The office will reply by phone or email. For anything urgent, call <a [href]="contact.phone1.href">{{ contact.phone1.label }}</a>.</p>
         <button type="button" class="link" (click)="reset()">Send another message</button>
       </div>
     } @else if (status() === 'failed') {
@@ -68,7 +67,7 @@ type Field = 'name' | 'mobile' | 'email' | 'subject' | 'message' | 'consent';
 
         <div class="field" [class.has-error]="invalid('consent')">
           <label class="consent"><input type="checkbox" formControlName="consent" />
-            I agree that BKG Global School may contact me about this message by phone or email.</label>
+            I agree that {{ site.name }} may contact me about this message by phone or email.</label>
           @if (invalid('consent')) { <p class="error">Please tick the box so the school can reply.</p> }
         </div>
 
@@ -82,8 +81,9 @@ type Field = 'name' | 'mobile' | 'email' | 'subject' | 'message' | 'consent';
 })
 export class ContactForm {
   private readonly fb = inject(FormBuilder);
-  protected readonly contact = CONTACT;
-  protected readonly subjects = SUBJECTS;
+  protected readonly site = inject(SITE);
+  protected readonly contact = { phone1: this.site.contact.phones[0], email: this.site.contact.email };
+  protected readonly subjects = this.site.contactSubjects;
   protected readonly status = signal<'idle' | 'sending' | 'sent' | 'failed'>('idle');
   private readonly submitted = signal(false);
 
@@ -113,7 +113,7 @@ export class ContactForm {
     const v = this.form.getRawValue();
     if (v.botField) return;
     this.status.set('sending');
-    const ok = await sendNetlifyForm('contact', {
+    const ok = await sendNetlifyForm(this.site.forms.contact, {
       name: v.name.trim(), mobile: v.mobile.trim(), email: v.email.trim(), subject: v.subject, message: v.message.trim(),
     });
     this.status.set(ok ? 'sent' : 'failed');

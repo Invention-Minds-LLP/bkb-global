@@ -1,12 +1,7 @@
 import { DOCUMENT, Injectable, inject } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
 import { RouterStateSnapshot, TitleStrategy } from '@angular/router';
-
-export const SITE_URL = 'https://bkgglobalschool.com';
-const SITE_NAME = 'BKG Global School';
-const DEFAULT_DESCRIPTION =
-  'BKG Global School is a CBSE day and residential school for boys and girls in Sandur, Karnataka, from Pre-KG to Class X.';
-const DEFAULT_IMAGE = `${SITE_URL}/images/bkg/campus-front.jpg`;
+import { SITE } from './site';
 
 /**
  * Sets the page title, meta description, canonical URL and Open Graph tags from each
@@ -17,15 +12,17 @@ export class SeoTitleStrategy extends TitleStrategy {
   private readonly title = inject(Title);
   private readonly meta = inject(Meta);
   private readonly doc = inject(DOCUMENT);
+  private readonly site = inject(SITE);
 
   override updateTitle(snapshot: RouterStateSnapshot): void {
-    const pageTitle = this.buildTitle(snapshot) ?? SITE_NAME;
+    const origin = this.site.url;
+    const pageTitle = this.buildTitle(snapshot) ?? this.site.name;
     let route = snapshot.root;
     while (route.firstChild) route = route.firstChild;
-    const description: string = route.data['description'] ?? DEFAULT_DESCRIPTION;
-    const image: string = route.data['image'] ? `${SITE_URL}/${route.data['image']}` : DEFAULT_IMAGE;
+    const description: string = route.data['description'] ?? this.site.defaultDescription;
+    const image = `${origin}/${route.data['image'] ?? this.site.defaultImage}`;
     const path = snapshot.url.split(/[?#]/)[0];
-    const url = SITE_URL + (path === '/' ? '/' : `${path}/`);
+    const url = origin + (path === '/' ? '/' : `${path}/`);
 
     this.title.setTitle(pageTitle);
     this.meta.updateTag({ name: 'description', content: description });

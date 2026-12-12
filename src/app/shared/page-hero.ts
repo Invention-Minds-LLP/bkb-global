@@ -17,7 +17,7 @@ export interface Crumb {
   imports: [RouterLink, Particles],
   template: `
     <section class="page-hero" [attr.aria-labelledby]="'page-title'">
-      <img class="bg" [src]="'images/bkg/' + image()" alt="" fetchpriority="high" [style.object-position]="focus()" />
+      <img class="bg" [src]="image().includes('/') ? image() : 'images/bkg/' + image()" alt="" fetchpriority="high" [style.object-position]="focus()" />
       <div class="shade" aria-hidden="true"></div>
       <app-particles [density]="1.2" [opacity]="0.7" />
       <div class="wrap inner">
@@ -127,7 +127,7 @@ export class PageHero {
   readonly title = input.required<string>();
   readonly kicker = input('');
   readonly lede = input('');
-  /** File name inside public/images/bkg/. */
+  /** File name inside public/images/bkg/, or a path from the site root such as images/pu/x.jpg. */
   readonly image = input('campus-front.jpg');
   /** CSS object-position for the photo. */
   readonly focus = input('50% 50%');

@@ -1,0 +1,40 @@
+# BKG Global School: old WordPress addresses move permanently to their new pages.
+# Netlify matches with and without a trailing slash.
+/chairmans-message  /about/chairman  301!
+/leadership  /about/leadership  301!
+/our-mission-vision  /about  301!
+/why-bkg  /about  301!
+/campus  /about/campus  301!
+/vr-tour  /about/virtual-tour  301!
+/curriculum  /academics/curriculum  301!
+/foundation  /academics/early-years  301!
+/early-year  /academics/primary  301!
+/middle-year  /academics/middle-high  301!
+/kkare  /academics/kkare  301!
+/life-bkg  /boarding  301!
+/front-office  /admissions  301!
+/apply-now  /admissions/apply  301!
+/fees-structure  /admissions/fees  301!
+/fee-structure  /admissions/fees  301!
+/contact-us  /contact  301!
+/student-life  /  301!
+/mandatory-public-disclosure-2  /mandatory-public-disclosure  301!
+/bkg_happenings  /happenings  301!
+/past  /happenings  301!
+/present  /happenings  301!
+/krishna-janmashtami  /happenings  301!
+/varamahalakshmi  /happenings  301!
+/kargil-diwas  /happenings  301!
+/nagara-panchami  /happenings  301!
+/culturals  /happenings  301!
+/founders-day  /happenings  301!
+/graduation-day  /happenings  301!
+/calendar  /happenings/calendar  301!
+/events  /happenings/calendar  301!
+/top-10-practical-life-skills-every-student-should-learn-early  /blog/top-10-practical-life-skills-every-student-should-learn-early  301!
+/blog/what-is-lorem-ipsum  /blog  301!
+/category/*  /blog  301!
+/testimonial-item/*  /  301!
+
+# Single-page app: Angular's router handles every other path.
+/*  /index.html  200

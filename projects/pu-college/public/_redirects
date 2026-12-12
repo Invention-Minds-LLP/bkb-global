@@ -1,0 +1,48 @@
+# BKG PU College: old WordPress addresses move permanently to their new pages.
+# Netlify matches with and without a trailing slash.
+/chairmans-message  /about/chairman  301!
+/our-mission-vision  /about  301!
+/why-bkg  /about  301!
+/leadership  /about  301!
+/campus  /about/campus  301!
+/vr-tour  /about/campus  301!
+/academics  /courses  301!
+/curriculum  /courses  301!
+/jee  /courses/entrance-exams  301!
+/jee-advanced  /courses/entrance-exams  301!
+/neet  /courses/entrance-exams  301!
+/neet-long-term  /admissions  301!
+/kcet  /courses/entrance-exams  301!
+/kcet-2  /courses/entrance-exams  301!
+/comed-k  /courses/entrance-exams  301!
+/bitsat  /courses/entrance-exams  301!
+/afmc  /courses/entrance-exams  301!
+/nata  /courses/entrance-exams  301!
+/kvpy  /courses/entrance-exams  301!
+/cafoundation-and-commerces-olympiads  /courses/entrance-exams  301!
+/life-bkg  /campus-life  301!
+/student-life  /campus-life  301!
+/covid-19  /campus-life  301!
+/front-office  /admissions  301!
+/apply-now  /admissions/apply  301!
+/fees-structure  /admissions  301!
+/fees-structure-2  /admissions  301!
+/fee-structure  /admissions  301!
+/contact-us  /contact  301!
+/bkg_happenings  /results  301!
+/blog/lorem-ipsum  /blog  301!
+/blog/what-is-kvpy-complete-guide-for-beginners-eligibility-preparation-benefits  /courses/entrance-exams  301!
+/category/*  /blog  301!
+/testimonial-item/*  /results  301!
+
+# School pages that were copied onto the old college site belong on the school website.
+/foundation  https://bkgglobalschool.com/academics/early-years  301!
+/early-year  https://bkgglobalschool.com/academics/primary  301!
+/middle-year  https://bkgglobalschool.com/academics/middle-high  301!
+/kkare  https://bkgglobalschool.com/academics/kkare  301!
+/mandatory-public-disclosure  https://bkgglobalschool.com/mandatory-public-disclosure  301!
+/calendar  https://bkgglobalschool.com/happenings/calendar  301!
+/events  https://bkgglobalschool.com/happenings/calendar  301!
+
+# Single-page app: Angular's router handles every other path.
+/*  /index.html  200

@@ -2,7 +2,8 @@ import { Component, inject, input, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Router } from '@angular/router';
 import { sendNetlifyForm } from './netlify-forms';
-import { CONTACT, StageOption } from './school-data';
+import { StageOption } from './school-data';
+import { SITE } from './site';
 
 export type { StageOption } from './school-data';
 
@@ -24,7 +25,8 @@ export class VisitForm {
 
   private readonly fb = inject(FormBuilder);
   private readonly router = inject(Router);
-  protected readonly contact = CONTACT;
+  private readonly phones = inject(SITE).contact.phones;
+  protected readonly contact = { phone1: this.phones[0], phone2: this.phones[1] ?? this.phones[0] };
   protected readonly status = signal<'idle' | 'sending' | 'sent' | 'failed'>('idle');
   protected readonly submitted = signal(false);
 

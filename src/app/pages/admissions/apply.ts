@@ -5,7 +5,8 @@ import { Icon } from '../../shared/icon';
 import { PageHero } from '../../shared/page-hero';
 import { RevealDirective } from '../../shared/reveal.directive';
 import { CONTACT } from '../../shared/school-data';
-import { ACADEMIC_YEAR, ApplicationForm } from './application-form';
+import { ApplicationForm } from '../../shared/application-form';
+import { ACADEMIC_YEAR, SCHOOL_APPLICATION } from './application-form';
 
 /* Information asked for on the application form. */
 const NEEDED = [
@@ -40,7 +41,7 @@ const AFTER = [
         <div class="form-card" appReveal revealFrom="up">
           <p class="eyebrow">Application form · {{ year }}</p>
           <h2 class="section-title" id="form-title">Student application</h2>
-          <app-application-form />
+          <app-application-form [config]="application" />
         </div>
 
         <aside class="side" aria-label="Before you start">
@@ -92,6 +93,7 @@ const AFTER = [
 })
 export class ApplyPage {
   protected readonly year = ACADEMIC_YEAR;
+  protected readonly application = SCHOOL_APPLICATION;
   protected readonly needed = NEEDED;
   protected readonly after = AFTER;
   protected readonly contact = CONTACT;

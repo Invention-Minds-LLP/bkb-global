@@ -1,8 +1,7 @@
 import { Component, DestroyRef, afterNextRender, inject, signal } from '@angular/core';
 import { NavigationEnd, Router, RouterLink } from '@angular/router';
 import { filter } from 'rxjs';
-import { CONTACT } from '../shared/school-data';
-import { NAV, NavGroup } from './nav';
+import { NavGroup, SITE } from '../shared/site';
 
 @Component({
   selector: 'app-site-header',
@@ -12,8 +11,7 @@ import { NAV, NavGroup } from './nav';
   host: { '(document:keydown.escape)': 'closeAll()' },
 })
 export class SiteHeader {
-  protected readonly nav = NAV;
-  protected readonly contact = CONTACT;
+  protected readonly site = inject(SITE);
   protected readonly menuOpen = signal(false);
   protected readonly openGroup = signal<string | null>(null);
   protected readonly scrolled = signal(false);

@@ -17,10 +17,10 @@ interface Person {
 /* Names and roles from the school's Leadership page and the Chairman's message. */
 const PEOPLE: Person[] = [
   { name: 'Sri B. Kumara Gouda', role: 'Founder, BKG Group', note: '1924–2009', photo: 'images/bkg/founder.jpg', initials: 'KG' },
-  { name: 'Smt. B. Kamalamma', role: 'Founder', initials: 'BK' },
+  { name: 'Smt. B. Kamalamma', role: 'Founder', photo: 'images/bkg/people/founder-b-kamalamma.jpg', initials: 'BK' },
   { name: 'Sri B. Rudra Gouda', role: 'Chairman & Managing Trustee', photo: 'images/bkg/chairman-portrait.webp', initials: 'RG',
     link: { label: 'Read his message', to: '/about/chairman' } },
-  { name: 'Sri B. Naganagouda', role: 'Trustee', initials: 'BN' },
+  { name: 'Sri B. Naganagouda', role: 'Trustee', photo: 'images/bkg/people/trustee-b-naganagouda.jpg', initials: 'BN' },
   { name: 'Sri B. K. Basavaraj', role: 'Trustee', photo: 'images/bkg/people/trustee-bk-basavaraj.jpg', initials: 'KB' },
   { name: 'Sri K V Mohan Rao', role: 'Principal', note: 'M.Sc, B.Ed', initials: 'MR' },
 ];

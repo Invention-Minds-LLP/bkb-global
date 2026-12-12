@@ -1,8 +1,8 @@
-import { Component, input } from '@angular/core';
+import { Component, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { Particles } from './particles';
 import { RevealDirective } from './reveal.directive';
-import { CONTACT } from './school-data';
+import { SITE } from './site';
 
 /**
  * The closing band of every inner page: admissions call to action on navy,
@@ -16,16 +16,16 @@ import { CONTACT } from './school-data';
       <app-particles [density]="1.3" [opacity]="0.6" />
       <div class="wrap row">
         <div appReveal revealFrom="left">
-          <p class="eyebrow">Admissions 2027–28</p>
-          <h2 id="cta-title">{{ heading() }}</h2>
-          <p class="text">{{ text() }}</p>
+          <p class="eyebrow">{{ site.cta.eyebrow }}</p>
+          <h2 id="cta-title">{{ heading() || site.cta.heading }}</h2>
+          <p class="text">{{ text() || site.cta.text }}</p>
         </div>
         <div class="actions" appReveal="150" revealFrom="right">
-          <a class="btn btn-gold" routerLink="/admissions" fragment="enquiry">
-            Book a campus visit
+          <a class="btn btn-gold" [routerLink]="site.cta.button.link" [fragment]="site.cta.button.fragment">
+            {{ site.cta.button.label }}
             <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
-          <a class="btn btn-outline-light" [href]="contact.phone1.href">Call {{ contact.phone1.label }}</a>
+          <a class="btn btn-outline-light" [href]="site.contact.phones[0].href">Call {{ site.contact.phones[0].label }}</a>
         </div>
       </div>
     </section>
@@ -72,7 +72,8 @@ import { CONTACT } from './school-data';
   `,
 })
 export class CtaBand {
-  readonly heading = input('See BKG for yourself');
-  readonly text = input('Visit the campus in Sandur, meet the teachers and ask about day and residential places.');
-  protected readonly contact = CONTACT;
+  /** Defaults to the site's closing band text. */
+  readonly heading = input('');
+  readonly text = input('');
+  protected readonly site = inject(SITE);
 }

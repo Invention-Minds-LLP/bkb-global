@@ -1,21 +1,7 @@
-/* Site navigation. */
+/* BKG Global School site navigation. */
+import { NavGroup } from '../shared/site';
 
-export interface NavLink {
-  label: string;
-  link: string;
-  fragment?: string;
-  note?: string;
-}
-
-export interface NavGroup {
-  key: string;
-  label: string;
-  /** Route prefix that marks this group as current. */
-  base: string;
-  link?: string;
-  fragment?: string;
-  children?: NavLink[];
-}
+export type { NavGroup, NavLink } from '../shared/site';
 
 export const NAV: NavGroup[] = [
   { key: 'about', label: 'About', base: '/about', children: [

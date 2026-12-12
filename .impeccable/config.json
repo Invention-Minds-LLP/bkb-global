@@ -81,6 +81,16 @@
         "value": "times new roman",
         "createdAt": "2026-12-08T10:41:49.701Z",
         "reason": "user confirmed: user asked for Times New Roman on all headings h1-h6 (2026-12-08)"
+      },
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "src/app/layout/site-footer.html",
+          "src/app/layout/site-header.html"
+        ],
+        "createdAt": "2026-12-11T12:15:27.766Z",
+        "reason": "Logo src is bound from the SITE config ([src]=site.logo.src), which the static detector cannot read"
       }
     ]
   }
