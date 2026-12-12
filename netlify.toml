@@ -1,6 +1,7 @@
 # One repository, two Netlify sites:
 #   BKG Global School  (bkgglobalschool.com)  environment variable SITE = school
-#   BKG PU College     (bkgpucollege.com)     environment variable SITE = pu
+#   BKG PU College     (bkgpucollege.com)     environment variable SITE = pu  (or ANGULAR_PROJECT = pu-college)
+# Both Angular projects output to dist/site (angular.json), so Netlify's Angular plugin accepts the publish folder.
 # Each site's redirects and security headers live in its own _redirects and _headers files:
 #   school: public/_redirects, public/_headers
 #   PU:     projects/pu-college/public/_redirects, projects/pu-college/public/_headers

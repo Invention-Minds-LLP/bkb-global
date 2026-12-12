@@ -51,7 +51,8 @@
             ],
             "styles": [
               "src/styles.css"
-            ]
+            ],
+            "outputPath": "dist/site"
           },
           "configurations": {
             "production": {
@@ -150,7 +151,8 @@
             "styles": [
               "src/styles.css"
             ],
-            "index": "projects/pu-college/src/index.html"
+            "index": "projects/pu-college/src/index.html",
+            "outputPath": "dist/site"
           },
           "configurations": {
             "production": {

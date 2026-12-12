@@ -5,11 +5,18 @@
 import { execFileSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 
+// Both projects build to dist/site (angular.json outputPath), which Netlify's Angular plugin checks against
+// the publish folder. ANGULAR_PROJECT (the plugin's own variable) is accepted as well as SITE.
 const PROJECTS = { school: 'bkb-global', pu: 'pu-college' };
+const fromPlugin = Object.values(PROJECTS).includes(process.env.ANGULAR_PROJECT) ? process.env.ANGULAR_PROJECT : '';
 const site = (process.env.SITE || 'school').toLowerCase();
-const project = PROJECTS[site];
+const project = fromPlugin || PROJECTS[site];
 if (!project) {
   console.error(`Unknown SITE "${site}". Use one of: ${Object.keys(PROJECTS).join(', ')}.`);
+  process.exit(1);
+}
+if (fromPlugin && process.env.SITE && PROJECTS[site] !== fromPlugin) {
+  console.error(`SITE=${site} and ANGULAR_PROJECT=${fromPlugin} disagree. Set one of them, or make them match.`);
   process.exit(1);
 }
 
