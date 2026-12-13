@@ -13,7 +13,7 @@ const COMPETENCIES = [
     icon: 'M9 3h6M10 3v6l-5 8.6A2.2 2.2 0 0 0 7 21h10a2.2 2.2 0 0 0 2-3.4L14 9V3M7.5 15h9' },
   { skill: 'Analysing', how: 'Project work, model making and observation from the early years.',
     icon: 'M3 20h18M6 16v-5M11 16V7M16 16v-8M21 16V4' },
-  { skill: 'Deciding', how: 'A comprehensive life skills programme for confident, independent choices.',
+  { skill: 'Deciding', how: 'A comprehensive life-skills programme for confident, independent choices.',
     icon: 'M12 3v6M12 9l-6 6v6M12 9l6 6v6M4 21h4M16 21h4' },
   { skill: 'Organising', how: 'A life-skill studio that teaches organisation, independence and etiquette.',
     icon: 'M4 5h16M4 12h16M4 19h10M18 17l2 2 3-4' },
@@ -36,7 +36,7 @@ const COMPETENCIES = [
           <p class="section-lede">At BKG, the uniqueness of every student is recognised, nurtured and showcased. We
             empower children to learn, organise, decide, question, reason, analyse and build teams, so they face global
             challenges with confidence and communicate effectively.</p>
-          <p class="body">Our aim is young, confident citizens with a sense of accountability towards society: independent,
+          <p class="body">Our aim is to raise young, confident citizens with a sense of accountability towards society: independent,
             self-motivated, respectful of every culture, and ready to lead.</p>
           <blockquote class="pull">“Education is not preparation for life; education is life itself.”</blockquote>
         </div>

@@ -12,7 +12,7 @@ import { ALUMNI, BOARD_RESULTS, COMMERCE_RESULTS, JEE_RESULTS, MORE_RANKS } from
   imports: [PageHero, CtaBand, RevealDirective, Particles, CountUpDirective, AchieversSection],
   template: `
     <app-page-hero title="Results" kicker="Our achievements" image="images/pu/investiture.jpg" focus="50% 40%"
-      lede="Proven results in the PU board exams, JEE, NEET, K-CET and the commerce professional exams."
+      lede="Proven results in the PU board exams, JEE, NEET, KCET and the commerce professional exams."
       [crumbs]="[{ label: 'Results' }]" />
 
     <section class="pg-section" aria-labelledby="board-title">
@@ -50,7 +50,7 @@ import { ALUMNI, BOARD_RESULTS, COMMERCE_RESULTS, JEE_RESULTS, MORE_RANKS } from
       <div class="wrap">
         <div class="pg-head center">
           <p class="eyebrow" appReveal>Entrance exams</p>
-          <h2 class="section-title light" id="ent-title" appReveal="80">JEE, K-CET and NATA ranks</h2>
+          <h2 class="section-title light" id="ent-title" appReveal="80">JEE, KCET and NATA ranks</h2>
         </div>
         <ol class="jee">
           @for (r of jee; track r.year; let i = $index) {

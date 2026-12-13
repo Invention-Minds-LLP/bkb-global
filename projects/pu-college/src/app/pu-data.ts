@@ -35,10 +35,10 @@ export interface Combination {
 /* Combinations from the enquiry form and flyers; integrated programmes from the flyers. */
 export const COMBINATIONS: Combination[] = [
   { code: 'PCMB', stream: 'Science', subjects: ['Physics', 'Chemistry', 'Mathematics', 'Biology'],
-    programmes: ['NEET + K-CET', 'JEE (Main and Advanced) + K-CET', 'K-CET'],
+    programmes: ['NEET + KCET', 'JEE (Main and Advanced) + KCET', 'KCET'],
     leadsTo: 'Medicine, dentistry, AYUSH, agriculture, veterinary science and engineering.' },
   { code: 'PCMCs', stream: 'Science', subjects: ['Physics', 'Chemistry', 'Mathematics', 'Computer Science'],
-    programmes: ['JEE (Main and Advanced) + K-CET', 'K-CET'],
+    programmes: ['JEE (Main and Advanced) + KCET', 'KCET'],
     leadsTo: 'Engineering, architecture, planning and computing.' },
   { code: 'EABS', stream: 'Commerce', subjects: ['Economics', 'Accountancy', 'Business Studies', 'Statistics'],
     programmes: ['CA Foundation', 'CMA Foundation', 'CS (CSEET)'],
@@ -72,7 +72,7 @@ export const EXAMS: Exam[] = [
     text: 'Students who qualify in JEE Main can sit JEE Advanced, the final screening for admission to the IITs.' },
   { id: 'neet', name: 'NEET (UG)', full: 'National Eligibility cum Entrance Test', stream: 'Science',
     text: 'The national entrance exam, conducted by the National Testing Agency, for MBBS, BDS and other undergraduate medical courses in government and private colleges.' },
-  { id: 'kcet', name: 'K-CET', full: 'Karnataka Common Entrance Test', stream: 'Science',
+  { id: 'kcet', name: 'KCET', full: 'Karnataka Common Entrance Test', stream: 'Science',
     text: 'Conducted by the Karnataka Examinations Authority for engineering, technology, pharmacy, agriculture (farm science) and veterinary courses in Karnataka.' },
   { id: 'comedk', name: 'COMEDK UGET', full: 'Consortium of Medical, Engineering and Dental Colleges of Karnataka', stream: 'Science',
     text: 'The entrance test for engineering and architecture at the many private colleges in Karnataka that accept COMEDK scores.' },
@@ -116,17 +116,17 @@ export const JEE_RESULTS = [
   { year: '2021–22', name: 'Ananya I Shirol', air: '8750', category: 'OBC-NCL', note: '96.31 percentile' },
 ];
 
-/* Other JEE, K-CET and NATA ranks (2025–26 admissions flyer). */
+/* Other JEE, KCET and NATA ranks (2025–26 admissions flyer). */
 export const MORE_RANKS = [
   { name: 'Harish Gouda', exam: 'JEE Main', rank: 'AIR 1735' },
   { name: 'Hoysala Naik', exam: 'JEE Main', rank: 'AIR 3353 (ST)' },
   { name: 'Akash Talavar', exam: 'JEE Main', rank: 'AIR 7816 (ST)' },
   { name: 'Deepa Shivamurthy', exam: 'JEE Main', rank: 'AIR 7854 (ST)' },
   { name: 'Samyuktha', exam: 'NATA', rank: 'AIR 8798' },
-  { name: 'Ananya I Shirol', exam: 'K-CET', rank: 'B.Sc Agri 413 · Engg 1043' },
-  { name: 'Karishma B', exam: 'K-CET', rank: 'Engg 2818' },
-  { name: 'Akanksha K', exam: 'K-CET', rank: 'B.Sc Agri 4034 · Engg 6490' },
-  { name: 'N Md Akhil', exam: 'K-CET', rank: 'Engg 5276' },
+  { name: 'Ananya I Shirol', exam: 'KCET', rank: 'B.Sc Agriculture 413 · Engineering 1043' },
+  { name: 'Karishma B', exam: 'KCET', rank: 'Engineering 2818' },
+  { name: 'Akanksha K', exam: 'KCET', rank: 'B.Sc Agriculture 4034 · Engineering 6490' },
+  { name: 'N Md Akhil', exam: 'KCET', rank: 'Engineering 5276' },
 ];
 
 /* Commerce professional-exam results of alumni (2025–26 admissions flyer). */
@@ -144,11 +144,11 @@ export const ALUMNI = [
   { name: 'P Sharanya', course: 'MBBS', college: 'Vijayanagara Institute of Medical Sciences, Ballari' },
   { name: 'Santosh Kumar R', course: 'MBBS', college: 'Chamarajanagar Institute of Medical Sciences' },
   { name: 'Ramprasad', course: 'MBBS', college: 'Khaja Bandanawaz Institute of Medical Sciences, Kalaburagi' },
-  { name: 'Ananya I Shirol', course: 'CS Engg', college: 'RV College of Engineering, Bengaluru' },
-  { name: 'N Md Akhil', course: 'CS Engg', college: 'RV College of Engineering, Bengaluru' },
-  { name: 'Vidwath B R', course: 'CS Engg', college: 'PES University, Bengaluru' },
+  { name: 'Ananya I Shirol', course: 'CS Engineering', college: 'RV College of Engineering, Bengaluru' },
+  { name: 'N Md Akhil', course: 'CS Engineering', college: 'RV College of Engineering, Bengaluru' },
+  { name: 'Vidwath B R', course: 'CS Engineering', college: 'PES University, Bengaluru' },
   { name: 'Samyuktha', course: 'B.Arch', college: 'BMS College of Architecture, Bengaluru' },
-  { name: 'Akhilesh K M', course: 'CS Engg', college: 'SJCE, Mysuru' },
+  { name: 'Akhilesh K M', course: 'CS Engineering', college: 'SJCE, Mysuru' },
   { name: 'Ganesh Jain', course: 'BFM', college: 'Mumbai University' },
   { name: 'Prasanna Machakanur', course: 'BBA', college: 'PES University, Bengaluru' },
 ];

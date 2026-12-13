@@ -19,7 +19,7 @@ const CORNERS: Corner[] = [
   { title: 'Thinking & reasoning', lead: 'Mental intelligence at the centre: questioning, enquiry, independent thinking and a scientific temper.',
     points: ['Seminars, debates, quizzes and group discussion', 'Research, experiments and model making', 'Self and peer assessment'],
     icon: 'M9.5 17.5h5M10.5 20.5h3M12 3a6 6 0 0 0-3.9 10.6c.8.7 1.3 1.6 1.4 2.9h5c.1-1.3.6-2.2 1.4-2.9A6 6 0 0 0 12 3z' },
-  { title: 'Leadership & life skills', lead: 'Children learn to decide, organise and lead, with a comprehensive life skills programme.',
+  { title: 'Leadership & life skills', lead: 'Children learn to decide, organise and lead, with a comprehensive life-skills programme.',
     points: ['Decision-making, team-building and communication', 'Life-skill studio: organisation, independence, etiquette', 'Accountability towards society'],
     icon: 'M12 3l2.6 5.4 5.9.9-4.3 4.1 1 5.9L12 16.5 6.8 19.3l1-5.9-4.3-4.1 5.9-.9z' },
   { title: 'Technology', lead: 'Pioneers of digital learning in rural areas, upgrading technology to keep pace with the times.',

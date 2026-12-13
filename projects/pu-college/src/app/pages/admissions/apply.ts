@@ -11,7 +11,7 @@ import { ADMISSION_YEAR, PU_CONTACT } from '../../pu-data';
 /* Information asked for on the PU application form. */
 const NEEDED = [
   'A passport-size photo of the student (JPG or PNG, up to 2 MB)',
-  'The programme and combination you want, and day scholar or hostel',
+  'The programme and combination you want, and whether the student will be a day scholar or a hosteller',
   'Class 10 school and board, and your expected Class 10 percentage',
   'Class 9 and Class 10 marks in Science and Mathematics',
   'Whether the student is from the Kalyana Karnataka region (Article 371(J))',
@@ -30,7 +30,7 @@ const AFTER = [
   imports: [PageHero, CtaBand, RevealDirective, RouterLink, Icon, ApplicationForm],
   template: `
     <app-page-hero title="Apply online" [kicker]="'Admissions ' + year" image="images/pu/study-hall.jpg" focus="50% 45%"
-      [lede]="'Apply for 1st PU ' + year + ' in four short steps. Keep the details listed beside the form to hand.'"
+      [lede]="'Apply for 1st PU ' + year + ' in five short steps. Keep the details listed beside the form to hand.'"
       [crumbs]="[{ label: 'Admissions', link: '/admissions' }, { label: 'Apply online' }]" />
 
     <section class="pg-section" aria-labelledby="form-title">

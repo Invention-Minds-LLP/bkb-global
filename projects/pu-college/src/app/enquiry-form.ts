@@ -5,7 +5,7 @@ import { sendNetlifyForm } from '../../../../src/app/shared/netlify-forms';
 import { COURSE_TYPES, PU_CONTACT } from './pu-data';
 
 /* Fields from the BKG PU College enquiry form on bkgedu.in. Sent to Netlify Forms as "pu-enquiry". */
-const PROGRAMMES = ['NEET + K-CET', 'JEE (Main and Advanced) + K-CET', 'K-CET', 'Commerce + CA / CS / CMA'];
+const PROGRAMMES = ['NEET + KCET', 'JEE (Main and Advanced) + KCET', 'KCET', 'Commerce + CA / CS / CMA'];
 const BOARDS = ['SSLC (State)', 'CBSE', 'ICSE', 'Other'];
 const SOURCES = ['Newspaper', 'A BKG parent or student', 'Website', 'Hoarding or banner', 'Corporate tie-up', 'Exhibition or seminar', 'Social media'];
 /** Indian mobile number; spaces and dashes allowed. */

@@ -19,7 +19,7 @@ const PILLARS = [
   { title: 'Mentoring and assessment', icon: 'users',
     text: 'Collaborative learning with a mentoring and monitoring system, and peer and self assessment.' },
   { title: 'Board and competitive exams', icon: 'cap',
-    text: 'The CBSE board syllabus is taught with a competitive approach, with an optional JEE/NEET programme from Grade 6.' },
+    text: 'The CBSE board syllabus is taught with a competitive approach, with an optional JEE/NEET programme from Class 6.' },
 ];
 
 @Component({

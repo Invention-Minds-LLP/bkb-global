@@ -9,7 +9,7 @@ import { RevealDirective } from '../../../../../../src/app/shared/reveal.directi
 /* Text from the home and leadership pages of bkgpucollege.com and the admission flyers. */
 const PILLARS = [
   { icon: 'users', title: 'In-house faculty', text: 'The same in-house faculty teach the PU board syllabus and prepare students for the entrance exams.' },
-  { icon: 'flask', title: 'Integrated programmes', text: 'JEE, NEET, K-CET, NATA and IISER preparation for Science; CA, CMA and CS Foundation for Commerce.' },
+  { icon: 'flask', title: 'Integrated programmes', text: 'JEE, NEET, KCET, NATA and IISER preparation for Science; CA, CMA and CS Foundation for Commerce.' },
   { icon: 'clock', title: 'Tested every week', text: 'A PU-level test every Friday and a competitive model exam every Monday, with results shared with parents.' },
   { icon: 'home', title: 'Day and residential', text: 'Separate hostels for boys and girls, with extended study hours monitored by senior lecturers.' },
   { icon: 'star', title: 'Scholarships', text: 'Up to 100% of the tuition fee waived for talented students from financially less privileged families.' },
@@ -39,7 +39,7 @@ const PEOPLE = [
           <h2 class="section-title" id="who-title" appReveal="80" revealFrom="left">Learning for life</h2>
           <div class="prose" appReveal="140" revealFrom="left">
             <p>BKG PU College aims to provide a stimulating learning environment of very high standards within the formal
-              State curriculum. We believe that college life should not be valued for itself, but as a preparation for
+              State curriculum. We believe that college life should be valued not for itself, but as a preparation for
               adulthood.</p>
             <p>Our students learn from experienced, dedicated, caring, committed and creative faculty and staff, who
               understand learners and trust them to learn and excel. Our teachers are role models for young minds.</p>

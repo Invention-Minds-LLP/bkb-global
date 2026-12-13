@@ -48,7 +48,7 @@ const HIGHLIGHTS = [
         <div class="wrap hero-inner">
           <div class="hero-copy">
             <p class="hero-kicker">BKG PU College · Sandur</p>
-            <h1 id="hero-title">Proven results in the PU board, <em>JEE, NEET and K-CET</em></h1>
+            <h1 id="hero-title">Proven results in the PU board, <em>JEE, NEET and KCET</em></h1>
             <p class="hero-lede">A day and residential PU college for boys and girls, with Science and Commerce and an integrated
               programme for the entrance exams that come next.</p>
             <div class="hero-actions">
@@ -106,7 +106,7 @@ const HIGHLIGHTS = [
         <ul class="wrap figures-row">
           @for (f of figures; track f.label; let i = $index) {
             <li appReveal="{{ i * 120 }}" revealFrom="zoom">
-              <p class="figure-value"><span [appCountUp]="f.value">{{ f.value }}</span><small>{{ f.unit }}</small></p>
+              <p class="figure-value"><span [appCountUp]="f.value">{{ f.value }}</span>{{ f.unit.startsWith('/') ? '' : ' ' }}<small>{{ f.unit }}</small></p>
               <p class="figure-label">{{ f.label }}</p>
             </li>
           }

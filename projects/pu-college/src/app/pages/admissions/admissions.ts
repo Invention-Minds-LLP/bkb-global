@@ -116,7 +116,7 @@ const STEPS = [
           <ul class="offices">
             <li class="pg-card" appReveal="180" revealFrom="left">
               <span class="pg-icon"><app-icon name="pin" /></span>
-              <h3>College, Sandur</h3>
+              <h3>College campus, Sandur</h3>
               <p>@for (l of contact.address; track l) { {{ l }}<br /> }</p>
               <p>@for (p of contact.phones; track p.label) { <a [href]="p.href">{{ p.label }}</a><br /> }</p>
             </li>

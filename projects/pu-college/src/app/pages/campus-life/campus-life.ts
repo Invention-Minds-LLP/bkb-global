@@ -20,7 +20,7 @@ import { FOOD, HOSTEL, SAFETY, SPORTS } from '../../pu-data';
           <p class="eyebrow" appReveal revealFrom="left">Residential programme</p>
           <h2 class="section-title" id="hostel-title" appReveal="80" revealFrom="left">Hostels for boys and girls</h2>
           <div class="prose" appReveal="140" revealFrom="left">
-            <p>Being a residential campus, the BKG Group of Institutions provides separate hostels for boys and girls within
+            <p>As the campus is residential, the BKG Group of Institutions provides separate hostels for boys and girls within
               the campus. Academics and co-curricular activities are planned so that students feel comfortable in the
               residential programme: a home away from home.</p>
           </div>

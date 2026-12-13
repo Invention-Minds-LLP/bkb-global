@@ -35,15 +35,15 @@ const TRACKS: Track[] = [
     { name: 'Sumedha Patil', photo: 'sumedha', headline: { label: 'Percentage', value: '98%' }, stats: [{ label: 'State rank', value: '11th' }, { label: 'District rank', value: '5th' }, { label: 'Stream', value: 'Commerce' }] },
   ] },
   { id: 'kcet', label: 'KCET', blurb: 'Karnataka Common Entrance Test ranks', people: [
-    { name: 'Yashwanth Sai Gudapatti', photo: 'yashwanth', alumni: true, headline: { label: 'BSc Agriculture', value: '145' }, stats: [rank('Engineering', 333), rank('BNYS', 535), rank('BVSc', 1206)] },
+    { name: 'Yashwanth Sai Gudapatti', photo: 'yashwanth', alumni: true, headline: { label: 'B.Sc Agriculture', value: '145' }, stats: [rank('Engineering', 333), rank('BNYS', 535), rank('BVSc', 1206)] },
     { name: 'Jashwanth M R', photo: 'jashwanth', headline: { label: 'Engineering', value: '3990' }, stats: [] },
     { name: 'E Abhinav', photo: 'abhinav', headline: { label: 'Engineering', value: '7676' }, stats: [] },
     { name: 'Sai Dhanareddy', photo: 'sai', headline: { label: 'Engineering', value: '11091' }, stats: [] },
     { name: 'Anshika Singh', photo: 'anshika', headline: { label: 'BPO', value: '5803' }, stats: [rank('Engineering', 20164)] },
-    { name: 'Uday Kumar Meti', photo: 'uday', headline: { label: 'BPT', value: '17901' }, stats: [rank('BSc AHS', 17901), rank('D-Pharma', 17904)] },
+    { name: 'Uday Kumar Meti', photo: 'uday', headline: { label: 'BPT', value: '17901' }, stats: [rank('B.Sc AHS', 17901), rank('D-Pharma', 17904)] },
     { name: 'Naveen Kumar', photo: 'naveen', headline: { label: 'Food Science', value: '17584' }, stats: [rank('BPT', 18109), rank('D-Pharma', 18112), rank('Engineering', 20558)] },
-    { name: 'Sharon Shiney K', photo: 'sharon', headline: { label: 'BPT', value: '5313' }, stats: [rank('BSc AHS', 5313), rank('D-Pharma', 5314), rank('BPO', 12800), rank('Engineering', 22756)] },
-    { name: 'P Channaveera Prabhu', photo: 'channaveera', headline: { label: 'Veterinary Science', value: '4276' }, stats: [rank('BSc Agriculture', 4861), rank('Food Science', 4861), rank('BPT', 6699), rank('BSc AHS', 6699)] },
+    { name: 'Sharon Shiney K', photo: 'sharon', headline: { label: 'BPT', value: '5313' }, stats: [rank('B.Sc AHS', 5313), rank('D-Pharma', 5314), rank('BPO', 12800), rank('Engineering', 22756)] },
+    { name: 'P Channaveera Prabhu', photo: 'channaveera', headline: { label: 'Veterinary Science', value: '4276' }, stats: [rank('B.Sc Agriculture', 4861), rank('Food Science', 4861), rank('BPT', 6699), rank('B.Sc AHS', 6699)] },
   ] },
   { id: 'neet', label: 'NEET', blurb: 'Medical, dental and Ayurveda seats through NEET', people: [
     neet('Riddhi Taleda', 'riddhi-t', 'Kempegowda Institute of Medical Sciences (KIMS) Bangalore', 'Medicine'),
@@ -69,7 +69,7 @@ const HIGHLIGHTS = [
   { track: 'commerce', person: 0, value: '99%', text: 'Top score in PU Commerce, state rank 7' },
   { track: 'jee', person: 0, value: 'AIR 2', text: 'All India rank in the IISER Aptitude Test' },
   { track: 'neet', person: 0, value: '8', text: 'Medical, dental and Ayurveda seats via NEET' },
-  { track: 'kcet', person: 0, value: '145', text: 'Best KCET rank, BSc Agriculture' },
+  { track: 'kcet', person: 0, value: '145', text: 'Best KCET rank, B.Sc Agriculture' },
 ];
 
 @Component({

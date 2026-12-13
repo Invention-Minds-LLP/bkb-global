@@ -10,7 +10,7 @@ import { RevealDirective } from '../../shared/reveal.directive';
 const SAFETY = [
   { title: 'CCTV surveillance centre', icon: 'camera', text: 'The campus is watched round the clock from a CCTV surveillance centre.' },
   { title: 'RFID tracking', icon: 'shield', text: 'Students are tracked with RFID on campus.' },
-  { title: 'Fire and emergency drills', icon: 'clock', text: 'Regular drills under the Disaster Management Program.' },
+  { title: 'Fire and emergency drills', icon: 'clock', text: 'Regular drills under the Disaster Management Programme.' },
   { title: 'Trained staff', icon: 'users', text: 'Wardens and the staff nurse are trained to respond to emergencies.' },
 ];
 
@@ -87,7 +87,7 @@ const TRANSPORT = [
             @for (t of transport; track t; let i = $index) { <li appReveal="{{ 140 + i * 60 }}" revealFrom="right">{{ t }}</li> }
           </ul>
           <p class="pg-note" appReveal="460">Vegetarian meals are planned by expert dieticians, with purified water and
-            produce from the school's own farms. <a routerLink="/boarding">More on residential life</a>.</p>
+            produce from the school’s own farms. <a routerLink="/boarding">More on residential life</a>.</p>
         </div>
       </div>
     </section>

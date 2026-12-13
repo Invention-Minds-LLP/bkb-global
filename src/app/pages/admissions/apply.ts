@@ -33,7 +33,7 @@ const AFTER = [
   imports: [PageHero, CtaBand, RevealDirective, RouterLink, Icon, ApplicationForm],
   template: `
     <app-page-hero title="Apply online" [kicker]="'Admissions ' + year" image="computer-lab.jpg" focus="50% 45%"
-      [lede]="'Register your child for ' + year + ' here, in four short steps. Keep the details listed beside the form to hand.'"
+      [lede]="'Register your child for ' + year + ' here, in five short steps. Keep the details listed beside the form to hand.'"
       [crumbs]="[{ label: 'Admissions', link: '/admissions' }, { label: 'Apply online' }]" />
 
     <section class="pg-section" aria-labelledby="form-title">

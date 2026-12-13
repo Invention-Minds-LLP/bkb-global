@@ -6,7 +6,7 @@ import { RevealDirective } from '../../../../../../src/app/shared/reveal.directi
 
 /* The full message from the "Chairman's message" page of bkgpucollege.com. */
 const LETTER = [
-  'I feel nostalgic when I recollect my childhood days. Being a student from a rural background, my learning started with jumping in puddles, playing in mud, building sandcastles, sharing emotions and playing with friends. All this taught me team spirit, loyalty and sincere work.',
+  'I feel nostalgic when I recollect my childhood days. As I come from a rural background, my learning started with jumping in puddles, playing in mud, building sandcastles, sharing emotions and playing with friends. All this taught me team spirit, loyalty and sincere work.',
   'With changing times, the approach to teaching and learning changed, as did schooling, from Gurukulas to Global Schools.',
   'I have always believed that better education can bring a positive change in society.',
   'Our institution aims at grooming each student academically, socially and spiritually, so that they become confident and well-balanced citizens of the world.',

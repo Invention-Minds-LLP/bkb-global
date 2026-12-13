@@ -9,7 +9,7 @@ import { ADMISSION_YEAR } from './pu-data';
 
 const req = (f: Omit<Field, 'required'>): Field => ({ ...f, required: true });
 
-export const PROGRAMMES = ['PU + NEET', 'PU + JEE', 'PU + K-CET', 'PU Commerce + CA Foundation'];
+export const PROGRAMMES = ['PU + NEET', 'PU + JEE', 'PU + KCET', 'PU Commerce + CA Foundation'];
 export const COMBINATION_CODES = ['PCMB', 'PCMCs', 'EABS'];
 
 const STEPS: Step[] = [
@@ -46,7 +46,7 @@ const STEPS: Step[] = [
     intro: 'The student’s school and marks. If the Class 10 result is not out yet, give the expected marks.',
     groups: [
       { heading: 'School', fields: [
-        req({ name: 'previousSchool', label: 'School studying or studied in', kind: 'text', wide: true }),
+        req({ name: 'previousSchool', label: 'School the student attends or last attended', kind: 'text', wide: true }),
         req({ name: 'syllabus', label: 'Class 10 board', kind: 'select', options: ['SSLC (Karnataka State)', 'CBSE', 'ICSE', 'IGCSE', 'Other state board'] }),
         { name: 'expected10', label: 'Class 10 percentage (or expected)', kind: 'text', inputmode: 'decimal' },
       ] },

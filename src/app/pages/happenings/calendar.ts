@@ -23,7 +23,7 @@ function monthOf(date: string): string {
   imports: [PageHero, CtaBand, RevealDirective, Icon, DatePipe],
   template: `
     <app-page-hero title="Academic calendar 2026–27" kicker="Happenings" image="moment-march.jpg" focus="50% 45%"
-      lede="Assessments, parent–teacher meetings, holidays and celebrations, month by month, from the school's official calendar."
+      lede="Assessments, parent–teacher meetings, holidays and celebrations, month by month, from the school’s official calendar."
       [crumbs]="[{ label: 'Happenings', link: '/happenings' }, { label: 'Academic calendar' }]" />
 
     <section class="pg-section" aria-labelledby="cal-title">
@@ -68,7 +68,7 @@ function monthOf(date: string): string {
             <li class="empty">Nothing in the selected categories this month.</li>
           }
         </ol>
-        <p class="note">Dates are from the school's signed 2026–27 calendar. If a date matters to your plans, please confirm it
+        <p class="note">Dates are from the school’s signed 2026–27 calendar. If a date matters to your plans, please confirm it
           with the school office on 08395-260477.</p>
       </div>
     </section>

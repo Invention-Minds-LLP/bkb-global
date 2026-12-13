@@ -20,7 +20,7 @@ import { BOARD_RESULTS, COMBINATIONS, COURSE_TYPES, LANGUAGES, SUBJECT_TOPS } fr
           <p class="eyebrow" appReveal>Choose your combination</p>
           <h2 class="section-title" id="combo-title" appReveal="80">Three combinations, two streams</h2>
           <p class="section-lede" appReveal="140">Every student also studies English and a second language:
-            {{ languages.slice(1).join(', ') }}.</p>
+            {{ languages.slice(1, -1).join(', ') }} or {{ languages[languages.length - 1] }}.</p>
         </div>
         <ul class="combos">
           @for (c of combinations; track c.code; let i = $index) {

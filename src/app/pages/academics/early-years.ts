@@ -10,8 +10,8 @@ import { StageNav } from './stage-nav';
 const AREAS = [
   ['Role-play corner', 'users'], ['Language and literacy space', 'book'], ['Science experiment hub', 'flask'],
   ['Number concept arena', 'pencil'], ['Flora and fauna', 'leaf'], ['ICT corner', 'monitor'], ['Sandpit', 'sun'],
-  ['Water play area', 'globe'], ['Toys museum', 'star'], ['Puppetry zone', 'heart'], ['Life-skills studio', 'home'],
-  ['Story junction', 'book'], ['Star gazing', 'star'],
+  ['Water play area', 'globe'], ['Toys museum', 'star'], ['Puppetry zone', 'heart'], ['Life-skill studio', 'home'],
+  ['Story junction', 'book'], ['Stargazing', 'star'],
 ].map(([name, icon]) => ({ name, icon }));
 
 @Component({

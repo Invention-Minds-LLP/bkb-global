@@ -15,7 +15,7 @@ const AMENITIES = [
     photo: 'campus-boys-hostel.jpg', alt: 'The boys’ residential block, red brick with a white columned portico' },
   { title: 'Swimming pool', text: 'A swimming pool on campus, where students also put on aquatics displays.',
     photo: 'moment-swimming.jpg', alt: 'Students in the school swimming pool during an aquatics display' },
-  { title: 'Sports grounds', text: 'A 4.5-acre playing area with a 400 m track, indoor and outdoor games for girls and boys.',
+  { title: 'Sports grounds', text: 'A 4.5-acre playing area with a 400 m track, and indoor and outdoor games for girls and boys.',
     photo: 'football.jpg', alt: 'Students playing football in front of the school building' },
   { title: 'Science laboratories', text: 'Experiments, models and research: laboratory-based teaching from the early years.',
     photo: 'science-lab.jpg', alt: 'Students carrying out an experiment in the science lab' },
@@ -75,7 +75,7 @@ const FIGURES = [
       <ul class="wrap">
         @for (f of figures; track f.label; let i = $index) {
           <li appReveal="{{ i * 120 }}" revealFrom="zoom">
-            <p class="value"><span [appCountUp]="f.value">{{ f.value }}</span>{{ f.suffix }}<small>{{ f.unit }}</small></p>
+            <p class="value"><span [appCountUp]="f.value">{{ f.value }}</span>{{ f.suffix }} <small>{{ f.unit }}</small></p>
             <p class="label">{{ f.label }}</p>
           </li>
         }

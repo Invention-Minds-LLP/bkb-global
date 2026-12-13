@@ -85,7 +85,7 @@ const MORE = [
         <div class="pg-head center">
           <p class="eyebrow" appReveal>What we aim for</p>
           <h2 class="section-title" id="aims-title" appReveal="80">Confident decision-makers, ready for global challenges</h2>
-          <p class="section-lede" appReveal="140">Our aim is to make every student competent in eight abilities, and to face the
+          <p class="section-lede" appReveal="140">Our aim is to make every student competent in eight abilities, and able to face the
             world with effective communication skills.</p>
         </div>
         <ul class="aims">
@@ -106,7 +106,7 @@ const MORE = [
       <ul class="wrap">
         @for (f of figures; track f.label; let i = $index) {
           <li appReveal="{{ i * 120 }}" revealFrom="zoom">
-            <p class="value"><span [appCountUp]="f.value">{{ f.value }}</span>{{ f.suffix }}<small>{{ f.unit }}</small></p>
+            <p class="value"><span [appCountUp]="f.value">{{ f.value }}</span>{{ f.suffix }} <small>{{ f.unit }}</small></p>
             <p class="label">{{ f.label }}</p>
           </li>
         }

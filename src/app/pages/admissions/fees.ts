@@ -12,20 +12,20 @@ const MODES = ['RTGS', 'NEFT', 'Demand draft', 'Cheque', 'Credit & debit card'];
 /* "New structure" table of the 2025–26 fee PDF (students admitted from 2024–25 onwards). */
 const FEES = [
   { grade: 'Pre-KG, LKG & UKG', reg: '10,000', school: '35,000', jee: '', hostel: '–', caution: '–' },
-  { grade: 'Grade 1 to 4', reg: '10,000', school: '50,000', jee: '', hostel: '–', caution: '–' },
+  { grade: 'Grades 1 to 4', reg: '10,000', school: '50,000', jee: '', hostel: '–', caution: '–' },
   { grade: 'Grade 5', reg: '10,000', school: '55,000', jee: '', hostel: '90,000', caution: '10,000' },
-  { grade: 'Grade 6 & 7', reg: '10,000', school: '65,000', jee: '10,000', hostel: '90,000', caution: '10,000' },
-  { grade: 'Grade 8 & 9', reg: '10,000', school: '70,000', jee: '10,000', hostel: '90,000', caution: '10,000' },
+  { grade: 'Grades 6 & 7', reg: '10,000', school: '65,000', jee: '10,000', hostel: '90,000', caution: '10,000' },
+  { grade: 'Grades 8 & 9', reg: '10,000', school: '70,000', jee: '10,000', hostel: '90,000', caution: '10,000' },
   { grade: 'Grade 10', reg: '10,000', school: '70,000', jee: '10,000', hostel: '90,000', caution: '10,000' },
 ];
 
 /* "Old structure" table (students admitted before 2024–25). */
 const OLD_FEES = [
   { grade: 'LKG & UKG', school: '35,000', jee: '', hostel: '–' },
-  { grade: 'Grade 1 to 4', school: '47,500', jee: '', hostel: '–' },
+  { grade: 'Grades 1 to 4', school: '47,500', jee: '', hostel: '–' },
   { grade: 'Grade 5', school: '52,500', jee: '', hostel: '90,000' },
-  { grade: 'Grade 6 & 7', school: '62,500', jee: '10,000', hostel: '90,000' },
-  { grade: 'Grade 8 & 9', school: '67,500', jee: '10,000', hostel: '90,000' },
+  { grade: 'Grades 6 & 7', school: '62,500', jee: '10,000', hostel: '90,000' },
+  { grade: 'Grades 8 & 9', school: '67,500', jee: '10,000', hostel: '90,000' },
   { grade: 'Grade 10', school: '57,500', jee: '', hostel: '90,000' },
 ];
 

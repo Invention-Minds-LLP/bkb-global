@@ -11,7 +11,7 @@ export const PU_SITE: SiteConfig = {
   name: 'BKG PU College',
   url: 'https://bkgpucollege.com',
   defaultDescription:
-    'BKG PU College, Sandur: a day and residential PU college for boys and girls, with Science (PCMB, PCMCs) and Commerce (EABS) and integrated coaching for JEE, NEET, K-CET and CA Foundation.',
+    'BKG PU College, Sandur: a day and residential PU college for boys and girls, with Science (PCMB, PCMCs) and Commerce (EABS) and integrated coaching for JEE, NEET, KCET and CA Foundation.',
   defaultImage: 'images/pu/campus-building.jpg',
   logo: { src: 'images/bkg/logos/bkg-pu-college-logo.png', width: 853, height: 462, alt: 'BKG PU College, Sandur' },
   utilityNote: 'Day & residential PU college, Sandur · Science & Commerce',
@@ -25,7 +25,7 @@ export const PU_SITE: SiteConfig = {
     ] },
     { key: 'courses', label: 'Courses', base: '/courses', children: [
       { label: 'Courses & combinations', link: '/courses', note: 'PCMB, PCMCs and EABS' },
-      { label: 'Entrance exam coaching', link: '/courses/entrance-exams', note: 'JEE, NEET, K-CET, CA and more' },
+      { label: 'Entrance exam coaching', link: '/courses/entrance-exams', note: 'JEE, NEET, KCET, CA and more' },
       { label: 'Tests & study material', link: '/courses/teaching' },
     ] },
     { key: 'results', label: 'Results', base: '/results', link: '/results' },

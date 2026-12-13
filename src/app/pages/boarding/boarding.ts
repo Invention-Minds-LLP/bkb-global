@@ -33,7 +33,7 @@ const FACILITIES = [
   selector: 'app-boarding-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, Icon, RouterLink],
   template: `
-    <app-page-hero title="Residential life" kicker="Boarding · Grade V to X" image="campus-boys-hostel.jpg" focus="50% 40%"
+    <app-page-hero title="Residential life" kicker="Boarding · Class V to X" image="campus-boys-hostel.jpg" focus="50% 40%"
       lede="A home away from home: separate residential campuses for boys and girls, with care, routine and study built into every day."
       [crumbs]="[{ label: 'Boarding' }]" />
 
@@ -43,7 +43,7 @@ const FACILITIES = [
           <p class="eyebrow" appReveal revealFrom="left">A home away from home</p>
           <h2 class="section-title" id="home-title" appReveal="80" revealFrom="left">Boarding at BKG</h2>
           <div class="prose" appReveal="140" revealFrom="left">
-            <p>BKG offers residential facilities for students from Grade V to X, on separate residential campuses for
+            <p>BKG offers residential facilities for students from Class V to X, on separate residential campuses for
               boys and girls.</p>
             <p>Boarders follow a planned day from 6:00 am to 10:00 pm with study, sport, meals and rest, under the care
               of dorm parents, house masters, tutors and wardens.</p>
@@ -51,7 +51,7 @@ const FACILITIES = [
         </div>
         <figure class="pg-photo" appReveal revealFrom="right">
           <img src="images/bkg/campus-boys-hostel.jpg" width="1400" height="1371" loading="lazy"
-            alt="The boys' residential block on the BKG Global School campus" />
+            alt="The boys’ residential block on the BKG Global School campus" />
         </figure>
       </div>
     </section>
@@ -98,7 +98,7 @@ const FACILITIES = [
           <h2 class="section-title" id="food-title" appReveal="80" revealFrom="right">Fresh from our own farms</h2>
           <ul class="pg-list">
             <li appReveal="140" revealFrom="right">Vegetarian meals planned by expert dieticians.</li>
-            <li appReveal="200" revealFrom="right">Organic, home-grown fruit, vegetables and dairy from the school's own farms.</li>
+            <li appReveal="200" revealFrom="right">Organic, home-grown fruit, vegetables and dairy from the school’s own farms.</li>
             <li appReveal="260" revealFrom="right">Purified drinking water.</li>
           </ul>
           <a class="btn btn-outline" routerLink="/boarding/safety-health" appReveal="320">Safety and health on campus</a>

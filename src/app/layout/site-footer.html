@@ -40,7 +40,7 @@
       </svg>
       <div>
         <h2 id="notice-title">{{ site.footer.notice.title }}</h2>
-        <p>{{ site.footer.notice.text }}@if (site.footer.notice.link; as l) { <a [routerLink]="l.link">{{ l.label }}</a> }{{ site.footer.notice.after }}</p>
+        <p>{{ site.footer.notice.text }}@if (site.footer.notice.link; as l) {{{ ' ' }}<a [routerLink]="l.link">{{ l.label }}</a>}{{ site.footer.notice.after }}</p>
       </div>
     </section>
 

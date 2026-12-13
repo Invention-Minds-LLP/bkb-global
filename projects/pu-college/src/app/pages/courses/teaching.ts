@@ -42,7 +42,7 @@ import { REFERENCE_BOOKS, TESTING } from '../../pu-data';
           <p class="eyebrow" appReveal revealFrom="left">Study material</p>
           <h2 class="section-title light" id="mat-title" appReveal="80" revealFrom="left">BKG study material for JEE and NEET</h2>
           <div class="prose" appReveal="140" revealFrom="left">
-            <p>Prepared by subject experts to give an in-depth knowledge of the syllabus, with a wide range of quality
+            <p>Prepared by subject experts to give in-depth knowledge of the syllabus, with a wide range of quality
               questions to practise, previous exam questions, several tests and timed online tests, so students are used to
               the exams they will face.</p>
           </div>

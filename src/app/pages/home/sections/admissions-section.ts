@@ -19,7 +19,7 @@ const STEPS = [
       <div class="wrap grid">
         <div appReveal revealFrom="left">
           <h2 class="section-title" id="admissions-title">Admissions 2027–28</h2>
-          <p class="section-lede">BKG admits students from Pre-KG to Class IX on the basis of the entrance examination
+          <p class="section-lede">BKG admits students from Pre-KG to Class IX on the basis of an entrance examination
             and an interview.</p>
           <ol class="steps">
             @for (s of steps; track s.title; let i = $index) {

@@ -44,7 +44,7 @@ import { POSTS } from './posts';
             <div class="pg-form-card">
               <p class="eyebrow">Admissions {{ year }}</p>
               <h2 class="side-title">Prepare with BKG</h2>
-              <p class="side-lede">PU with integrated JEE, NEET and K-CET coaching in Sandur.</p>
+              <p class="side-lede">PU with integrated JEE, NEET and KCET coaching in Sandur.</p>
               <app-pu-enquiry-form idPrefix="post" />
             </div>
           </aside>

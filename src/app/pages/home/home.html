@@ -48,7 +48,7 @@
     <ul class="wrap figures-row">
       @for (f of figures; track f.label; let i = $index) {
         <li appReveal="{{ i * 120 }}" revealFrom="zoom">
-          <p class="figure-value"><span [appCountUp]="f.value">{{ f.value }}</span>{{ f.suffix }}<small>{{ f.unit }}</small></p>
+          <p class="figure-value"><span [appCountUp]="f.value">{{ f.value }}</span>{{ f.suffix }} <small>{{ f.unit }}</small></p>
           <p class="figure-label">{{ f.label }}</p>
         </li>
       }
