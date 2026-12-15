@@ -162,7 +162,7 @@ export const ALUMNI = [
 export const SCHOLARSHIP = [
   { board: 'CBSE / ICSE', full: '95% and above', half: '93% to below 95%' },
   { board: 'Karnataka State Board (SSLC)', full: '610 to 625 out of 625', half: '590 to 609 out of 625' },
-  { board: 'Other state boards', full: '98% and above', half: '95% to 97%' },
+  { board: 'Other state boards', full: '98% and above', half: '95% to below 98%' },
 ];
 
 /* Life@BKG page of bkgpucollege.com and the admission flyers. */
