@@ -97,7 +97,7 @@ export const BOARD_RESULTS = {
   year: '2024–25',
   streams: [
     { stream: 'Science', distinction: 34.4, firstClass: 52.5,
-      topper: { name: 'Yashwanthsai G', marks: 591, of: 600, state: '9th', district: '2nd' } },
+      topper: { name: 'Yashwanth Sai G', marks: 591, of: 600, state: '9th', district: '2nd' } },
     { stream: 'Commerce', distinction: 51.6, firstClass: 41.9,
       topper: { name: 'W Spoorti K', marks: 594, of: 600, state: '6th', district: '1st' } },
   ],
@@ -111,7 +111,7 @@ export const SUBJECT_TOPS = {
 
 /* JEE Main results across the years (JEE flyer, April 2025). */
 export const JEE_RESULTS = [
-  { year: '2024–25', name: 'Yashwanthsai Gudapati', air: '2444', category: 'GEN-EWS', note: 'Ballari district 1st · 99.29 percentile in B.Planning' },
+  { year: '2024–25', name: 'Yashwanth Sai Gudapatti', air: '2444', category: 'GEN-EWS', note: 'Ballari district 1st · Percentile: B.Planning 99.29, B.E/B.Tech 98.83, B.Arch 97.93 · JEE Advanced rank 2102' },
   { year: '2022–23', name: 'N Md Akhil', air: '6853', category: 'GEN-EWS', note: '96.25 percentile' },
   { year: '2021–22', name: 'Ananya I Shirol', air: '8750', category: 'OBC-NCL', note: '96.31 percentile' },
 ];
@@ -119,6 +119,11 @@ export const JEE_RESULTS = [
 /* Other JEE, KCET and NATA ranks (2025–26 admissions flyer). */
 export const MORE_RANKS = [
   { name: 'Harish Gouda', exam: 'JEE Main', rank: 'AIR 1735' },
+  { name: 'Jashwanth M R', exam: 'JEE Main', rank: '97 percentile' },
+  { name: 'E Abhinav', exam: 'JEE Main', rank: '83 percentile' },
+  { name: 'P Channaveera Prabhu', exam: 'JEE Main', rank: '78 percentile' },
+  { name: 'M D Rayyan Jaffar', exam: 'JEE Main', rank: '78 percentile' },
+  { name: 'Nikhil Sai', exam: 'JEE Main', rank: '76 percentile' },
   { name: 'Hoysala Naik', exam: 'JEE Main', rank: 'AIR 3353 (ST)' },
   { name: 'Akash Talavar', exam: 'JEE Main', rank: 'AIR 7816 (ST)' },
   { name: 'Deepa Shivamurthy', exam: 'JEE Main', rank: 'AIR 7854 (ST)' },
@@ -155,7 +160,7 @@ export const ALUMNI = [
 
 /* Fee scholarship for talented but financially needy students (letter dated 16 January 2025). */
 export const SCHOLARSHIP = [
-  { board: 'CBSE / ICSE', full: '95% and above', half: '93% to 95%' },
+  { board: 'CBSE / ICSE', full: '95% and above', half: '93% to below 95%' },
   { board: 'Karnataka State Board (SSLC)', full: '610 to 625 out of 625', half: '590 to 609 out of 625' },
   { board: 'Other state boards', full: '98% and above', half: '95% to 97%' },
 ];

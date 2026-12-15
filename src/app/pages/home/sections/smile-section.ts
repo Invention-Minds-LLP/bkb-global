@@ -5,7 +5,7 @@ import { RevealDirective } from '../../../shared/reveal.directive';
 /* BKG-SMILE: the five fundamental principles of the school's curriculum (Curriculum page). */
 const SMILE = [
   { letter: 'S', title: 'Spiritual resilience', text: 'Yoga, meditation, Saraswati Vandana and the chanting of slokas bring calm and focus to the day.',
-    detail: 'Aksharabhyasa, Agnihotram, pranayama, meditation with instrumental music',
+    detail: 'Aksharabhyasam, Agnihotram, pranayama, meditation with instrumental music',
     photos: [['smile-havan.jpg', 'Students in blazers seated with folded hands around the havan fire'],
       ['smile-meditation.jpg', 'Students meditating cross-legged on the lawn under the trees'],
       ['smile-puja.jpg', 'Children and parents gathered around a priest during a puja']] },

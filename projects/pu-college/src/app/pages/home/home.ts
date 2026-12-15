@@ -15,7 +15,7 @@ const [SCIENCE, COMMERCE] = BOARD_RESULTS.streams;
 const FIGURES = [
   { value: COMMERCE.topper.marks, unit: '/600', label: `${COMMERCE.topper.name}, Commerce: state rank ${COMMERCE.topper.state}, 2024–25` },
   { value: SCIENCE.topper.marks, unit: '/600', label: `${SCIENCE.topper.name}, Science: state rank ${SCIENCE.topper.state}, 2024–25` },
-  { value: 2444, unit: 'AIR', label: 'JEE Main 2025, Yashwanthsai Gudapati: Ballari district 1st' },
+  { value: 2444, unit: 'AIR', label: 'JEE Main 2025, Yashwanth Sai Gudapatti: Ballari district 1st' },
   { value: 17, unit: 'acres', label: 'Residential campus in the hills of Sandur' },
 ];
 

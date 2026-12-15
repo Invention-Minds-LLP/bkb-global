@@ -32,7 +32,7 @@ const CORNERS: Corner[] = [
     points: ['Grand Mother Parenting: mental health, moral and ethical values', 'Grand Father Parenting: academics, career guidance, skills', 'School counsellors for individual guidance'],
     icon: 'M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M12 20c0-3.3 1.8-5.5 4-5.5 3.3 0 6 2.2 6 5.5' },
   { title: 'Spiritual roots', lead: 'Calm, focus and resilience from India’s own traditions of learning.',
-    points: ['Aksharabhyasa, Vidyarambham and Agnihotram', 'Yoga, pranayama and meditation', 'Saraswati Vandana, slokas and Bhagavad Gita'],
+    points: ['Aksharabhyasam, Vidyarambham and Agnihotram', 'Yoga, pranayama and meditation', 'Saraswati Vandana, slokas and Bhagavad Gita'],
     icon: 'M12 3c2.6 3 3.2 5.6 1.6 7.7-.9 1.1-1.6 1.3-1.6 1.3s-.7-.2-1.6-1.3C8.8 8.6 9.4 6 12 3zM4 14c4 6 12 6 16 0zM3 14h18' },
   { title: 'Safety & residential care', lead: 'A home away from home, on a highly secured campus.',
     points: ['24/7 CCTV, RFID tracking and school ambulance', 'GPS-fitted buses with female chaperones', 'Dorm parents, wardens and dietician-planned meals'],

@@ -6,29 +6,27 @@ import { Particles } from '../../shared/particles';
 import { RevealDirective } from '../../shared/reveal.directive';
 import { CONTACT } from '../../shared/school-data';
 
-/* Everything on this page is from the school's Fees Structure page and its PDF. */
+/* Fees are from the school's 2026–27 fee sheet; payment details from its Fees Structure page. */
 const MODES = ['RTGS', 'NEFT', 'Demand draft', 'Cheque', 'Credit & debit card'];
 
-/* "New structure" table of the 2025–26 fee PDF (students admitted from 2024–25 onwards). */
+/* Fee structure for the academic year 2026–27 (school's printed fee sheet).
+   "New structure": students admitted from 2024–25 onwards. JEE/NEET coaching is optional and charged on top. */
 const FEES = [
-  { grade: 'Pre-KG, LKG & UKG', reg: '10,000', school: '35,000', jee: '', hostel: '–', caution: '–' },
-  { grade: 'Grades 1 to 4', reg: '10,000', school: '50,000', jee: '', hostel: '–', caution: '–' },
-  { grade: 'Grade 5', reg: '10,000', school: '55,000', jee: '', hostel: '90,000', caution: '10,000' },
-  { grade: 'Grades 6 & 7', reg: '10,000', school: '65,000', jee: '10,000', hostel: '90,000', caution: '10,000' },
-  { grade: 'Grades 8 & 9', reg: '10,000', school: '70,000', jee: '10,000', hostel: '90,000', caution: '10,000' },
-  { grade: 'Grade 10', reg: '10,000', school: '70,000', jee: '10,000', hostel: '90,000', caution: '10,000' },
+  { grade: 'Pre-KG, LKG & UKG', reg: '10,000', school: '35,000', jee: '–', hostel: '–', caution: '–' },
+  { grade: 'Grades 1 to 4', reg: '10,000', school: '50,000', jee: '–', hostel: '–', caution: '–' },
+  { grade: 'Grade 5', reg: '10,000', school: '55,000', jee: '–', hostel: '90,000', caution: '10,000' },
+  { grade: 'Grades 6 & 7', reg: '10,000', school: '55,000', jee: '11,000', hostel: '90,000', caution: '10,000' },
+  { grade: 'Grades 8, 9 & 10', reg: '10,000', school: '60,000', jee: '11,000', hostel: '90,000', caution: '10,000' },
 ];
 
-/* "Old structure" table (students admitted before 2024–25). */
+/* "Old structure": students admitted before 2024–25. */
 const OLD_FEES = [
-  { grade: 'LKG & UKG', school: '35,000', jee: '', hostel: '–' },
-  { grade: 'Grades 1 to 4', school: '47,500', jee: '', hostel: '–' },
-  { grade: 'Grade 5', school: '52,500', jee: '', hostel: '90,000' },
-  { grade: 'Grades 6 & 7', school: '62,500', jee: '10,000', hostel: '90,000' },
-  { grade: 'Grades 8 & 9', school: '67,500', jee: '10,000', hostel: '90,000' },
-  { grade: 'Grade 10', school: '57,500', jee: '', hostel: '90,000' },
+  { grade: 'LKG & UKG', school: '35,000', jee: '–', hostel: '–' },
+  { grade: 'Grades 1 to 4', school: '47,500', jee: '–', hostel: '–' },
+  { grade: 'Grade 5', school: '52,500', jee: '–', hostel: '90,000' },
+  { grade: 'Grades 6 & 7', school: '52,500', jee: '11,000', hostel: '90,000' },
+  { grade: 'Grades 8, 9 & 10', school: '57,500', jee: '11,000', hostel: '90,000' },
 ];
-
 const ACCOUNTS = [
   { name: 'BKG Global School', number: '50100334979732', for: 'Registration fee and school fee' },
   { name: 'BKG Foundation', number: '50200070302018', for: 'Hostel fee and caution deposit' },
@@ -49,28 +47,24 @@ const RULES = [
   imports: [PageHero, CtaBand, RevealDirective, Particles, Icon],
   template: `
     <app-page-hero title="Fee structure" kicker="Admissions" image="campus-front.jpg" focus="50% 30%"
-      lede="The school’s published fees, the ways you can pay, and the only two bank accounts the school uses."
+      lede="The school’s fees for 2026–27, the ways you can pay, and the only two bank accounts the school uses."
       [crumbs]="[{ label: 'Admissions', link: '/admissions' }, { label: 'Fee structure' }]" />
 
     <section class="pg-section" aria-labelledby="table-title">
       <div class="wrap">
         <div class="table-head">
           <div>
-            <p class="eyebrow" appReveal>Academic year 2025–26</p>
+            <p class="eyebrow" appReveal>Academic year 2026–27</p>
             <h2 class="section-title" id="table-title" appReveal="80">Annual fees, in rupees</h2>
-            <p class="section-lede" appReveal="140">For students admitted from 2024–25 onwards. The school fee includes the optional
-              JEE/NEET programme from Grade 6 (Rs. 10,000), shown separately.</p>
+            <p class="section-lede" appReveal="140">For students admitted from 2024–25 onwards. JEE/NEET coaching from Grade 6 is
+              optional. Families who choose it pay Rs. 11,000 a year on top of the school fee; others pay only the school fee.</p>
           </div>
-          <a class="btn btn-navy" href="docs/bkg-fee-structure-2025-26.pdf" target="_blank" rel="noopener" appReveal="150" revealFrom="right">
-            <app-icon name="download" [size]="20" /> Download the fee PDF
-          </a>
         </div>
-
         <div class="table-wrap" appReveal="100">
           <table class="fees">
-            <caption class="visually-hidden">Fee structure 2025–26 for students admitted from 2024–25</caption>
+            <caption class="visually-hidden">Fee structure 2026–27 for students admitted from 2024–25</caption>
             <thead>
-              <tr><th scope="col">Class</th><th scope="col">Registration fee</th><th scope="col">School / tuition fee</th>
+              <tr><th scope="col">Class</th><th scope="col">Registration fee</th><th scope="col">School / tuition fee</th><th scope="col">JEE/NEET <small>(optional)</small></th>
                 <th scope="col">Hostel fee <small>(residential)</small></th><th scope="col">Caution deposit <small>(residential)</small></th></tr>
             </thead>
             <tbody>
@@ -78,7 +72,8 @@ const RULES = [
                 <tr>
                   <th scope="row">{{ r.grade }}</th>
                   <td>{{ r.reg }}</td>
-                  <td>{{ r.school }}@if (r.jee) { <small>incl. JEE/NEET {{ r.jee }}</small> }</td>
+                  <td>{{ r.school }}</td>
+                  <td>{{ r.jee }}</td>
                   <td>{{ r.hostel }}</td>
                   <td>{{ r.caution }}</td>
                 </tr>
@@ -87,20 +82,22 @@ const RULES = [
           </table>
         </div>
         <p class="instalment" appReveal><strong>School fee and hostel fee are paid in a single instalment only.</strong>
-          JEE/NEET is optional. Uniform, books and transport are charged separately (see the rules below).</p>
+          JEE/NEET is optional. Grades 6 to 8 also pay a vocational course fee of Rs. 3,000 (Kaushal Bodh), as per CBSE norms.
+          Uniform, books and transport are charged separately (see the rules below).</p>
 
         <details class="old" appReveal>
           <summary>Fees for students admitted before 2024–25</summary>
           <div class="table-wrap">
             <table class="fees">
-              <thead><tr><th scope="col">Class</th><th scope="col">School / tuition fee</th><th scope="col">Hostel fee</th></tr></thead>
+              <thead><tr><th scope="col">Class</th><th scope="col">School / tuition fee</th><th scope="col">JEE/NEET <small>(optional)</small></th><th scope="col">Hostel fee</th></tr></thead>
               <tbody>
                 @for (r of oldFees; track r.grade) {
-                  <tr><th scope="row">{{ r.grade }}</th><td>{{ r.school }}@if (r.jee) { <small>incl. JEE/NEET {{ r.jee }}</small> }</td><td>{{ r.hostel }}</td></tr>
+                  <tr><th scope="row">{{ r.grade }}</th><td>{{ r.school }}</td><td>{{ r.jee }}</td><td>{{ r.hostel }}</td></tr>
                 }
               </tbody>
             </table>
           </div>
+          <p class="old-note">Grades 6 to 8 also pay the Rs. 3,000 vocational course fee (Kaushal Bodh). JEE/NEET is optional.</p>
         </details>
       </div>
     </section>
@@ -206,7 +203,8 @@ const RULES = [
     .old { margin-top: var(--space-3); border: 1px solid var(--line); border-radius: var(--radius-l); }
     .old summary { padding: 18px 22px; font-weight: 700; color: var(--navy); cursor: pointer; }
     .old .table-wrap { margin: 0 16px 16px; }
-    .old .fees { min-width: 420px; }
+    .old .fees { min-width: 520px; }
+    .old-note { margin: 0 22px 18px; color: var(--ink-soft); }
     .modes-note { margin-top: var(--space-3); color: var(--ink-soft); }
     .modes { display: flex; flex-wrap: wrap; gap: 10px; margin: var(--space-4) 0 0; padding: 0; list-style: none; }
     .modes li {
