@@ -9,26 +9,26 @@ interface Moment {
   alt: string;
 }
 
-/* BKG Global School event photographs (client's Figma and the school's shared photo folder). School photos only. */
+/* BKG Global School photographs from the 2026 photoshoot. School photos only. */
 const ROW_A: Moment[] = [
-  { src: 'moment-assembly.jpg', w: 1400, h: 931, caption: 'Morning assembly', alt: 'The whole school seated in rows on the main ground for a mass assembly' },
-  { src: 'moment-independence.jpg', w: 1600, h: 901, caption: 'Independence Day', alt: 'Students unfurling a giant tricolour on the ground during the Independence Day programme' },
-  { src: 'moment-swimming.jpg', w: 1600, h: 901, caption: 'Aquatics display', alt: 'Students performing a synchronised display in the school swimming pool' },
-  { src: 'moment-kalataranga.jpg', w: 818, h: 545, caption: 'Kalataranga', alt: 'Students in costume performing on the decorated Kalataranga stage' },
-  { src: 'moment-yoga.jpg', w: 1400, h: 931, caption: 'International Yoga Day', alt: 'Girls in a yoga pose with arms raised, on mats on the lawn' },
-  { src: 'moment-guests.jpg', w: 818, h: 545, caption: 'Honouring our guests', alt: 'Guests and staff in traditional shawls with folk dancers behind them' },
-  { src: 'moment-graduation.jpg', w: 817, h: 545, caption: 'Graduation Day', alt: 'Graduating students in blazers holding certificates on the school steps' },
+  { src: 'moment-assembly.jpg', w: 1600, h: 1064, caption: 'Morning assembly', alt: 'The school seated in rows in the central courtyard for morning assembly' },
+  { src: 'moment-independence.jpg', w: 1600, h: 901, caption: 'Assembly line-up', alt: 'Students and pre-primary children lined up in the courtyard for assembly' },
+  { src: 'moment-swimming.jpg', w: 1600, h: 901, caption: 'Swimming', alt: 'Students swimming lengths in the school pool' },
+  { src: 'moment-kalataranga.jpg', w: 1600, h: 1066, caption: 'Speaking at assembly', alt: 'A student speaking at the lectern during assembly' },
+  { src: 'moment-yoga.jpg', w: 1600, h: 1064, caption: 'Yoga at dusk', alt: 'Students with folded hands during an evening yoga session under the floodlights' },
+  { src: 'moment-guests.jpg', w: 1600, h: 1066, caption: 'School bus', alt: 'A school bus on the campus drive' },
+  { src: 'moment-graduation.jpg', w: 1600, h: 1067, caption: 'Ready for the day', alt: 'Boys in school blazers lined up at the entrance' },
 ];
 const ROW_B: Moment[] = [
-  { src: 'moment-ncc.jpg', w: 817, h: 545, caption: 'NCC cadets', alt: 'NCC cadets in khaki uniforms posing on the school steps' },
-  { src: 'moment-dance.jpg', w: 1200, h: 546, caption: 'Classical dance', alt: 'Students in classical dance costume posed on a red stage' },
-  { src: 'moment-folk-dance.jpg', w: 1600, h: 1067, caption: 'Kannada Rajyotsava', alt: 'Girls in mirror-work costumes performing a folk dance on the open-air stage' },
-  { src: 'moment-sports-day.jpg', w: 968, h: 545, caption: 'Annual Sports Day', alt: 'Guests in a flower-decorated jeep opening the Annual Sports Day' },
-  { src: 'moment-tree-planting.jpg', w: 1600, h: 1200, caption: 'Van Mahotsav', alt: 'Students in blazers and staff gathered around a newly planted sapling' },
-  { src: 'moment-mealtime-prayer.jpg', w: 1600, h: 901, caption: 'Prayer before meals', alt: 'Students in blazers with folded hands before lunch in the dining hall' },
-  { src: 'moment-march.jpg', w: 817, h: 545, caption: 'March past', alt: 'Cadets marching in step along the campus road' },
-  { src: 'moment-band.jpg', w: 512, h: 289, caption: 'Parade and band', alt: 'Cadets in ceremonial uniform marching on the track' },
-  { src: 'moment-scouts.jpg', w: 384, h: 256, caption: 'Scouts & guides', alt: 'Students in blue scout uniforms lined up on the school steps' },
+  { src: 'moment-ncc.jpg', w: 1600, h: 1067, caption: 'NCC parade', alt: 'NCC cadets marching in step on the parade ground' },
+  { src: 'moment-dance.jpg', w: 1600, h: 728, caption: 'Badminton', alt: 'Two students playing badminton in the indoor hall' },
+  { src: 'moment-folk-dance.jpg', w: 1600, h: 1067, caption: 'Kabaddi', alt: 'Boys playing kabaddi on the school ground' },
+  { src: 'moment-sports-day.jpg', w: 1600, h: 901, caption: 'Skating', alt: 'Students roller-skating along the campus avenue' },
+  { src: 'moment-tree-planting.jpg', w: 1600, h: 1200, caption: 'Reading outdoors', alt: 'Boys in blazers reading together on the lawn' },
+  { src: 'moment-mealtime-prayer.jpg', w: 1600, h: 901, caption: 'Lunch time', alt: 'A pre-primary child eating lunch in the classroom' },
+  { src: 'moment-march.jpg', w: 1600, h: 1067, caption: 'Scouts & Guides parade', alt: 'Scouts and Guides on parade in front of the academic block' },
+  { src: 'moment-band.jpg', w: 1600, h: 903, caption: 'NCC cadets', alt: 'NCC cadets lined up on the ground in front of the school' },
+  { src: 'moment-scouts.jpg', w: 1600, h: 1067, caption: 'Scouts & Guides', alt: 'Scouts in uniform standing in line' },
 ];
 
 @Component({

@@ -46,8 +46,8 @@ const AREAS = [
         <h2 class="visually-hidden" id="labs-title">Montessori lab and creative arts zone</h2>
         <div class="labs">
           <article class="lab" appReveal revealFrom="left">
-            <img src="images/bkg/smile-montessori.jpg" width="418" height="236" loading="lazy"
-              alt="A young child working with a Montessori map puzzle" />
+            <img src="images/bkg/smile-montessori.jpg" width="1600" height="903" loading="lazy"
+              alt="Pre-primary children working with Montessori map puzzles" />
             <div>
               <p class="eyebrow">Montessori lab</p>
               <h3>Learning by doing</h3>
@@ -55,8 +55,8 @@ const AREAS = [
             </div>
           </article>
           <article class="lab" appReveal="150" revealFrom="right">
-            <img src="images/bkg/art-painting.jpg" width="1024" height="684" loading="lazy"
-              alt="A young student painting a large multicoloured umbrella" />
+            <img src="images/bkg/art-painting.jpg" width="1600" height="1069" loading="lazy"
+              alt="A student in a navy blazer drawing in the art room" />
             <div>
               <p class="eyebrow">Creative arts zone</p>
               <h3>Colour, clay and craft</h3>

@@ -74,7 +74,7 @@ const DISTANCES = [
     </section>
 
     <section class="pg-section navy has-particles travel" aria-labelledby="travel-title">
-      <img class="bg" src="images/bkg/sandur.jpg" width="1024" height="682" alt="" loading="lazy" />
+      <img class="bg" src="images/bkg/sandur.jpg" width="1600" height="1066" alt="" loading="lazy" />
       <div class="shade" aria-hidden="true"></div>
       <app-particles [density]="1" [opacity]="0.55" />
       <div class="wrap">

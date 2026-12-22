@@ -53,7 +53,7 @@ import { REFERENCE_BOOKS, TESTING } from '../../pu-data';
           </ul>
         </div>
         <figure class="pg-photo" appReveal revealFrom="right">
-          <img src="images/pu/microscope.jpg" width="418" height="236" loading="lazy" alt="A PU student looking through a microscope in the biology lab" />
+          <img src="images/pu/microscope.jpg" width="1600" height="903" loading="lazy" alt="Two PU students in lab coats at work in the laboratory" />
         </figure>
       </div>
     </section>

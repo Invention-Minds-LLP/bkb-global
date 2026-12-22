@@ -87,7 +87,7 @@ const METHODS = ['Creative worksheets', 'Observation', 'Experiments', 'Research'
         </div>
         <figure class="pg-photo" appReveal="150" revealFrom="right">
           <img src="images/bkg/smile-exhibition.jpg" width="1600" height="901" loading="lazy"
-            alt="Children showing their science and social studies models in a classroom exhibition" />
+            alt="Two students in blazers beside their model at a classroom exhibition" />
         </figure>
       </div>
     </section>

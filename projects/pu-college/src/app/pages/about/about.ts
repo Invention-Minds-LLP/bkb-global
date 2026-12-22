@@ -49,8 +49,8 @@ const PEOPLE = [
           </div>
         </div>
         <figure class="pg-photo" appReveal revealFrom="right">
-          <img src="images/pu/chemistry-lab.jpg" width="512" height="341" loading="lazy"
-            alt="PU students in lab coats at work in the chemistry laboratory" />
+          <img src="images/pu/chemistry-lab.jpg" width="1600" height="1066" loading="lazy"
+            alt="PU students in lab coats carrying out an experiment in the laboratory" />
           <figcaption>Chemistry laboratory</figcaption>
         </figure>
       </div>

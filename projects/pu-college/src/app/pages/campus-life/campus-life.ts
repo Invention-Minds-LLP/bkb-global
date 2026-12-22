@@ -26,7 +26,7 @@ import { FOOD, HOSTEL, SAFETY, SPORTS } from '../../pu-data';
           </div>
         </div>
         <figure class="pg-photo" appReveal revealFrom="right">
-          <img src="images/pu/hostel-study.jpg" width="1280" height="853" loading="lazy" alt="Two students studying at their desks in a hostel room" />
+          <img src="images/pu/hostel-study.jpg" width="1600" height="1066" loading="lazy" alt="Two students reading at a desk in the college library" />
         </figure>
       </div>
     </section>
@@ -89,7 +89,7 @@ import { FOOD, HOSTEL, SAFETY, SPORTS } from '../../pu-data';
         </div>
         <div class="sports">
           <figure class="pg-photo" appReveal revealFrom="left">
-            <img src="images/pu/sports-centre.jpg" width="1600" height="901" loading="lazy" alt="The indoor sports centre with the Sandur hills behind" />
+            <img src="images/pu/sports-centre.jpg" width="1600" height="901" loading="lazy" alt="The indoor sports hall" />
           </figure>
           <div class="lists">
             <div appReveal="100" revealFrom="right">

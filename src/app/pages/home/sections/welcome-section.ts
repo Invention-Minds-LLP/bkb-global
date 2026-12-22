@@ -10,7 +10,7 @@ import { RevealDirective } from '../../../shared/reveal.directive';
       <div class="wrap grid">
         <figure class="media" appReveal revealFrom="left">
           <img src="images/bkg/campus-front.jpg" width="2400" height="1600" loading="lazy"
-            alt="The BKG Global School main building with its circular garden and tiled forecourt" />
+            alt="The BKG Global School main building with its circular garden and driveway" />
           <figcaption class="seal">
             <span class="k">CBSE</span>
             <span class="v">Affiliation No. 830975</span>

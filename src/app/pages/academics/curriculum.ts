@@ -50,7 +50,7 @@ const TRADITIONS = ['Aksharabhyasam and Vidyarambham', 'Agnihotram', 'Saraswati 
         </div>
         <figure class="pg-photo" appReveal="150" revealFrom="right">
           <img src="images/bkg/smile-models.jpg" width="1600" height="901" loading="lazy"
-            alt="Senior students in blazers presenting their monument models at the exhibition" />
+            alt="Two senior students in blazers with the school telescope on the rooftop" />
         </figure>
       </div>
     </section>
@@ -88,10 +88,10 @@ const TRADITIONS = ['Aksharabhyasam and Vidyarambham', 'Agnihotram', 'Saraswati 
           </ul>
         </div>
         <div class="pair" appReveal="120" revealFrom="left">
-          <img src="images/bkg/agnihotram.jpg" width="1024" height="684" loading="lazy"
-            alt="BKG students seated around a copper vessel during the Agnihotram ceremony" />
-          <img src="images/bkg/smile-meditation.jpg" width="512" height="341" loading="lazy"
-            alt="Students meditating cross-legged on the lawn under the trees" />
+          <img src="images/bkg/agnihotram.jpg" width="1600" height="1069" loading="lazy"
+            alt="BKG students meditating cross-legged in the prayer room" />
+          <img src="images/bkg/smile-meditation.jpg" width="1600" height="1066" loading="lazy"
+            alt="Girls seated cross-legged in meditation in the hall" />
         </div>
       </div>
     </section>

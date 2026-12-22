@@ -22,30 +22,30 @@ interface Photo {
 
 const CATS: { id: Cat | 'all'; label: string }[] = [
   { id: 'all', label: 'All' },
-  { id: 'ceremonies', label: 'Ceremonies & national days' },
-  { id: 'culture', label: 'Culture & stage' },
+  { id: 'ceremonies', label: 'Assembly & parades' },
+  { id: 'culture', label: 'Speaking & stage' },
   { id: 'sport', label: 'Sport & fitness' },
-  { id: 'values', label: 'Values & service' },
+  { id: 'values', label: 'Values & daily life' },
 ];
 
-/* BKG Global School photographs only. */
+/* BKG Global School photographs only (2026 photoshoot). */
 const PHOTOS: Photo[] = [
-  { src: 'moment-independence.jpg', w: 1600, h: 901, cat: 'ceremonies', caption: 'Independence Day', alt: 'Students unfurling a giant tricolour on the ground during the Independence Day programme' },
-  { src: 'moment-folk-dance.jpg', w: 1600, h: 1067, cat: 'culture', caption: 'Kannada Rajyotsava', alt: 'Girls in mirror-work costumes performing a folk dance on the open-air stage' },
-  { src: 'moment-swimming.jpg', w: 1600, h: 901, cat: 'sport', caption: 'Aquatics display', alt: 'Students performing a synchronised display in the school swimming pool' },
-  { src: 'moment-graduation.jpg', w: 817, h: 545, cat: 'ceremonies', caption: 'Graduation Day', alt: 'Graduating students in blazers holding certificates on the school steps' },
-  { src: 'moment-kalataranga.jpg', w: 818, h: 545, cat: 'culture', caption: 'Kalataranga', alt: 'Students in costume performing on the decorated Kalataranga stage' },
-  { src: 'moment-yoga.jpg', w: 1400, h: 931, cat: 'sport', caption: 'International Yoga Day', alt: 'Girls in a yoga pose with arms raised, on mats on the lawn' },
-  { src: 'moment-tree-planting.jpg', w: 1600, h: 1200, cat: 'values', caption: 'Van Mahotsav', alt: 'Students in blazers and staff gathered around a newly planted sapling' },
-  { src: 'moment-sports-day.jpg', w: 968, h: 545, cat: 'sport', caption: 'Annual Sports Day', alt: 'Guests in a flower-decorated jeep opening the Annual Sports Day' },
-  { src: 'moment-dance.jpg', w: 1200, h: 546, cat: 'culture', caption: 'Classical dance', alt: 'Students in classical dance costume posed on a red stage' },
-  { src: 'moment-ncc.jpg', w: 817, h: 545, cat: 'ceremonies', caption: 'NCC cadets', alt: 'NCC cadets in khaki uniforms posing on the school steps' },
-  { src: 'moment-mealtime-prayer.jpg', w: 1600, h: 901, cat: 'values', caption: 'Prayer before meals', alt: 'Students in blazers with folded hands before lunch in the dining hall' },
-  { src: 'moment-guests.jpg', w: 818, h: 545, cat: 'culture', caption: 'Honouring our guests', alt: 'Guests and staff in traditional shawls with folk dancers behind them' },
-  { src: 'moment-march.jpg', w: 817, h: 545, cat: 'ceremonies', caption: 'March past', alt: 'Cadets marching in step along the campus road' },
-  { src: 'agnihotram.jpg', w: 1024, h: 684, cat: 'values', caption: 'Agnihotram', alt: 'Students performing Agnihotram at the school' },
-  { src: 'football.jpg', w: 1024, h: 684, cat: 'sport', caption: 'Football', alt: 'Students playing football on the school ground' },
-  { src: 'moment-band.jpg', w: 512, h: 289, cat: 'ceremonies', caption: 'Parade and band', alt: 'Cadets in ceremonial uniform marching on the track' },
+  { src: 'moment-independence.jpg', w: 1600, h: 901, cat: 'ceremonies', caption: 'Assembly line-up', alt: 'Students and pre-primary children lined up in the courtyard for assembly' },
+  { src: 'moment-folk-dance.jpg', w: 1600, h: 1067, cat: 'sport', caption: 'Kabaddi', alt: 'Boys playing kabaddi on the school ground' },
+  { src: 'moment-swimming.jpg', w: 1600, h: 901, cat: 'sport', caption: 'Swimming', alt: 'Students swimming lengths in the school pool' },
+  { src: 'moment-graduation.jpg', w: 1600, h: 1067, cat: 'ceremonies', caption: 'Ready for the day', alt: 'Boys in school blazers lined up at the entrance' },
+  { src: 'moment-kalataranga.jpg', w: 1600, h: 1066, cat: 'culture', caption: 'Speaking at assembly', alt: 'A student speaking at the lectern during assembly' },
+  { src: 'moment-yoga.jpg', w: 1600, h: 1064, cat: 'sport', caption: 'Yoga at dusk', alt: 'Students with folded hands during an evening yoga session under the floodlights' },
+  { src: 'moment-tree-planting.jpg', w: 1600, h: 1200, cat: 'values', caption: 'Reading outdoors', alt: 'Boys in blazers reading together on the lawn' },
+  { src: 'moment-sports-day.jpg', w: 1600, h: 901, cat: 'sport', caption: 'Skating', alt: 'Students roller-skating along the campus avenue' },
+  { src: 'moment-dance.jpg', w: 1600, h: 728, cat: 'sport', caption: 'Badminton', alt: 'Two students playing badminton in the indoor hall' },
+  { src: 'moment-ncc.jpg', w: 1600, h: 1067, cat: 'ceremonies', caption: 'NCC parade', alt: 'NCC cadets marching in step on the parade ground' },
+  { src: 'moment-mealtime-prayer.jpg', w: 1600, h: 901, cat: 'values', caption: 'Lunch time', alt: 'A pre-primary child eating lunch in the classroom' },
+  { src: 'moment-guests.jpg', w: 1600, h: 1066, cat: 'values', caption: 'School bus', alt: 'A school bus on the campus drive' },
+  { src: 'moment-march.jpg', w: 1600, h: 1067, cat: 'ceremonies', caption: 'Scouts & Guides parade', alt: 'Scouts and Guides on parade in front of the academic block' },
+  { src: 'agnihotram.jpg', w: 1600, h: 1069, cat: 'values', caption: 'Meditation', alt: 'Students meditating cross-legged in the prayer room' },
+  { src: 'basketball.jpg', w: 1600, h: 1069, cat: 'sport', caption: 'Basketball', alt: 'Students playing basketball on the outdoor court' },
+  { src: 'moment-band.jpg', w: 1600, h: 903, cat: 'ceremonies', caption: 'NCC cadets', alt: 'NCC cadets lined up on the ground in front of the school' },
 ];
 
 /* The big days of the year, from the 2026–27 calendar. */

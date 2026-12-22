@@ -56,7 +56,7 @@ const MORE = [
         </div>
         <figure class="pg-photo" appReveal="150" revealFrom="right">
           <img src="images/bkg/campus-front.jpg" width="2400" height="1600" loading="lazy"
-            alt="Aerial view of the BKG Global School main building and the circular garden in front of it" />
+            alt="The BKG Global School main building with the circular garden and driveway in front of it" />
         </figure>
       </div>
     </section>

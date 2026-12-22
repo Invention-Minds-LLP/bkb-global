@@ -546,7 +546,7 @@ export const POSTS: Post[] = [
   "date": "2026-05-21",
   "minutes": 5,
   "image": "images/pu/hostel-study.jpg",
-  "alt": "Two students studying at their desks in a hostel room",
+  "alt": "Two students reading at a desk in the college library",
   "blocks": [
    {
     "t": "p",

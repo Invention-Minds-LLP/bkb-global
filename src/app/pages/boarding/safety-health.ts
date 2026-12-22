@@ -78,7 +78,7 @@ const TRANSPORT = [
       <div class="wrap pg-split">
         <figure class="pg-photo" appReveal revealFrom="left">
           <img src="images/bkg/moment-mealtime-prayer.jpg" width="1600" height="901" loading="lazy"
-            alt="Students in navy blazers with folded hands in prayer before a meal" />
+            alt="A pre-primary child eating lunch in the classroom" />
         </figure>
         <div>
           <p class="eyebrow" appReveal revealFrom="right">Transport</p>

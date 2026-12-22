@@ -8,14 +8,14 @@ import { DISTANCES, FACILITIES } from '../../pu-data';
 
 /* Photos of the shared BKG campus from the Campus page of bkgpucollege.com. */
 const AMENITIES = [
-  { src: 'images/pu/campus-building.jpg', w: 1448, h: 1086, title: 'Academic blocks', alt: 'The red-brick and white academic blocks under a blue sky' },
-  { src: 'images/pu/girls-hostel.jpg', w: 1600, h: 1200, title: 'Girls’ hostel', alt: 'The girls’ hostel building among trees' },
-  { src: 'images/bkg/campus-boys-hostel.jpg', w: 1400, h: 1371, title: 'Boys’ hostel', alt: 'The boys’ hostel building' },
-  { src: 'images/pu/amphitheatre.jpg', w: 1280, h: 960, title: 'Amphitheatre', alt: 'The open-air amphitheatre between campus buildings' },
-  { src: 'images/pu/sports-centre.jpg', w: 1600, h: 901, title: 'Sports centre', alt: 'The indoor sports centre with the hills behind it' },
-  { src: 'images/pu/swimming-pool.jpg', w: 1227, h: 920, title: 'Swimming pool', alt: 'The covered swimming pool' },
+  { src: 'images/pu/campus-building.jpg', w: 1600, h: 1200, title: 'Academic blocks', alt: 'The red-brick and white academic blocks under a blue sky' },
+  { src: 'images/pu/girls-hostel.jpg', w: 1600, h: 1200, title: 'Hostel rooms', alt: 'A hostel room with beds and wardrobes' },
+  { src: 'images/bkg/campus-boys-hostel.jpg', w: 1400, h: 1371, title: 'Hostel study desks', alt: 'A hostel room with beds, study desks and wardrobes' },
+  { src: 'images/pu/amphitheatre.jpg', w: 1600, h: 1200, title: 'Amphitheatre', alt: 'The open-air amphitheatre between campus buildings' },
+  { src: 'images/pu/sports-centre.jpg', w: 1600, h: 901, title: 'Sports centre', alt: 'The indoor sports hall' },
+  { src: 'images/pu/swimming-pool.jpg', w: 1600, h: 1200, title: 'Swimming pool', alt: 'The swimming pool' },
   { src: 'images/pu/dining-hall.jpg', w: 1600, h: 1200, title: 'Dining hall', alt: 'Rows of steel tables in the dining hall' },
-  { src: 'images/pu/guest-house.jpg', w: 1600, h: 901, title: 'Guest house', alt: 'The campus guest house' },
+  { src: 'images/pu/guest-house.jpg', w: 1600, h: 901, title: 'The campus from above', alt: 'Aerial view of the campus buildings with the Sandur hills behind' },
 ];
 
 @Component({

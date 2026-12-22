@@ -24,18 +24,18 @@ const CARE = [
 
         <div class="mosaic">
           <figure class="tile big" appReveal revealFrom="left">
-            <img src="images/bkg/agnihotram.jpg" width="1024" height="684" loading="lazy"
-              alt="BKG students seated around a copper vessel during the Agnihotram ceremony" />
+            <img src="images/bkg/agnihotram.jpg" width="1600" height="1069" loading="lazy"
+              alt="BKG students meditating cross-legged in the prayer room" />
             <figcaption><strong>Spiritual roots</strong> Agnihotram, Saraswati Vandana, yoga and meditation</figcaption>
           </figure>
           <figure class="tile" appReveal="100" revealFrom="down">
-            <img src="images/bkg/football.jpg" width="1024" height="684" loading="lazy"
-              alt="Students playing football on the ground in front of the school building" />
+            <img src="images/bkg/basketball.jpg" width="1600" height="1069" loading="lazy"
+              alt="Students playing basketball on the outdoor court" />
             <figcaption><strong>Sport</strong> Basketball, tennis, swimming and athletics</figcaption>
           </figure>
           <figure class="tile" appReveal="200" revealFrom="right">
-            <img src="images/bkg/art-painting.jpg" width="1024" height="684" loading="lazy"
-              alt="A young BKG student painting a large multicoloured umbrella" />
+            <img src="images/bkg/art-painting.jpg" width="1600" height="1069" loading="lazy"
+              alt="A BKG student in a navy blazer drawing in the art room" />
             <figcaption><strong>Arts</strong> Art, craft, music and drama</figcaption>
           </figure>
 

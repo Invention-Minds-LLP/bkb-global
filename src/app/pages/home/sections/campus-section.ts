@@ -7,8 +7,8 @@ import { RevealDirective } from '../../../shared/reveal.directive';
   imports: [RevealDirective, Particles],
   template: `
     <section class="campus" id="campus" aria-labelledby="campus-title">
-      <img class="bg" src="images/bkg/sandur.jpg" width="1024" height="682" loading="lazy"
-        alt="Green hills and red rock rising above a lake near Sandur" />
+      <img class="bg" src="images/bkg/sandur.jpg" width="1600" height="1066" loading="lazy"
+        alt="The BKG campus from the air, with the Sandur hills behind" />
       <div class="shade" aria-hidden="true"></div>
       <app-particles [density]="1.1" [opacity]="0.65" />
       <div class="wrap inner" appReveal revealFrom="left">

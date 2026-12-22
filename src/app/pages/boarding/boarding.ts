@@ -51,7 +51,7 @@ const FACILITIES = [
         </div>
         <figure class="pg-photo" appReveal revealFrom="right">
           <img src="images/bkg/campus-boys-hostel.jpg" width="1400" height="1371" loading="lazy"
-            alt="The boys’ residential block on the BKG Global School campus" />
+            alt="A hostel room with beds, study desks and wardrobes at BKG Global School" />
         </figure>
       </div>
     </section>
@@ -105,7 +105,7 @@ const FACILITIES = [
         </div>
         <figure class="pg-photo" appReveal revealFrom="left">
           <img src="images/bkg/moment-mealtime-prayer.jpg" width="1600" height="901" loading="lazy"
-            alt="Students in navy blazers with folded hands in prayer before a meal" />
+            alt="A pre-primary child eating lunch in the classroom" />
         </figure>
       </div>
     </section>

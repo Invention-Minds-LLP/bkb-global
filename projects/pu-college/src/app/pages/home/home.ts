@@ -42,7 +42,7 @@ const HIGHLIGHTS = [
   template: `
     <div class="home">
       <section class="hero" aria-labelledby="hero-title">
-        <img class="hero-bg" src="images/pu/campus-building.jpg" width="1448" height="1086" alt="" fetchpriority="high" />
+        <img class="hero-bg" src="images/pu/campus-building.jpg" width="1600" height="1200" alt="" fetchpriority="high" />
         <div class="hero-shade" aria-hidden="true"></div>
         <app-particles [density]="1.5" [opacity]="0.75" />
         <div class="wrap hero-inner">
@@ -94,9 +94,9 @@ const HIGHLIGHTS = [
             <a class="btn btn-outline" routerLink="/about" appReveal="460">About the college</a>
           </div>
           <figure class="pg-photo" appReveal revealFrom="right">
-            <img src="images/pu/investiture.jpg" width="968" height="545" loading="lazy"
-              alt="BKG PU College student leaders in sashes beside the college flags" />
-            <figcaption>Student council investiture</figcaption>
+            <img src="images/pu/investiture.jpg" width="1600" height="901" loading="lazy"
+              alt="BKG PU College students in blazers walking out of the academic block" />
+            <figcaption>Between classes at the academic block</figcaption>
           </figure>
         </div>
       </section>
@@ -204,7 +204,7 @@ const HIGHLIGHTS = [
           </div>
           <figure class="pg-photo" appReveal revealFrom="left">
             <img src="images/pu/study-hall.jpg" width="1600" height="1068" loading="lazy"
-              alt="Students at individual study desks in the hostel study hall" />
+              alt="A student reading at a desk in the college library" />
             <figcaption>Evening study in the hostel</figcaption>
           </figure>
         </div>

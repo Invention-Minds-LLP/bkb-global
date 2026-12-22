@@ -10,17 +10,17 @@ import { RevealDirective } from '../../shared/reveal.directive';
 /* Amenities named on the school's Sandur & Campus and Life @ BKG pages; photos only where a real school photo exists. */
 const AMENITIES = [
   { title: 'Academic blocks', text: 'Smart classrooms, science and English language labs, around a landscaped central garden.',
-    photo: 'campus-front.jpg', alt: 'Aerial view of the main academic building and the circular garden' },
+    photo: 'campus-front.jpg', alt: 'The main academic building and the circular garden' },
   { title: 'Separate residences', text: 'Residential blocks for boys and for girls, from Class V to X, within the campus.',
-    photo: 'campus-boys-hostel.jpg', alt: 'The boys’ residential block, red brick with a white columned portico' },
+    photo: 'campus-boys-hostel.jpg', alt: 'A hostel room with beds, study desks and wardrobes' },
   { title: 'Swimming pool', text: 'A swimming pool on campus, where students also put on aquatics displays.',
-    photo: 'moment-swimming.jpg', alt: 'Students in the school swimming pool during an aquatics display' },
+    photo: 'moment-swimming.jpg', alt: 'Students swimming lengths in the school pool' },
   { title: 'Sports grounds', text: 'A 4.5-acre playing area with a 400 m track, and indoor and outdoor games for girls and boys.',
-    photo: 'football.jpg', alt: 'Students playing football in front of the school building' },
+    photo: 'basketball.jpg', alt: 'Students playing basketball on the outdoor court' },
   { title: 'Science laboratories', text: 'Experiments, models and research: laboratory-based teaching from the early years.',
-    photo: 'science-lab.jpg', alt: 'Students carrying out an experiment in the science lab' },
+    photo: 'science-lab.jpg', alt: 'Students looking through microscopes in the science lab' },
   { title: 'Computer lab', text: 'Technology integration with smart classrooms, tablets, online tests and video lectures.',
-    photo: 'computer-lab.jpg', alt: 'Students with headsets working at computers in the computer lab' },
+    photo: 'computer-lab.jpg', alt: 'The computer lab with rows of workstations' },
 ];
 
 const MORE = [
@@ -63,8 +63,8 @@ const FIGURES = [
           </div>
         </div>
         <figure class="pg-photo" appReveal="150" revealFrom="right">
-          <img src="images/bkg/sandur.jpg" width="1024" height="682" loading="lazy"
-            alt="Green hills and red rock rising above a lake near Sandur" />
+          <img src="images/bkg/sandur.jpg" width="1600" height="1066" loading="lazy"
+            alt="The BKG campus from the air, with the Sandur hills behind" />
           <figcaption>The hills around Sandur</figcaption>
         </figure>
       </div>

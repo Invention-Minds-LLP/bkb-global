@@ -61,7 +61,7 @@ import { DISTANCES, PU_CONTACT } from '../../pu-data';
     </section>
 
     <section class="pg-section navy has-particles travel" aria-labelledby="travel-title">
-      <img class="bg" src="images/pu/campus-sunset.jpg" width="1536" height="1220" alt="" loading="lazy" />
+      <img class="bg" src="images/pu/campus-sunset.jpg" width="1600" height="1271" alt="" loading="lazy" />
       <div class="shade" aria-hidden="true"></div>
       <app-particles [density]="1" [opacity]="0.55" />
       <div class="wrap">
