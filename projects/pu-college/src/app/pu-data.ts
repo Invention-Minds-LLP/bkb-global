@@ -11,7 +11,7 @@ export const PU_CONTACT = {
     { label: '+91 63666 88872', href: 'tel:+916366688872' },
   ],
   email: { label: 'info@bkgpucollege.com', href: 'mailto:info@bkgpucollege.com' },
-  address: ['Ballari Road, Krishnanagar', 'Sandur, Ballari District', 'Karnataka 583119'],
+  address: ['Ballari Road, Krishna Nagar', 'Sandur-583119, Ballari District', 'Karnataka'],
   maps: 'https://www.google.com/maps/search/?api=1&query=BKG+PU+College+Sandur',
   hours: 'Monday to Saturday',
   facebook: 'https://www.facebook.com/BKGPUC',

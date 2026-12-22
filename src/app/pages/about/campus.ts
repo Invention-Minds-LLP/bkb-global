@@ -55,7 +55,7 @@ const FIGURES = [
           <p class="gandhi" appReveal="120" revealFrom="left">Mahatma Gandhi</p>
           <div class="prose text" appReveal="180" revealFrom="left">
             <p>Sandur is a town in Ballari District, set among green mountains, valleys and deep gorges, like the villages
-              around it: Krishnanagar, Ramgad, Devagiri and Donimalai. At an average elevation of 565 metres, its climate is
+              around it: Krishna Nagar, Ramgad, Devagiri and Donimalai. At an average elevation of 565 metres, its climate is
               pleasant and cool, which is why it is called the “Ooty of Karnataka”.</p>
             <p>It is famous for the 8th-century Parvathi Temple built by the Badami Chalukyas and the 10th-century
               Kumaraswamy Temple built by the Rashtrakutas, on the Swamimalai hills at about 900 metres. Hampi, a World

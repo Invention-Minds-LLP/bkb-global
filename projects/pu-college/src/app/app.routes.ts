@@ -44,7 +44,7 @@ export const routes: Routes = [
     } },
 
   { path: 'contact', title: T('Contact & directions'), loadComponent: () => import('./pages/contact/contact').then((m) => m.PuContactPage),
-    data: { description: 'Contact BKG PU College, Ballari Road, Krishnanagar, Sandur 583119. Phone 08395-260477, +91 63666 44472, email info@bkgpucollege.com.' } },
+    data: { description: 'Contact BKG PU College, Ballari Road, Krishna Nagar, Sandur-583119. Phone 08395-260477, +91 63666 44472, email info@bkgpucollege.com.' } },
 
   { path: '**', title: T('Page not found'), loadComponent: () => import('./pages/not-found').then((m) => m.PuNotFoundPage),
     data: { description: 'This page could not be found.' } },

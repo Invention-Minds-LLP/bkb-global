@@ -30,7 +30,7 @@ export const CONTACT = {
   email: { label: 'info@bkgglobalschool.com', href: 'mailto:info@bkgglobalschool.com' },
   whatsapp: 'https://api.whatsapp.com/send?phone=919482684477',
   facebook: 'https://www.facebook.com/Bkgglobalschool/',
-  address: ['Ballari Road, Krishnanagar', 'Sandur, Ballari District', 'Karnataka 583119'],
+  address: ['Ballari Road, Krishna Nagar', 'Sandur-583119, Ballari District', 'Karnataka'],
   maps: 'https://www.google.com/maps/search/?api=1&query=BKG+Global+School+Sandur',
 };
 

@@ -70,7 +70,7 @@ export const routes: Routes = [
 
   // Contact and compliance
   { path: 'contact', title: T('Contact & directions'), loadComponent: () => import('./pages/contact/contact').then((m) => m.ContactPage),
-    data: { description: 'Contact BKG Global School, Ballari Road, Krishnanagar, Sandur 583119. Phone 08395-260477, email info@bkgglobalschool.com.' } },
+    data: { description: 'Contact BKG Global School, Ballari Road, Krishna Nagar, Sandur-583119. Phone 08395-260477, email info@bkgglobalschool.com.' } },
   { path: 'mandatory-public-disclosure', title: T('Mandatory public disclosure'), loadComponent: () => import('./pages/disclosure/disclosure').then((m) => m.DisclosurePage),
     data: { description: 'CBSE mandatory public disclosure of BKG Global School, Sandur (Affiliation No. 830975): certificates, fee structure, calendar and results.' } },
 

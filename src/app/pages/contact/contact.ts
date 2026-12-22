@@ -20,7 +20,7 @@ const DISTANCES = [
   imports: [PageHero, CtaBand, ContactForm, RevealDirective, Particles, Icon],
   template: `
     <app-page-hero title="Contact & directions" kicker="Reach us" image="moment-independence.jpg" focus="50% 45%"
-      lede="Call, write or visit. The school is on Ballari Road, Krishnanagar, in Sandur."
+      lede="Call, write or visit. The school is on Ballari Road, Krishna Nagar, in Sandur."
       [crumbs]="[{ label: 'Contact' }]" />
 
     <section class="pg-section" aria-labelledby="reach-title">

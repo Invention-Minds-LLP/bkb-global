@@ -35,7 +35,7 @@ const AMENITIES = [
             <p>Sandur is a town in Ballari district, Karnataka, famous for the 8th-century Parvathi Temple built by the
               Badami Chalukyas and the 10th-century Kumaraswamy Temple of the Rashtrakutas, on the Swamimalai hills at about
               900 metres.</p>
-            <p>Like the villages around it (Krishnanagar, Ramgad, Devagiri and Donimalai), it is set among green mountains,
+            <p>Like the villages around it (Krishna Nagar, Ramgad, Devagiri and Donimalai), it is set among green mountains,
               valleys and deep gorges. The climate is pleasant and cool, which is why Sandur is known as the “Ooty of
               Karnataka”. Hampi, a World Heritage Site, is close by.</p>
           </div>

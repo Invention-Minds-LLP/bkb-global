@@ -12,7 +12,7 @@ import { DISTANCES, PU_CONTACT } from '../../pu-data';
   imports: [PageHero, CtaBand, ContactForm, RevealDirective, Particles, Icon],
   template: `
     <app-page-hero title="Contact & directions" kicker="Reach us" image="images/pu/campus-building.jpg" focus="50% 45%"
-      lede="Call, write or visit. The college is on Ballari Road, Krishnanagar, in Sandur."
+      lede="Call, write or visit. The college is on Ballari Road, Krishna Nagar, in Sandur."
       [crumbs]="[{ label: 'Contact' }]" />
 
     <section class="pg-section" aria-labelledby="reach-title">

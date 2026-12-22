@@ -6,7 +6,7 @@ import { RevealDirective } from '../../../shared/reveal.directive';
 /* Questions from the client's Figma design; answers from facts published on bkgglobalschool.com. */
 export const HOME_FAQ: FaqItem[] = [
   { q: 'What is BKG Global School and where is it located?',
-    a: 'BKG Global School is a CBSE day-cum-residential school for boys and girls, from Pre-KG to Class X. The 17-acre campus is on Ballari Road, Krishnanagar, Sandur, in Ballari District, Karnataka.' },
+    a: 'BKG Global School is a CBSE day-cum-residential school for boys and girls, from Pre-KG to Class X. The 17-acre campus is on Ballari Road, Krishna Nagar, Sandur, in Ballari District, Karnataka.' },
   { q: 'Is BKG Global School affiliated with CBSE?',
     a: 'Yes. The school is affiliated with the Central Board of Secondary Education, affiliation number 830975, and follows the CBSE curriculum with international standards of teaching.' },
   { q: 'Does the school have residential (boarding) facilities?',
