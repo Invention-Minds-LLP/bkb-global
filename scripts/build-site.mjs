@@ -1,5 +1,6 @@
 // Builds one of the two websites into dist/site for Netlify.
-// Each Netlify site sets SITE in its environment: "school" (bkgglobalschool.com) or "pu" (bkgpucollege.com).
+// Each Netlify site sets SITE in its environment: "school" (bkgglobalschool.com), "pu" (bkgpucollege.com)
+// or "group" (bkgedu.in).
 // SCHOOL_URL and PU_URL (optional, on both Netlify sites) set where the campus switch links to:
 // the test addresses while testing, the real domains at launch. Without them, the real domains are used.
 import { execFileSync } from 'node:child_process';
@@ -10,6 +11,15 @@ import { createRequire } from 'node:module';
 const PROJECTS = { school: 'bkb-global', pu: 'pu-college' };
 const fromPlugin = Object.values(PROJECTS).includes(process.env.ANGULAR_PROJECT) ? process.env.ANGULAR_PROJECT : '';
 const site = (process.env.SITE || 'school').toLowerCase();
+
+// SITE=group: bkgedu.in, the BKG Group gateway page. A static page, copied as it is.
+if (site === 'group') {
+  const fs = await import('node:fs');
+  fs.rmSync('dist/site', { recursive: true, force: true });
+  fs.cpSync('projects/bkg-group', 'dist/site/browser', { recursive: true });
+  console.log('Copied projects/bkg-group to dist/site/browser');
+  process.exit(0);
+}
 const project = fromPlugin || PROJECTS[site];
 if (!project) {
   console.error(`Unknown SITE "${site}". Use one of: ${Object.keys(PROJECTS).join(', ')}.`);

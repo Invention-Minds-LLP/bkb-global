@@ -8,7 +8,8 @@
     "build": "ng build bkb-global --output-path dist/bkb-global",
     "build:pu": "ng build pu-college --output-path dist/pu-college",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "package:hosting": "node scripts/package-hosting.mjs"
   },
   "private": true,
   "packageManager": "npm@10.9.8",

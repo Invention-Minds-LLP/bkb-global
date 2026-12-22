@@ -1,13 +1,22 @@
 /**
- * Sends a form to Netlify Forms. Netlify finds each form at build time from the hidden
- * copies in index.html (same name, same fields); submissions then appear in the Netlify
- * dashboard and can be emailed to the school office. Posting to "/" keeps the request
- * on this site's own origin, as the Content-Security-Policy requires.
+ * Sends the site's forms (visit enquiry, contact, online application).
+ *
+ * - On the Netlify test sites (*.netlify.app) they go to Netlify Forms, which finds each form at build
+ *   time from the hidden copies in index.html (same name, same fields).
+ * - Everywhere else (the school's own hosting) they go to /api/form.php, which emails them to the office
+ *   and keeps a copy on the server. See hosting/README.md.
+ *
+ * Both endpoints are on this site's own origin, as the Content-Security-Policy requires.
  */
+function formEndpoint(): string {
+  const host = typeof location !== 'undefined' ? location.hostname : '';
+  return host.endsWith('.netlify.app') ? '/' : '/api/form.php';
+}
+
 export async function sendNetlifyForm(formName: string, values: Record<string, string>): Promise<boolean> {
   const body = new URLSearchParams({ 'form-name': formName, ...values });
   try {
-    const res = await fetch('/', {
+    const res = await fetch(formEndpoint(), {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
       body: body.toString(),
@@ -24,7 +33,7 @@ export async function sendNetlifyFormWithFiles(formName: string, values: Record<
   body.append('form-name', formName);
   for (const [k, v] of Object.entries(values)) body.append(k, v);
   try {
-    const res = await fetch('/', { method: 'POST', body });
+    const res = await fetch(formEndpoint(), { method: 'POST', body });
     return res.ok;
   } catch {
     return false;

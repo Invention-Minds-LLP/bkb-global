@@ -57,3 +57,9 @@ Thumbs.db
 /.impeccable/mocks/
 /.impeccable/build/
 /.impeccable/live/
+
+# Hosting: form settings with the mail password (copies of hosting/api/config.sample.php)
+/hosting/*.config.php
+
+# Raw AI video clips for the bkgedu.in flythrough (large; the processed frames go into projects/bkg-group)
+/video-clips/
