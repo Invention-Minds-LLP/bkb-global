@@ -41,10 +41,10 @@ const COMPETENCIES = [
           <blockquote class="pull">“Education is not preparation for life; education is life itself.”</blockquote>
         </div>
         <div class="media" appReveal="150" revealFrom="right">
-          <img class="m1" src="images/bkg/computer-lab.jpg" width="1600" height="1067" loading="lazy"
-            alt="The BKG computer lab with rows of workstations" />
-          <img class="m2" src="images/bkg/art-painting.jpg" width="1600" height="1069" loading="lazy"
-            alt="A BKG student in a navy blazer drawing in the art room" />
+          <img class="m1" src="images/bkg/student-speaker.jpg" width="1600" height="1067" loading="lazy"
+            alt="A student addressing the whole school from the lectern at morning assembly" />
+          <img class="m2" src="images/bkg/group-discussion.jpg" width="1600" height="1067" loading="lazy"
+            alt="Students talking through a problem together around a classroom table" />
         </div>
       </div>
 

@@ -170,79 +170,62 @@
   }
 }
 
-/* Photo collage for the spotlit principle: three photos per letter, crossfading as the spotlight moves */
-.photos {
-  display: grid;
+/* Photo carousel for the spotlit principle: three equal photos in view, sliding one at a time */
+.carousel {
+  --per: 3;
+  --gap: 18px;
   margin-top: var(--space-5);
 }
-.set {
-  grid-area: 1 / 1;
-  display: grid;
-  grid-template-columns: 1.6fr 1fr 1fr;
-  grid-template-rows: 1fr 1fr;
-  gap: 16px;
-  height: clamp(300px, 34vw, 440px);
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity 700ms var(--ease-out), visibility 0s 700ms;
+.viewport {
+  overflow: hidden;
 }
-.set.on {
-  opacity: 1;
-  visibility: visible;
-  transition: opacity 700ms var(--ease-out);
+.track {
+  --slide-w: calc((100% - (var(--per) - 1) * var(--gap)) / var(--per));
+  display: flex;
+  gap: var(--gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  transform: translateX(calc(-1 * min(var(--i), max(0, var(--n) - var(--per))) * (var(--slide-w) + var(--gap))));
+  transition: transform 700ms var(--ease-out);
+  animation: set-in 600ms var(--ease-out);
 }
-.ph {
-  position: relative;
+@keyframes set-in {
+  from {
+    opacity: 0;
+  }
+}
+.slide {
+  flex: 0 0 var(--slide-w);
+  aspect-ratio: 3 / 2;
   overflow: hidden;
   border-radius: var(--radius-l);
   background: #101f47;
-  box-shadow: 0 20px 40px rgb(0 0 0 / 0.3);
-  transform: translateY(24px) scale(0.97);
-  transition: transform 900ms var(--ease-out);
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition: outline-color 300ms;
 }
-.set.on .ph {
-  transform: none;
+.slide.on {
+  outline-color: var(--gold);
 }
-.set.on .ph1 {
-  transition-delay: 120ms;
-}
-.set.on .ph2 {
-  transition-delay: 240ms;
-}
-.ph img {
+.slide img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 6s linear;
-}
-.set.on .ph img {
-  transform: scale(1.06);
-}
-.ph0 {
-  grid-row: 1 / span 2;
-}
-.ph1 {
-  grid-column: 2 / span 2;
-}
-.ph2 {
-  grid-column: 2 / span 2;
+  cursor: pointer;
 }
 .set-label {
-  position: absolute;
-  left: 18px;
-  bottom: 18px;
-  display: flex;
+  display: inline-flex;
   align-items: center;
   gap: 10px;
+  margin: 0 0 16px;
   padding: 6px 18px 6px 6px;
   border-radius: 999px;
-  background: rgb(11 24 56 / 0.82);
+  background: rgb(255 255 255 / 0.08);
   color: var(--white);
   font-family: var(--font-serif);
   font-size: 18px;
-}
-.set {
-  position: relative;
 }
 .set-label span {
   display: grid;
@@ -254,18 +237,66 @@
   color: var(--navy-deep);
   font-weight: 700;
 }
-@media (max-width: 760px) {
-  .set {
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1.4fr 1fr;
-    height: 420px;
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 20px;
+}
+.arrow {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgb(255 255 255 / 0.35);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--white);
+  cursor: pointer;
+  transition: background 200ms, color 200ms, border-color 200ms;
+}
+.arrow:hover,
+.arrow:focus-visible {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--navy-deep);
+}
+.dots {
+  display: flex;
+  gap: 8px;
+}
+.dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.35);
+  cursor: pointer;
+  transition: width 300ms var(--ease-out), background 300ms;
+}
+.dot.on {
+  width: 28px;
+  background: var(--gold);
+}
+@media (max-width: 900px) {
+  .carousel {
+    --per: 2;
   }
-  .ph0 {
-    grid-row: auto;
-    grid-column: 1 / -1;
+}
+@media (max-width: 560px) {
+  .carousel {
+    --per: 1;
+    --gap: 12px;
   }
-  .ph1,
-  .ph2 {
-    grid-column: auto;
+  .set-label {
+    font-size: 15px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    transition: none;
+    animation: none;
   }
 }

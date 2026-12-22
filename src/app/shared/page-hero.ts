@@ -64,8 +64,8 @@ export interface Crumb {
       position: absolute;
       inset: 0;
       background:
-        linear-gradient(90deg, rgb(11 24 56 / 0.94) 0%, rgb(11 24 56 / 0.78) 45%, rgb(11 24 56 / 0.3) 100%),
-        linear-gradient(0deg, rgb(11 24 56 / 0.55) 0%, transparent 45%);
+        linear-gradient(90deg, rgb(11 24 56 / 0.86) 0%, rgb(11 24 56 / 0.58) 45%, rgb(11 24 56 / 0.08) 100%),
+        linear-gradient(0deg, rgb(11 24 56 / 0.4) 0%, transparent 45%);
     }
     .inner { position: relative; }
     .crumbs ol {
@@ -118,7 +118,7 @@ export interface Crumb {
     }
     @keyframes rise { from { opacity: 0; transform: translateY(18px); } }
     @media (max-width: 560px) {
-      .shade { background: linear-gradient(180deg, rgb(11 24 56 / 0.72) 0%, rgb(11 24 56 / 0.92) 70%); }
+      .shade { background: linear-gradient(180deg, rgb(11 24 56 / 0.45) 0%, rgb(11 24 56 / 0.85) 80%); }
     }
     @media (prefers-reduced-motion: reduce) { .bg { animation: none; } }
   `,

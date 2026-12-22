@@ -37,7 +37,7 @@ const MORE = [
   selector: 'app-about-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, RouterLink, CountUpDirective, Icon],
   template: `
-    <app-page-hero title="About BKG Global School" kicker="Our story" image="moment-yoga.jpg" focus="50% 55%"
+    <app-page-hero title="About BKG Global School" kicker="Our story" image="assembly-courtyard.jpg" focus="50% 50%"
       lede="A CBSE day and residential school for boys and girls in Sandur, built on one belief: education is not preparation for life, it is life itself."
       [crumbs]="[{ label: 'About' }]" />
 
@@ -55,8 +55,8 @@ const MORE = [
           </div>
         </div>
         <figure class="pg-photo" appReveal="150" revealFrom="right">
-          <img src="images/bkg/campus-front.jpg" width="2400" height="1600" loading="lazy"
-            alt="The BKG Global School main building with the circular garden and driveway in front of it" />
+          <img src="images/bkg/friends-together.jpg" width="2400" height="1600" loading="lazy"
+            alt="A group of BKG students standing together by the stone wall, smiling" />
         </figure>
       </div>
     </section>

@@ -10,17 +10,17 @@ import { RevealDirective } from '../../shared/reveal.directive';
 /* Amenities named on the school's Sandur & Campus and Life @ BKG pages; photos only where a real school photo exists. */
 const AMENITIES = [
   { title: 'Academic blocks', text: 'Smart classrooms, science and English language labs, around a landscaped central garden.',
-    photo: 'campus-front.jpg', alt: 'The main academic building and the circular garden' },
+    photo: 'academic-block.jpg', alt: 'One of the four-storey academic blocks, seen across the playing field' },
   { title: 'Separate residences', text: 'Residential blocks for boys and for girls, from Class V to X, within the campus.',
-    photo: 'campus-boys-hostel.jpg', alt: 'A hostel room with beds, study desks and wardrobes' },
+    photo: 'hostel-dormitory.jpg', alt: 'A hostel dormitory with beds, bedding and wardrobes' },
   { title: 'Swimming pool', text: 'A swimming pool on campus, where students also put on aquatics displays.',
-    photo: 'moment-swimming.jpg', alt: 'Students swimming lengths in the school pool' },
+    photo: 'pool-dive.jpg', alt: 'A student diving into the school swimming pool' },
   { title: 'Sports grounds', text: 'A 4.5-acre playing area with a 400 m track, and indoor and outdoor games for girls and boys.',
-    photo: 'basketball.jpg', alt: 'Students playing basketball on the outdoor court' },
+    photo: 'courts-and-field.jpg', alt: 'The basketball courts and playing field, with the Sandur hills behind' },
   { title: 'Science laboratories', text: 'Experiments, models and research: laboratory-based teaching from the early years.',
     photo: 'science-lab.jpg', alt: 'Students looking through microscopes in the science lab' },
-  { title: 'Computer lab', text: 'Technology integration with smart classrooms, tablets, online tests and video lectures.',
-    photo: 'computer-lab.jpg', alt: 'The computer lab with rows of workstations' },
+  { title: 'Smart classrooms', text: 'Technology integration with smart classrooms, tablets, online tests and video lectures.',
+    photo: 'smart-classroom.jpg', alt: 'Students at work in a classroom with an interactive board' },
 ];
 
 const MORE = [
@@ -43,7 +43,7 @@ const FIGURES = [
   selector: 'app-campus-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, CountUpDirective, Icon, RouterLink],
   template: `
-    <app-page-hero title="Campus & Sandur" kicker="About BKG" image="campus-front.jpg" focus="50% 65%"
+    <app-page-hero title="Campus & Sandur" kicker="About BKG" image="campus-aerial-hills.jpg" focus="50% 55%"
       lede="A 17-acre campus among the green hills of Sandur, close to Hampi, in a town known as the “Ooty of Karnataka”."
       [crumbs]="[{ label: 'About', link: '/about' }, { label: 'Campus & Sandur' }]" />
 
@@ -63,7 +63,7 @@ const FIGURES = [
           </div>
         </div>
         <figure class="pg-photo" appReveal="150" revealFrom="right">
-          <img src="images/bkg/sandur.jpg" width="1600" height="1066" loading="lazy"
+          <img src="images/bkg/campus-aerial-wide.jpg" width="1600" height="1066" loading="lazy"
             alt="The BKG campus from the air, with the Sandur hills behind" />
           <figcaption>The hills around Sandur</figcaption>
         </figure>

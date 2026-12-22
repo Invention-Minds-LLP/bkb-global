@@ -19,7 +19,7 @@ const DISTANCES = [
   selector: 'app-contact-page',
   imports: [PageHero, CtaBand, ContactForm, RevealDirective, Particles, Icon],
   template: `
-    <app-page-hero title="Contact & directions" kicker="Reach us" image="moment-independence.jpg" focus="50% 45%"
+    <app-page-hero title="Contact & directions" kicker="Reach us" image="entrance-arch.jpg" focus="50% 55%"
       lede="Call, write or visit. The school is on Ballari Road, Krishna Nagar, in Sandur."
       [crumbs]="[{ label: 'Contact' }]" />
 
@@ -74,7 +74,7 @@ const DISTANCES = [
     </section>
 
     <section class="pg-section navy has-particles travel" aria-labelledby="travel-title">
-      <img class="bg" src="images/bkg/sandur.jpg" width="1600" height="1066" alt="" loading="lazy" />
+      <img class="bg" src="images/bkg/campus-aerial-wide.jpg" width="1600" height="1066" alt="" loading="lazy" />
       <div class="shade" aria-hidden="true"></div>
       <app-particles [density]="1" [opacity]="0.55" />
       <div class="wrap">

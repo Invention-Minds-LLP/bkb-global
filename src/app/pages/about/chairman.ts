@@ -19,7 +19,7 @@ const LETTER = [
   selector: 'app-chairman-page',
   imports: [PageHero, CtaBand, RevealDirective, RouterLink],
   template: `
-    <app-page-hero title="From the Chairman’s desk" kicker="About BKG" image="campus-front.jpg" focus="50% 35%"
+    <app-page-hero title="From the Chairman’s desk" kicker="About BKG" image="chairmans-office.jpg" focus="50% 40%"
       lede="“Intelligence is not enough. Intelligence with character and action is the goal of true education.”"
       [crumbs]="[{ label: 'About', link: '/about' }, { label: 'Chairman’s message' }]" />
 

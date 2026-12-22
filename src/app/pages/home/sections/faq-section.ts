@@ -26,8 +26,8 @@ export const HOME_FAQ: FaqItem[] = [
     <section class="faq" id="faq" aria-labelledby="faq-title">
       <div class="wrap grid">
         <figure class="photo" appReveal revealFrom="left">
-          <img src="images/bkg/campus-boys-hostel.jpg" width="1400" height="1371" loading="lazy"
-            alt="A hostel room with beds, study desks and wardrobes at BKG Global School" />
+          <img src="images/bkg/friends-laughing.jpg" width="1400" height="1371" loading="lazy"
+            alt="Four BKG students laughing together on a bench" />
           <figcaption>
             <span class="big">Still have a question?</span>
             <a href="tel:+918395260477">Call 08395-260477</a>

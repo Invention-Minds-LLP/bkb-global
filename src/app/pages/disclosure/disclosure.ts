@@ -68,7 +68,7 @@ const INSPECTION_VIDEO = 'https://www.youtube.com/watch?v=0mR55Kc496Q';
   selector: 'app-disclosure-page',
   imports: [PageHero, RevealDirective, Icon],
   template: `
-    <app-page-hero title="Mandatory public disclosure" kicker="CBSE Affiliation No. 830975" image="campus-front.jpg" focus="50% 40%"
+    <app-page-hero title="Mandatory public disclosure" kicker="CBSE Affiliation No. 830975" image="entrance-gate.jpg" focus="50% 50%"
       lede="Information and documents published as required by the Central Board of Secondary Education, in the Appendix IX format."
       [crumbs]="[{ label: 'Mandatory public disclosure' }]" />
 

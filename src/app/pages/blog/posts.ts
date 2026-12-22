@@ -25,8 +25,8 @@ export const POSTS: Post[] = [
   "description": "Board exams are not won in the last week of revision. They are won in the months of regular, systematic preparation that come before them. Students…",
   "date": "2026-06-29",
   "minutes": 5,
-  "image": "science-lab.jpg",
-  "alt": "Students working at benches in the BKG science laboratory",
+  "image": "group-study-table.jpg",
+  "alt": "BKG students revising together at a classroom table",
   "blocks": [
    {
     "t": "p",
@@ -259,8 +259,8 @@ export const POSTS: Post[] = [
   "description": "Every year, lakhs of students appear for competitive exams such as JEE, NEET, UPSC and many more. Those who perform consistently well usually share a…",
   "date": "2026-06-23",
   "minutes": 5,
-  "image": "computer-lab.jpg",
-  "alt": "A student with headphones working in the BKG computer lab",
+  "image": "classwork-from-above.jpg",
+  "alt": "BKG students working through problems together at a classroom table",
   "blocks": [
    {
     "t": "p",
@@ -435,8 +435,8 @@ export const POSTS: Post[] = [
   "description": "Practical life skills every student needs, and how foundation schools in Sandur build them through holistic, quality middle school education.",
   "date": "2026-05-22",
   "minutes": 5,
-  "image": "moment-tree-planting.jpg",
-  "alt": "BKG students and staff planting a sapling on campus",
+  "image": "lunch-friends.jpg",
+  "alt": "Two BKG students smiling at lunch in the dining hall",
   "blocks": [
    {
     "t": "p",
@@ -662,8 +662,8 @@ export const POSTS: Post[] = [
   "description": "According to research, by the time your child turns six, nearly 90% of their brain development is already complete. These are the crucial years in which…",
   "date": "2026-05-21",
   "minutes": 5,
-  "image": "smile-montessori.jpg",
-  "alt": "Pre-primary children with Montessori materials at BKG",
+  "image": "montessori-maps.jpg",
+  "alt": "A pre-primary child placing pieces on a Montessori map puzzle",
   "blocks": [
    {
     "t": "p",
@@ -841,8 +841,8 @@ export const POSTS: Post[] = [
   "description": "A nursery school in Sandur plays a key role in early childhood education by helping young learners develop confidence, creativity and strong social skills.",
   "date": "2026-04-29",
   "minutes": 4,
-  "image": "art-painting.jpg",
-  "alt": "Young BKG students painting during an art class",
+  "image": "play-slide.jpg",
+  "alt": "A pre-primary child coming down the slide in the play area",
   "blocks": [
    {
     "t": "p",
@@ -952,8 +952,8 @@ export const POSTS: Post[] = [
   "description": "Education has become highly competitive, with exams like JEE, NEET, Olympiads and scholarship tests requiring deep conceptual understanding. Students…",
   "date": "2026-04-21",
   "minutes": 5,
-  "image": "smile-models.jpg",
-  "alt": "Students presenting their working models at a BKG exhibition",
+  "image": "model-exhibit.jpg",
+  "alt": "A student-made model on display in a BKG classroom",
   "blocks": [
    {
     "t": "p",

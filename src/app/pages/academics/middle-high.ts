@@ -26,7 +26,7 @@ const PILLARS = [
   selector: 'app-middle-high-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, Icon, StageNav, RouterLink],
   template: `
-    <app-page-hero title="Middle & High School: Class 6 to 10" kicker="Stages III and IV · Key Stage 2" image="smile-models.jpg" focus="50% 40%"
+    <app-page-hero title="Middle & High School: Class 6 to 10" kicker="Stages III and IV · Key Stage 2" image="pair-work.jpg" focus="50% 50%"
       lede="Collaborative learning, projects and debate build the curiosity, confidence and discipline that carry students through the CBSE board years."
       [crumbs]="[{ label: 'Academics', link: '/academics' }, { label: 'Middle & High School' }]" />
 
@@ -67,8 +67,8 @@ const PILLARS = [
     <section class="pg-section" aria-labelledby="values-title">
       <div class="wrap pg-split">
         <figure class="pg-photo" appReveal revealFrom="left">
-          <img src="images/bkg/moment-mealtime-prayer.jpg" width="1600" height="901" loading="lazy"
-            alt="A pre-primary child eating lunch in the classroom" />
+          <img src="images/bkg/chess.jpg" width="1600" height="901" loading="lazy"
+            alt="Two students in blazers playing chess" />
         </figure>
         <div>
           <p class="eyebrow" appReveal revealFrom="right">Values and roots</p>

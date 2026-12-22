@@ -29,7 +29,7 @@ const PEOPLE: Person[] = [
   selector: 'app-leadership-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, RouterLink],
   template: `
-    <app-page-hero title="People who make a difference" kicker="Leadership" image="moment-tree-planting.jpg" focus="50% 40%"
+    <app-page-hero title="People who make a difference" kicker="Leadership" image="founders-portraits.jpg" focus="50% 40%"
       lede="The founders and trustees who guide BKG Global School and the BKG Group of Institutions in Sandur."
       [crumbs]="[{ label: 'About', link: '/about' }, { label: 'Leadership' }]" />
 

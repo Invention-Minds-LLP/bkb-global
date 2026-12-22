@@ -18,7 +18,7 @@ const RESULTS = [
   selector: 'app-achievements-page',
   imports: [PageHero, CtaBand, RevealDirective, CountUpDirective, Icon, AwardsSection, AchieversSection],
   template: `
-    <app-page-hero title="Achievements" kicker="Results, rankings & awards" image="school-champions.jpg" focus="50% 30%"
+    <app-page-hero title="Achievements" kicker="Results, rankings & awards" image="senior-students.jpg" focus="50% 50%"
       lede="Every Class X student has passed the CBSE board exam for three years running, alongside national rankings and olympiad honours."
       [crumbs]="[{ label: 'Achievements' }]" />
 

@@ -16,7 +16,7 @@ const SIDES = [
   selector: 'app-kkare-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, Icon],
   template: `
-    <app-page-hero title="KKare" kicker="Academics" image="computer-lab.jpg" focus="50% 45%"
+    <app-page-hero title="KKare" kicker="Academics" image="classroom-group-work.jpg" focus="50% 50%"
       lede="Triangular integration: academics, technology and the care of a grandparent, working together for every child."
       [crumbs]="[{ label: 'Academics', link: '/academics' }, { label: 'KKare' }]" />
 

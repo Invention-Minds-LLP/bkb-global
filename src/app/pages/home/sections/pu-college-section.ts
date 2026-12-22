@@ -12,8 +12,8 @@ const STREAMS = ['Science and Commerce', 'KCET, NEET, JEE & COMEDK', 'CA Foundat
     <section class="pu" aria-labelledby="pu-title">
       <div class="wrap card">
         <figure class="media" appReveal revealFrom="left">
-          <img src="images/bkg/school-champions.jpg" width="1600" height="901" loading="lazy"
-            alt="BKG NCC cadets saluting on the parade ground" />
+          <img src="images/bkg/senior-girls-assembly.jpg" width="1600" height="901" loading="lazy"
+            alt="Senior BKG Global School students in their blazers at assembly" />
           <span class="badge">After Class X</span>
         </figure>
         <div class="copy" appReveal="150" revealFrom="right">

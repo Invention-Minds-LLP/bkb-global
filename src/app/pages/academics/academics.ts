@@ -24,7 +24,7 @@ const METHODS = ['Creative worksheets', 'Observation', 'Experiments', 'Research'
   selector: 'app-academics-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, RouterLink, Icon, SmileSection],
   template: `
-    <app-page-hero title="Academics, Pre-KG to Class X" kicker="CBSE curriculum" image="science-lab.jpg" focus="50% 45%"
+    <app-page-hero title="Academics, Pre-KG to Class X" kicker="CBSE curriculum" image="group-study.jpg" focus="50% 45%"
       lede="Tradition meets innovation: a curated curriculum and extensive co-curricular opportunities for boys and girls."
       [crumbs]="[{ label: 'Academics' }]" />
 
@@ -86,8 +86,8 @@ const METHODS = ['Creative worksheets', 'Observation', 'Experiments', 'Research'
           <a class="btn btn-navy" routerLink="/academics/curriculum" appReveal="300">Curriculum & BKG-SMILE</a>
         </div>
         <figure class="pg-photo" appReveal="150" revealFrom="right">
-          <img src="images/bkg/smile-exhibition.jpg" width="1600" height="901" loading="lazy"
-            alt="Two students in blazers beside their model at a classroom exhibition" />
+          <img src="images/bkg/seed-experiment.jpg" width="1600" height="901" loading="lazy"
+            alt="Students planting seeds in a tray for a science activity" />
         </figure>
       </div>
     </section>

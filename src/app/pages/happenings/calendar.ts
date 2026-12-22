@@ -22,7 +22,7 @@ function monthOf(date: string): string {
   selector: 'app-calendar-page',
   imports: [PageHero, CtaBand, RevealDirective, Icon, DatePipe],
   template: `
-    <app-page-hero title="Academic calendar 2026–27" kicker="Happenings" image="moment-march.jpg" focus="50% 45%"
+    <app-page-hero title="Academic calendar 2026–27" kicker="Happenings" image="assembly-salute.jpg" focus="50% 55%"
       lede="Assessments, parent–teacher meetings, holidays and celebrations, month by month, from the school’s official calendar."
       [crumbs]="[{ label: 'Happenings', link: '/happenings' }, { label: 'Academic calendar' }]" />
 

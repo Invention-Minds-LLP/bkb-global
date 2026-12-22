@@ -33,7 +33,7 @@ const TRANSPORT = [
   selector: 'app-safety-health-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, Icon, RouterLink],
   template: `
-    <app-page-hero title="Safety & health" kicker="Boarding" image="moment-yoga.jpg" focus="50% 45%"
+    <app-page-hero title="Safety & health" kicker="Boarding" image="school-gate.jpg" focus="50% 50%"
       lede="Surveillance, trained staff, medical care on call and safe transport, so parents can rest easy."
       [crumbs]="[{ label: 'Boarding', link: '/boarding' }, { label: 'Safety & health' }]" />
 
@@ -77,8 +77,8 @@ const TRANSPORT = [
     <section class="pg-section" aria-labelledby="bus-title">
       <div class="wrap pg-split">
         <figure class="pg-photo" appReveal revealFrom="left">
-          <img src="images/bkg/moment-mealtime-prayer.jpg" width="1600" height="901" loading="lazy"
-            alt="A pre-primary child eating lunch in the classroom" />
+          <img src="images/bkg/school-run.jpg" width="1600" height="901" loading="lazy"
+            alt="A father walking his child in from the school buses" />
         </figure>
         <div>
           <p class="eyebrow" appReveal revealFrom="right">Transport</p>

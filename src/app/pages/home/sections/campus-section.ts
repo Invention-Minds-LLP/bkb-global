@@ -7,8 +7,8 @@ import { RevealDirective } from '../../../shared/reveal.directive';
   imports: [RevealDirective, Particles],
   template: `
     <section class="campus" id="campus" aria-labelledby="campus-title">
-      <img class="bg" src="images/bkg/sandur.jpg" width="1600" height="1066" loading="lazy"
-        alt="The BKG campus from the air, with the Sandur hills behind" />
+      <img class="bg" src="images/bkg/campus-hills.jpg" width="2400" height="1350" loading="lazy"
+        alt="The BKG campus from the air, with the Sandur hills around it" />
       <div class="shade" aria-hidden="true"></div>
       <app-particles [density]="1.1" [opacity]="0.65" />
       <div class="wrap inner" appReveal revealFrom="left">
@@ -43,11 +43,17 @@ import { RevealDirective } from '../../../shared/reveal.directive';
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: 50% 30%;
     }
     .shade {
       position: absolute;
       inset: 0;
-      background: linear-gradient(90deg, rgb(11 24 56 / 0.88) 0%, rgb(11 24 56 / 0.6) 50%, rgb(11 24 56 / 0.15) 100%);
+      background: linear-gradient(90deg, rgb(11 24 56 / 0.78) 0%, rgb(11 24 56 / 0.42) 50%, rgb(11 24 56 / 0.05) 100%);
+    }
+    @media (max-width: 560px) {
+      .campus { padding-top: 290px; }
+      .bg { height: 300px; object-position: 50% 30%; }
+      .shade { inset: 0 0 auto; height: 300px; background: linear-gradient(180deg, transparent 0%, transparent 50%, var(--navy-deep) 100%); }
     }
     .inner { position: relative; }
     .gandhi p {

@@ -30,7 +30,7 @@ const FEATURES = [
   selector: 'app-primary-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, Icon, StageNav],
   template: `
-    <app-page-hero title="Primary: Class 1 to 5" kicker="Stage II · Key Stage 1" image="smile-space.jpg" focus="50% 45%"
+    <app-page-hero title="Primary: Class 1 to 5" kicker="Stage II · Key Stage 1" image="primary-girls.jpg" focus="50% 35%"
       lede="A learning environment full of plants and animals, stories and books, where curiosity grows into a scientific temper."
       [crumbs]="[{ label: 'Academics', link: '/academics' }, { label: 'Primary' }]" />
 
@@ -43,8 +43,8 @@ const FEATURES = [
             fauna, so children grow up with love and care for all species “in the lap of mother earth”.</p>
         </div>
         <figure class="pg-photo" appReveal="150" revealFrom="right">
-          <img src="images/bkg/smile-exhibition.jpg" width="1600" height="901" loading="lazy"
-            alt="Two students in blazers beside their model at a classroom exhibition" />
+          <img src="images/bkg/caring-for-rabbits.jpg" width="1600" height="901" loading="lazy"
+            alt="Pre-primary children gently picking up the school rabbits on the lawn" />
         </figure>
       </div>
     </section>

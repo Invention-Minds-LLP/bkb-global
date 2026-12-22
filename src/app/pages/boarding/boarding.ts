@@ -33,7 +33,7 @@ const FACILITIES = [
   selector: 'app-boarding-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, Icon, RouterLink],
   template: `
-    <app-page-hero title="Residential life" kicker="Boarding · Class V to X" image="campus-boys-hostel.jpg" focus="50% 40%"
+    <app-page-hero title="Residential life" kicker="Boarding · Class V to X" image="hostel-dormitory-2.jpg" focus="50% 50%"
       lede="A home away from home: separate residential campuses for boys and girls, with care, routine and study built into every day."
       [crumbs]="[{ label: 'Boarding' }]" />
 
@@ -50,8 +50,8 @@ const FACILITIES = [
           </div>
         </div>
         <figure class="pg-photo" appReveal revealFrom="right">
-          <img src="images/bkg/campus-boys-hostel.jpg" width="1400" height="1371" loading="lazy"
-            alt="A hostel room with beds, study desks and wardrobes at BKG Global School" />
+          <img src="images/bkg/hostel-dorm.jpg" width="1400" height="1371" loading="lazy"
+            alt="A hostel dormitory with beds and lockers at BKG Global School" />
         </figure>
       </div>
     </section>
@@ -104,8 +104,8 @@ const FACILITIES = [
           <a class="btn btn-outline" routerLink="/boarding/safety-health" appReveal="320">Safety and health on campus</a>
         </div>
         <figure class="pg-photo" appReveal revealFrom="left">
-          <img src="images/bkg/moment-mealtime-prayer.jpg" width="1600" height="901" loading="lazy"
-            alt="A pre-primary child eating lunch in the classroom" />
+          <img src="images/bkg/dining-hall.jpg" width="1600" height="901" loading="lazy"
+            alt="The school dining hall with long tables" />
         </figure>
       </div>
     </section>

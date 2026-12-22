@@ -10,7 +10,7 @@ import { POSTS } from './posts';
   selector: 'app-blog-page',
   imports: [PageHero, CtaBand, RevealDirective, RouterLink, DatePipe],
   template: `
-    <app-page-hero title="The BKG blog" kicker="Happenings" image="smile-exhibition.jpg" focus="50% 40%"
+    <app-page-hero title="The BKG blog" kicker="Happenings" image="library.jpg" focus="50% 45%"
       lede="Practical articles for parents on early childhood, CBSE learning, board exams and life skills."
       [crumbs]="[{ label: 'Happenings', link: '/happenings' }, { label: 'Blog' }]" />
 

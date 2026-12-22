@@ -20,7 +20,7 @@ const AREAS = [
   selector: 'app-virtual-tour-page',
   imports: [PageHero, RevealDirective, RouterLink, VisitForm, Icon],
   template: `
-    <app-page-hero title="Virtual tour" kicker="About BKG" image="moment-swimming.jpg" focus="50% 60%"
+    <app-page-hero title="Virtual tour" kicker="About BKG" image="assembly-from-above.jpg" focus="50% 50%"
       lede="See the BKG Global School campus on film, then come and walk it in person."
       [crumbs]="[{ label: 'About', link: '/about' }, { label: 'Virtual tour' }]" />
 
@@ -36,7 +36,7 @@ const AREAS = [
               allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
           } @else {
             <button type="button" class="poster" (click)="play()" aria-label="Play the BKG Global School campus film">
-              <img src="images/bkg/campus-front.jpg" width="2400" height="1600" alt="" loading="lazy" />
+              <img src="images/bkg/main-building-drive.jpg" width="2400" height="1600" alt="" loading="lazy" />
               <span class="play" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="34" height="34"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
               </span>

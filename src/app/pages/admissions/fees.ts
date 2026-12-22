@@ -46,7 +46,7 @@ const RULES = [
   selector: 'app-fees-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, Icon],
   template: `
-    <app-page-hero title="Fee structure" kicker="Admissions" image="campus-front.jpg" focus="50% 30%"
+    <app-page-hero title="Fee structure" kicker="Admissions" image="school-signboard.jpg" focus="50% 40%"
       lede="The school’s fees for 2026–27, the ways you can pay, and the only two bank accounts the school uses."
       [crumbs]="[{ label: 'Admissions', link: '/admissions' }, { label: 'Fee structure' }]" />
 

@@ -32,7 +32,7 @@ const AFTER = [
   selector: 'app-apply-page',
   imports: [PageHero, CtaBand, RevealDirective, RouterLink, Icon, ApplicationForm],
   template: `
-    <app-page-hero title="Apply online" [kicker]="'Admissions ' + year" image="computer-lab.jpg" focus="50% 45%"
+    <app-page-hero title="Apply online" [kicker]="'Admissions ' + year" image="first-day.jpg" focus="50% 45%"
       [lede]="'Register your child for ' + year + ' here, in five short steps. Keep the details listed beside the form to hand.'"
       [crumbs]="[{ label: 'Admissions', link: '/admissions' }, { label: 'Apply online' }]" />
 

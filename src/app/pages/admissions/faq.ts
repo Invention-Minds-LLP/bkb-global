@@ -52,7 +52,7 @@ const LIFE: FaqItem[] = [
   selector: 'app-admission-faq-page',
   imports: [PageHero, CtaBand, FaqList, RevealDirective, RouterLink],
   template: `
-    <app-page-hero title="Admission FAQ" kicker="Admissions" image="basketball.jpg" focus="50% 55%"
+    <app-page-hero title="Admission FAQ" kicker="Admissions" image="friends-on-court.jpg" focus="50% 50%"
       lede="Straight answers to the questions parents ask most often about applying, fees and school life."
       [crumbs]="[{ label: 'Admissions', link: '/admissions' }, { label: 'Admission FAQ' }]" />
 

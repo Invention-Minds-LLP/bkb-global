@@ -54,7 +54,7 @@
 .hero-shade {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgb(11 24 56 / 0.94) 0%, rgb(11 24 56 / 0.82) 42%, rgb(11 24 56 / 0.35) 75%, rgb(11 24 56 / 0.2) 100%);
+  background: linear-gradient(90deg, rgb(11 24 56 / 0.85) 0%, rgb(11 24 56 / 0.6) 42%, rgb(11 24 56 / 0.15) 75%, rgb(11 24 56 / 0.05) 100%);
 }
 .hero-inner {
   position: relative;
@@ -422,10 +422,16 @@
 
 @media (max-width: 560px) {
   .hero {
-    padding-top: 40px;
+    padding-top: 270px;
   }
   .hero-shade {
-    background: linear-gradient(180deg, rgb(11 24 56 / 0.78) 0%, rgb(11 24 56 / 0.92) 60%);
+    inset: 0 0 auto;
+    height: 300px;
+    background: linear-gradient(180deg, transparent 0%, transparent 55%, var(--navy-deep) 100%);
+  }
+  .hero-bg {
+    height: 300px;
+    object-position: 50% 55%;
   }
   .hero-actions .btn {
     flex: 1 1 100%;

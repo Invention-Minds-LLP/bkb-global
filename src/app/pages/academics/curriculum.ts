@@ -26,7 +26,7 @@ const TRADITIONS = ['Aksharabhyasam and Vidyarambham', 'Agnihotram', 'Saraswati 
   selector: 'app-curriculum-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, RouterLink, Icon, SmileSection],
   template: `
-    <app-page-hero title="Curriculum & BKG-SMILE" kicker="Academics" image="smile-exhibition.jpg" focus="50% 50%"
+    <app-page-hero title="Curriculum & BKG-SMILE" kicker="Academics" image="classwork-from-above.jpg" focus="50% 50%"
       lede="A creative, innovative and insightful CBSE curriculum that prepares children for the 21st century. We believe in reaching the mind through the heart."
       [crumbs]="[{ label: 'Academics', link: '/academics' }, { label: 'Curriculum & BKG-SMILE' }]" />
 
@@ -49,8 +49,8 @@ const TRADITIONS = ['Aksharabhyasam and Vidyarambham', 'Agnihotram', 'Saraswati 
           </ul>
         </div>
         <figure class="pg-photo" appReveal="150" revealFrom="right">
-          <img src="images/bkg/smile-models.jpg" width="1600" height="901" loading="lazy"
-            alt="Two senior students in blazers with the school telescope on the rooftop" />
+          <img src="images/bkg/rooftop-telescope.jpg" width="1600" height="901" loading="lazy"
+            alt="The school telescope on the rooftop, with the Sandur hills behind" />
         </figure>
       </div>
     </section>
@@ -88,10 +88,10 @@ const TRADITIONS = ['Aksharabhyasam and Vidyarambham', 'Agnihotram', 'Saraswati 
           </ul>
         </div>
         <div class="pair" appReveal="120" revealFrom="left">
-          <img src="images/bkg/agnihotram.jpg" width="1600" height="1069" loading="lazy"
-            alt="BKG students meditating cross-legged in the prayer room" />
-          <img src="images/bkg/smile-meditation.jpg" width="1600" height="1066" loading="lazy"
-            alt="Girls seated cross-legged in meditation in the hall" />
+          <img src="images/bkg/meditation-boys.jpg" width="1600" height="1067" loading="lazy"
+            alt="Boys with folded hands at prayer in the meditation hall" />
+          <img src="images/bkg/meditation-girls.jpg" width="1600" height="1066" loading="lazy"
+            alt="Girls meditating with closed eyes in the hall" />
         </div>
       </div>
     </section>

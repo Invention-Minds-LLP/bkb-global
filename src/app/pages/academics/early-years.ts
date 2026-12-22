@@ -18,7 +18,7 @@ const AREAS = [
   selector: 'app-early-years-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, Icon, StageNav],
   template: `
-    <app-page-hero title="Early Years: Pre-KG, LKG and UKG" kicker="Stage I · Pre-primary" image="art-painting.jpg" focus="50% 40%"
+    <app-page-hero title="Early Years: Pre-KG, LKG and UKG" kicker="Stage I · Pre-primary" image="pre-primary-running.jpg" focus="50% 30%"
       lede="A child’s first steps into learning are an exciting time. Our learning centre taps their curiosity, keen observation and love of exploring."
       [crumbs]="[{ label: 'Academics', link: '/academics' }, { label: 'Early Years' }]" />
 
@@ -55,8 +55,8 @@ const AREAS = [
             </div>
           </article>
           <article class="lab" appReveal="150" revealFrom="right">
-            <img src="images/bkg/art-painting.jpg" width="1600" height="1069" loading="lazy"
-              alt="A student in a navy blazer drawing in the art room" />
+            <img src="images/bkg/young-artists.jpg" width="1600" height="1067" loading="lazy"
+              alt="Young students drawing and colouring with paints in the art room" />
             <div>
               <p class="eyebrow">Creative arts zone</p>
               <h3>Colour, clay and craft</h3>
