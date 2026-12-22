@@ -1,5 +1,4 @@
 import { Component } from '@angular/core';
-import { RouterLink } from '@angular/router';
 import { CtaBand } from '../../shared/cta-band';
 import { Icon } from '../../shared/icon';
 import { PageHero } from '../../shared/page-hero';
@@ -31,7 +30,7 @@ const TRANSPORT = [
 
 @Component({
   selector: 'app-safety-health-page',
-  imports: [PageHero, CtaBand, RevealDirective, Particles, Icon, RouterLink],
+  imports: [PageHero, CtaBand, RevealDirective, Particles, Icon],
   template: `
     <app-page-hero title="Safety & health" kicker="Boarding" image="school-gate.jpg" focus="50% 50%"
       lede="Surveillance, trained staff, medical care on call and safe transport, so parents can rest easy."
@@ -86,8 +85,6 @@ const TRANSPORT = [
           <ul class="pg-list">
             @for (t of transport; track t; let i = $index) { <li appReveal="{{ 140 + i * 60 }}" revealFrom="right">{{ t }}</li> }
           </ul>
-          <p class="pg-note" appReveal="460">Vegetarian meals are planned by expert dieticians, with purified water and
-            produce from the school’s own farms. <a routerLink="/boarding">More on residential life</a>.</p>
         </div>
       </div>
     </section>
