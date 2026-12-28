@@ -1,7 +1,6 @@
-/* bkgedu.in campus flythrough. The AI camera flight is stored as image frames
-   (images/fly/{lg,sm}/<clip>/<frame>.webp, listed in manifest.json). While the [data-fly]
-   section scrolls past, its stage stays on screen and the frame for the scroll position is
-   drawn on the canvas, so scrolling moves the camera. Clips dissolve into each other; the
+/* bkgedu.in campus flythrough. The drone flight is stored as image frames
+   (images/fly/{lg,sm}/<clip>/<frame>.webp, listed in manifest.json). The banner plays the
+   flight on its own as a looping film drawn on the canvas, with a pause button. Clips dissolve into each other; the
    intro and the captions fade in and out over the flight. With reduced motion (or no
    JavaScript, or if the frames cannot load) the page stays a plain photo story. */
 (() => {
@@ -190,9 +189,9 @@
       const t = p - ci;
       const c = clips[ci];
       const f = Math.round(clamp(t) * (c.count - 1));
-      const mix = ci < n - 1 ? ease(clamp((t - (1 - OVERLAP)) / OVERLAP)) : 0;
+      const mix = ease(clamp((t - (1 - OVERLAP)) / OVERLAP));
       const a = frameOf(ci, f);
-      const b = mix > 0 ? frameOf(ci + 1, 0) : null;
+      const b = mix > 0 ? frameOf((ci + 1) % n, 0) : null;
       if (shown && shown.a === a && shown.b === b && shown.mix === mix) return;
       shown = { a, b, mix };
       ctx.fillStyle = '#0b1838';
@@ -204,19 +203,21 @@
 
     // ---- Overlays: intro, captions, progress
     let lastCount = -1;
+    let overlaysIntro = (p) => p;
     const overlays = (p) => {
-      const i = clamp(p / 0.22);
+      const ip = overlaysIntro(p);
+      const i = clamp((ip - 0.35) / 0.25);
       intro.style.opacity = (1 - ease(i)).toFixed(3);
       intro.style.transform = `translate3d(0, ${(-60 * ease(i)).toFixed(1)}px, 0)`;
       intro.style.visibility = i >= 1 ? 'hidden' : 'visible';
       // The progress bar appears once the intro (and its scroll cue) has gone.
-      if (hud) hud.style.opacity = ease(clamp((p - 0.12) / 0.15)).toFixed(3);
+      if (hud) hud.style.opacity = ease(clamp((ip - 0.45) / 0.15)).toFixed(3);
 
       steps.forEach(({ el, cap }, si) => {
         const k = p - si;
-        // The first caption waits for the intro to clear; the last one stays to the end.
-        const start = si === 0 ? 0.3 : 0.06;
-        const end = si === n - 1 ? 2 : 1 - OVERLAP;
+        // The first caption waits for the title to clear on the first flight.
+        const start = si === 0 && ip === p ? 0.62 : 0.06;
+        const end = 1 - OVERLAP;
         const fin = ease(clamp((k - start) / 0.14));
         const fout = ease(clamp((k - (end - 0.14)) / 0.14));
         const o = fin * (1 - fout);
@@ -233,43 +234,66 @@
       }
     };
 
-    // ---- Scroll → camera position, eased so the flight glides rather than jumps.
-    const target = () => {
-      const r = fly.getBoundingClientRect();
-      const span = fly.offsetHeight - vh;
-      return clamp(-r.top / (span || 1)) * n * 0.9999;
-    };
-    let pos = target();
+    // ---- Autoplay: the camera moves on its own, one clip every CLIP seconds, and loops.
+    // It waits while the next frame is still loading, and pauses when the banner is off
+    // screen, the tab is hidden, or the visitor presses pause.
+    const CLIP = 6;
+    let pos = 0;
+    let loops = 0;
+    let last = 0;
     let running = false;
-    const tick = () => {
-      const goal = target();
-      const d = goal - pos;
-      pos = Math.abs(d) < 0.0008 ? goal : pos + d * 0.14;
-      const r = fly.getBoundingClientRect();
-      if (r.bottom > -50 && r.top < vh + 50) {
-        paint(pos);
-        overlays(pos);
+    let visible = true;
+    let paused = false;
+    const ready = (p) => {
+      const ci = Math.min(n - 1, Math.floor(p));
+      const f = Math.round(clamp(p - ci) * (clips[ci].count - 1));
+      return clips[ci].ok[f];
+    };
+    const tick = (now) => {
+      const dt = last ? Math.min(0.1, (now - last) / 1000) : 0;
+      last = now;
+      if (!paused && visible && !document.hidden && ready(pos)) {
+        pos += dt / CLIP;
+        if (pos >= n) {
+          pos -= n;
+          loops++;
+        }
       }
-      if (pos !== goal) requestAnimationFrame(tick);
-      else running = false;
+      paint(pos);
+      overlays(pos);
+      if (paused || !visible || document.hidden) {
+        running = false;
+        last = 0;
+      } else requestAnimationFrame(tick);
     };
     function wake() {
       if (!running) {
         running = true;
+        last = 0;
         requestAnimationFrame(tick);
       }
     }
+    // The title shows over the start of the first flight only.
+    overlaysIntro = (p) => (loops === 0 ? p : 1);
 
-    // "Scroll to begin" moves to the start of the first caption instead of jumping.
-    const cue = fly.querySelector('.cue');
-    if (cue)
-      cue.addEventListener('click', (e) => {
-        e.preventDefault();
-        const span = fly.offsetHeight - vh;
-        scrollTo({ top: fly.offsetTop + (span * 0.45) / n, behavior: 'smooth' });
+    if ('IntersectionObserver' in window)
+      new IntersectionObserver((e) => {
+        visible = e[0].isIntersecting;
+        if (visible) wake();
+      }).observe(fly);
+    document.addEventListener('visibilitychange', wake);
+
+    const toggle = fly.querySelector('.fly-toggle');
+    if (toggle) {
+      toggle.hidden = false;
+      toggle.addEventListener('click', () => {
+        paused = !paused;
+        toggle.classList.toggle('paused', paused);
+        toggle.setAttribute('aria-label', paused ? 'Play the campus flight' : 'Pause the campus flight');
+        wake();
       });
+    }
 
-    addEventListener('scroll', wake, { passive: true });
     addEventListener('resize', resize);
     resize();
   }

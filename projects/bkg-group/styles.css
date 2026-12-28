@@ -332,7 +332,48 @@ h1 {
 
 /* Moving: the section is tall, the stage stays on screen, the canvas shows the flight. */
 .moving .fly {
-  height: calc(var(--clips, 4) * 1.7 * var(--vh) + var(--vh));
+  height: var(--vh);
+}
+
+/* Pause / play for the self-playing flight. */
+.fly-toggle {
+  position: absolute;
+  right: clamp(20px, 6vw, 88px);
+  bottom: 70px;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 50%;
+  background: rgba(11, 24, 56, 0.45);
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+.fly-toggle:hover,
+.fly-toggle:focus-visible {
+  background: rgba(11, 24, 56, 0.75);
+  border-color: var(--gold, #c9a24a);
+}
+.fly-toggle span {
+  width: 12px;
+  height: 14px;
+  border-left: 4px solid currentColor;
+  border-right: 4px solid currentColor;
+}
+.fly-toggle.paused span {
+  width: 0;
+  height: 0;
+  margin-left: 4px;
+  border-style: solid;
+  border-width: 8px 0 8px 13px;
+  border-color: transparent transparent transparent currentColor;
+}
+.fly-toggle[hidden] {
+  display: none;
 }
 
 .moving .fly-stage {
@@ -1521,5 +1562,16 @@ h2 {
   }
   .quick a::after {
     display: none;
+  }
+}
+
+/* Phones: the pause button sits at the top of the film, clear of the captions. */
+@media (max-width: 760px) {
+  .fly-toggle {
+    top: 76px;
+    bottom: auto;
+    right: 16px;
+    width: 40px;
+    height: 40px;
   }
 }
