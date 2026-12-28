@@ -25,8 +25,8 @@ export const POSTS: Post[] = [
   "description": "JEE Advanced is more than just another engineering entrance exam. It is the toughest of all undergraduate entrance exams in India, designed specifically to identify…",
   "date": "2026-06-29",
   "minutes": 5,
-  "image": "images/pu/campus-sunset.jpg",
-  "alt": "The BKG campus at sunset with the Sandur hills behind",
+  "image": "images/pu/jee-prep.jpg",
+  "alt": "A PU student studying from a textbook in the college library",
   "blocks": [
    {
     "t": "p",
@@ -322,8 +322,8 @@ export const POSTS: Post[] = [
   "description": "Crack JEE with expert coaching tips, a smart JEE study plan for students, and the best IIT JEE preparation in Karnataka. Explore JEE preparation courses in Sandur today.",
   "date": "2026-05-26",
   "minutes": 6,
-  "image": "images/pu/study-hall.jpg",
-  "alt": "Students at their desks in the BKG PU College study hall",
+  "image": "images/pu/library-carrels.jpg",
+  "alt": "A PU student studying in the college library",
   "blocks": [
    {
     "t": "p",
@@ -545,8 +545,8 @@ export const POSTS: Post[] = [
   "description": "Find the right NEET preparation path for better results. Explore the best NEET institutes, long-term strategies and how early education in Karnataka builds future doctors.",
   "date": "2026-05-21",
   "minutes": 5,
-  "image": "images/pu/hostel-study.jpg",
-  "alt": "Two students reading at a desk in the college library",
+  "image": "images/pu/neet-study.jpg",
+  "alt": "PU students taking notes from their books in the college library",
   "blocks": [
    {
     "t": "p",

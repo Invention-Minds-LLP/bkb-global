@@ -65,7 +65,7 @@ const FIGURES = [
         <figure class="pg-photo" appReveal="150" revealFrom="right">
           <img src="images/bkg/campus-aerial-wide.jpg" width="1600" height="1066" loading="lazy"
             alt="The BKG campus from the air, with the Sandur hills behind" />
-          <figcaption>The hills around Sandur</figcaption>
+          <figcaption>The campus below the Sandur hills</figcaption>
         </figure>
       </div>
     </section>

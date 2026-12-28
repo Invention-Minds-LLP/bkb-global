@@ -11,7 +11,7 @@ import { REFERENCE_BOOKS, TESTING } from '../../pu-data';
   selector: 'app-teaching-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, Icon, RouterLink],
   template: `
-    <app-page-hero title="Tests & study material" kicker="Courses" image="images/pu/amphitheatre.jpg" focus="50% 50%"
+    <app-page-hero title="Tests & study material" kicker="Courses" image="images/pu/test-prep.jpg" focus="50% 50%"
       lede="Weekly tests, results shared with parents, and study material written by subject experts."
       [crumbs]="[{ label: 'Courses', link: '/courses' }, { label: 'Tests & study material' }]" />
 
@@ -53,7 +53,7 @@ import { REFERENCE_BOOKS, TESTING } from '../../pu-data';
           </ul>
         </div>
         <figure class="pg-photo" appReveal revealFrom="right">
-          <img src="images/pu/microscope.jpg" width="1600" height="903" loading="lazy" alt="Two PU students in lab coats at work in the laboratory" />
+          <img src="images/pu/study-material.jpg" width="1600" height="903" loading="lazy" alt="PU students working through their study books in the college library" />
         </figure>
       </div>
     </section>

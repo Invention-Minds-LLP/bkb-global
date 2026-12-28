@@ -67,8 +67,8 @@ const PILLARS = [
     <section class="pg-section" aria-labelledby="values-title">
       <div class="wrap pg-split">
         <figure class="pg-photo" appReveal revealFrom="left">
-          <img src="images/bkg/chess.jpg" width="1600" height="901" loading="lazy"
-            alt="Two students in blazers playing chess" />
+          <img src="images/bkg/values-agnihotram.jpg" width="1600" height="901" loading="lazy"
+            alt="Students seated for Agnihotram and meditation in the prayer room" />
         </figure>
         <div>
           <p class="eyebrow" appReveal revealFrom="right">Values and roots</p>

@@ -33,7 +33,7 @@ const FACILITIES = [
   selector: 'app-boarding-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, Icon, RouterLink],
   template: `
-    <app-page-hero title="Residential life" kicker="Boarding · Class V to X" image="hostel-dormitory-2.jpg" focus="50% 50%"
+    <app-page-hero title="Residential life" kicker="Boarding · Class V to X" image="boarders-evening-meditation.jpg" focus="50% 55%"
       lede="A home away from home: separate residential campuses for boys and girls, with care, routine and study built into every day."
       [crumbs]="[{ label: 'Boarding' }]" />
 
@@ -50,8 +50,8 @@ const FACILITIES = [
           </div>
         </div>
         <figure class="pg-photo" appReveal revealFrom="right">
-          <img src="images/bkg/hostel-dorm.jpg" width="1400" height="1371" loading="lazy"
-            alt="A hostel dormitory with beds and lockers at BKG Global School" />
+          <img src="images/bkg/boarders-prayer-room.jpg" width="1400" height="1371" loading="lazy"
+            alt="Boarders in their hostel clothes reading together in the evening prayer room" />
         </figure>
       </div>
     </section>

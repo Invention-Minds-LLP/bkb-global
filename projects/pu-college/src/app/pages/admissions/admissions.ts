@@ -19,7 +19,7 @@ const STEPS = [
   selector: 'app-pu-admissions-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, Icon, RouterLink, PuEnquiryForm],
   template: `
-    <app-page-hero title="Admissions {{ year }}" kicker="Join BKG PU College" image="images/pu/investiture.jpg" focus="50% 40%"
+    <app-page-hero title="Admissions {{ year }}" kicker="Join BKG PU College" image="images/pu/students-entrance.jpg" focus="50% 40%"
       lede="Admissions are open for 1st PU Science and Commerce, long-term and crash courses, for day scholars and hostellers."
       [crumbs]="[{ label: 'Admissions' }]" />
 

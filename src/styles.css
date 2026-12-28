@@ -351,10 +351,16 @@ app-particles ~ * {
   box-shadow: 0 24px 48px rgb(11 24 56 / 0.12);
 }
 .pg-photo figcaption {
-  position: relative;
-  margin-top: 28px;
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  z-index: 1;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgb(11 24 56 / 0.72);
+  backdrop-filter: blur(4px);
   font-size: 14px;
-  color: var(--ink-soft);
+  color: var(--white);
 }
 
 /* Card grid (stage-card style: thin rule that grows gold on hover) */

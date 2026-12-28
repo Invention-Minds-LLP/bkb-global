@@ -26,7 +26,7 @@ export const routes: Routes = [
   { path: 'results', title: T('Results'), loadComponent: () => import('./pages/results/results').then((m) => m.ResultsPage),
     data: { description: 'BKG PU College results: PU board toppers with state ranks 6 and 9 in 2024–25, JEE Main AIR 2444, NEET medical seats, KCET ranks and CA Foundation results.', image: 'images/bkg/achievers/yashwanth.webp' } },
   { path: 'campus-life', title: T('Hostel & campus life'), loadComponent: () => import('./pages/campus-life/campus-life').then((m) => m.CampusLifePage),
-    data: { description: 'Hostels for boys and girls with extended study hours, vegetarian and Jain food, round-the-clock security, sports and transport at BKG PU College, Sandur.', image: 'images/pu/study-hall.jpg' } },
+    data: { description: 'Hostels for boys and girls with extended study hours, vegetarian and Jain food, round-the-clock security, sports and transport at BKG PU College, Sandur.', image: 'images/pu/library-table.jpg' } },
 
   { path: 'admissions', title: T('Admissions 2027–28'), loadComponent: () => import('./pages/admissions/admissions').then((m) => m.PuAdmissionsPage),
     data: { description: 'Admissions open for 2027–28 at BKG PU College, Sandur: 1st PU Science and Commerce, long-term and crash courses, fee scholarships and Article 371(J) reservation.' } },

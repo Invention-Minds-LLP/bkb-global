@@ -203,9 +203,9 @@ const HIGHLIGHTS = [
             <a class="btn btn-outline" routerLink="/campus-life" appReveal="440">Hostel and campus life</a>
           </div>
           <figure class="pg-photo" appReveal revealFrom="left">
-            <img src="images/pu/study-hall.jpg" width="1600" height="1068" loading="lazy"
-              alt="A student reading at a desk in the college library" />
-            <figcaption>Evening study in the hostel</figcaption>
+            <img src="images/pu/study-hours.jpg" width="1600" height="1068" loading="lazy"
+              alt="A PU student writing notes at a library table" />
+            <figcaption>Extended study hours</figcaption>
           </figure>
         </div>
       </section>

@@ -28,7 +28,7 @@ const PEOPLE = [
   selector: 'app-pu-about-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, Icon, RouterLink],
   template: `
-    <app-page-hero title="About BKG PU College" kicker="About" image="images/pu/campus-sunset.jpg" focus="50% 60%"
+    <app-page-hero title="About BKG PU College" kicker="About" image="images/pu/about-students.jpg" focus="50% 45%"
       lede="A day and residential PU college for boys and girls in Sandur, run by the BKG Group of Institutions."
       [crumbs]="[{ label: 'About' }]" />
 

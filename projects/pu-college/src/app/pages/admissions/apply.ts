@@ -29,7 +29,7 @@ const AFTER = [
   selector: 'app-pu-apply-page',
   imports: [PageHero, CtaBand, RevealDirective, RouterLink, Icon, ApplicationForm],
   template: `
-    <app-page-hero title="Apply online" [kicker]="'Admissions ' + year" image="images/pu/study-hall.jpg" focus="50% 45%"
+    <app-page-hero title="Apply online" [kicker]="'Admissions ' + year" image="images/pu/apply-student.jpg" focus="50% 45%"
       [lede]="'Apply for 1st PU ' + year + ' in five short steps. Keep the details listed beside the form to hand.'"
       [crumbs]="[{ label: 'Admissions', link: '/admissions' }, { label: 'Apply online' }]" />
 

@@ -10,7 +10,7 @@ import { BOARD_RESULTS, COMBINATIONS, COURSE_TYPES, LANGUAGES, SUBJECT_TOPS } fr
   selector: 'app-courses-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, RouterLink],
   template: `
-    <app-page-hero title="Courses & combinations" kicker="Courses" image="images/pu/study-hall.jpg" focus="50% 45%"
+    <app-page-hero title="Courses & combinations" kicker="Courses" image="images/pu/library-table.jpg" focus="50% 45%"
       lede="PU Science and Commerce under the Karnataka pre-university board, each with an integrated programme for the exams that follow."
       [crumbs]="[{ label: 'Courses' }]" />
 

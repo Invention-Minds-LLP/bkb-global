@@ -952,8 +952,8 @@ export const POSTS: Post[] = [
   "description": "Education has become highly competitive, with exams like JEE, NEET, Olympiads and scholarship tests requiring deep conceptual understanding. Students…",
   "date": "2026-04-21",
   "minutes": 5,
-  "image": "model-exhibit.jpg",
-  "alt": "A student-made model on display in a BKG classroom",
+  "image": "science-lab.jpg",
+  "alt": "Students at microscopes in the BKG science laboratory",
   "blocks": [
    {
     "t": "p",

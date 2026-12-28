@@ -10,7 +10,7 @@ import { POSTS } from './posts';
   selector: 'app-pu-blog-page',
   imports: [PageHero, CtaBand, RevealDirective, RouterLink, DatePipe],
   template: `
-    <app-page-hero title="The BKG PU blog" kicker="Guides for students" image="images/pu/study-hall.jpg" focus="50% 40%"
+    <app-page-hero title="The BKG PU blog" kicker="Guides for students" image="images/pu/reading-together.jpg" focus="50% 40%"
       lede="Practical guides on JEE, NEET and KCET preparation and choosing the right path after Class 10."
       [crumbs]="[{ label: 'Blog' }]" />
 

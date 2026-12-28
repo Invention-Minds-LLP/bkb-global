@@ -10,7 +10,7 @@ import { EXAMS, Exam, JEE_RESULTS } from '../../pu-data';
   selector: 'app-exams-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, RouterLink],
   template: `
-    <app-page-hero title="Entrance exam coaching" kicker="Courses" image="images/pu/hostel-study.jpg" focus="50% 40%"
+    <app-page-hero title="Entrance exam coaching" kicker="Courses" image="images/pu/entrance-study.jpg" focus="50% 40%"
       lede="Board preparation and entrance coaching in one timetable, taught by the same in-house faculty."
       [crumbs]="[{ label: 'Courses', link: '/courses' }, { label: 'Entrance exam coaching' }]" />
 
