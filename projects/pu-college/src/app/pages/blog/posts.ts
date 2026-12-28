@@ -14,6 +14,8 @@ export interface Post {
   date: string;
   minutes: number;
   image: string;
+  /** Optional object-position for the card photo, e.g. '50% 85%'. */
+  focus?: string;
   alt: string;
   blocks: PostBlock[];
 }
@@ -323,6 +325,7 @@ export const POSTS: Post[] = [
   "date": "2026-05-26",
   "minutes": 6,
   "image": "images/pu/library-carrels.jpg",
+  "focus": "50% 50%",
   "alt": "A PU student studying in the college library",
   "blocks": [
    {

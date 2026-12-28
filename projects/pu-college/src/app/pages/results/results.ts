@@ -11,7 +11,7 @@ import { ALUMNI, BOARD_RESULTS, COMMERCE_RESULTS, JEE_RESULTS, MORE_RANKS } from
   selector: 'app-results-page',
   imports: [PageHero, CtaBand, RevealDirective, Particles, CountUpDirective, AchieversSection],
   template: `
-    <app-page-hero title="Results" kicker="Our achievements" image="images/pu/results-walk.jpg" focus="50% 40%"
+    <app-page-hero title="Results" kicker="Our achievements" image="images/pu/results-walk.jpg" focus="50% 72%"
       lede="Proven results in the PU board exams, JEE, NEET, KCET and the commerce professional exams."
       [crumbs]="[{ label: 'Results' }]" />
 

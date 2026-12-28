@@ -19,7 +19,7 @@ import { POSTS } from './posts';
         @if (lead; as p) {
           <article class="lead" appReveal revealFrom="zoom">
             <a [routerLink]="p.slug">
-              <img [src]="p.image" [alt]="p.alt" />
+              <img [src]="p.image" [alt]="p.alt" [style.object-position]="p.focus" />
               <span class="body">
                 <span class="meta"><time [attr.datetime]="p.date">{{ p.date | date: 'd MMMM yyyy' }}</time> · {{ p.minutes }} min read</span>
                 <h2>{{ p.title }}</h2>
@@ -33,7 +33,7 @@ import { POSTS } from './posts';
           @for (p of rest; track p.slug; let i = $index) {
             <li appReveal="{{ (i % 3) * 110 }}" revealFrom="up">
               <a [routerLink]="p.slug">
-                <img [src]="p.image" [alt]="p.alt" loading="lazy" />
+                <img [src]="p.image" [alt]="p.alt" loading="lazy" [style.object-position]="p.focus" />
                 <span class="body">
                   <span class="meta"><time [attr.datetime]="p.date">{{ p.date | date: 'd MMMM yyyy' }}</time> · {{ p.minutes }} min read</span>
                   <h2>{{ p.title }}</h2>
