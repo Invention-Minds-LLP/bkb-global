@@ -44,6 +44,8 @@ export const PU_SITE: SiteConfig = {
     email: PU_CONTACT.email,
     address: PU_CONTACT.address,
     maps: PU_CONTACT.maps,
+    // The college lists no WhatsApp number of its own; the group's admissions WhatsApp is used.
+    whatsapp: 'https://api.whatsapp.com/send?phone=919482684477',
   },
   cta: {
     eyebrow: `Admissions ${ADMISSION_YEAR}`,

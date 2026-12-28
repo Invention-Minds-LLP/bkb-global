@@ -185,7 +185,62 @@ if ($to !== '') {
     }
 }
 
+/* Copy the submission to the Google Sheet, if one is set up. A failure is logged; the submission is already saved. */
+$sheet = $config['google_sheet'] ?? [];
+if (!empty($sheet['url'])) {
+    $sheetValues = $values;
+    if (!empty($form['file']) && array_key_exists($form['file'], $sheetValues)) {
+        $sheetValues[$form['file']] = $attachment ? 'Photo attached to the email (' . $attachment['name'] . ')' : '';
+    }
+    $titleOf = $config['form_titles'][$formName] ?? $formName;
+    $ok = bkg_post_json((string) $sheet['url'], [
+        'secret' => (string) ($sheet['secret'] ?? ''),
+        'tab' => ($config['from_name'] ?? $host) . ' – ' . $titleOf,
+        'site' => $host,
+        'id' => $id,
+        'received' => date('d M Y, h:i A'),
+        'values' => $sheetValues,
+    ]);
+    if (!$ok) {
+        error_log('BKG form: Google Sheet copy failed for ' . $formName . ' ' . $id);
+    }
+}
+
 respond(200, ['ok' => true, 'id' => $id]);
+
+/* ---------- Google Sheet ---------- */
+
+/** POSTs JSON to the Apps Script web app (which answers with a redirect to the result). */
+function bkg_post_json(string $url, array $data): bool
+{
+    $json = json_encode($data, JSON_UNESCAPED_UNICODE);
+    if (function_exists('curl_init')) {
+        $ch = curl_init($url);
+        curl_setopt_array($ch, [
+            CURLOPT_POST => true,
+            CURLOPT_POSTFIELDS => $json,
+            CURLOPT_HTTPHEADER => ['Content-Type: application/json'],
+            CURLOPT_RETURNTRANSFER => true,
+            CURLOPT_FOLLOWLOCATION => true,
+            CURLOPT_POSTREDIR => 0,
+            CURLOPT_CONNECTTIMEOUT => 5,
+            CURLOPT_TIMEOUT => 12,
+        ]);
+        $out = curl_exec($ch);
+        $code = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
+        curl_close($ch);
+        return $out !== false && $code < 400 && strpos((string) $out, '"ok":true') !== false;
+    }
+    $ctx = stream_context_create(['http' => [
+        'method' => 'POST',
+        'header' => "Content-Type: application/json\r\n",
+        'content' => $json,
+        'timeout' => 12,
+        'follow_location' => 1,
+    ]]);
+    $out = @file_get_contents($url, false, $ctx);
+    return $out !== false && strpos($out, '"ok":true') !== false;
+}
 
 /* ---------- Email ---------- */
 

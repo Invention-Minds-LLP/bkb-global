@@ -52,6 +52,8 @@ export interface SiteConfig {
     email: { label: string; href: string };
     address: string[];
     maps: string;
+    /** WhatsApp chat link for the side contact bar. */
+    whatsapp: string;
   };
   /** Closing band at the end of inner pages. */
   cta: {
@@ -92,6 +94,13 @@ export function siteUrl(id: SiteConfig['id']): string {
   const built = id === 'school' ? (typeof SCHOOL_URL !== 'undefined' ? SCHOOL_URL : '') : typeof PU_URL !== 'undefined' ? PU_URL : '';
   if (built) return built.replace(/\/$/, '');
   return host.endsWith('.netlify.app') ? TEST[id] : LIVE[id];
+}
+
+/** The bkgedu.in page with the campus flight (the virtual tour). */
+export function tourUrl(): string {
+  const host = typeof location !== 'undefined' ? location.hostname : '';
+  if (/^(localhost|127\.0\.0\.1)$/.test(host)) return 'http://localhost:8080/';
+  return host.endsWith('.netlify.app') ? 'https://bkg-global-edu.netlify.app/' : 'https://bkgedu.in/';
 }
 
 /** Campuses in the switcher, marking the one this site belongs to. */

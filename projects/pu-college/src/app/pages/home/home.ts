@@ -42,7 +42,14 @@ const HIGHLIGHTS = [
   template: `
     <div class="home">
       <section class="hero" aria-labelledby="hero-title">
-        <img class="hero-bg" src="images/pu/campus-building.jpg" width="1600" height="1200" alt="" fetchpriority="high" />
+        <!-- Drone photos of the campus at dusk, cross-fading one after another. -->
+        <div class="hero-slides" aria-hidden="true">
+          <img class="hero-bg" src="images/pu/hero-aerial-hill.jpg" width="2000" height="1125" alt="" fetchpriority="high" />
+          <img class="hero-bg" src="images/pu/hero-aerial-front.jpg" width="2000" height="1125" alt="" />
+          <img class="hero-bg" src="images/pu/hero-aerial-blocks.jpg" width="2000" height="1125" alt="" />
+          <img class="hero-bg" src="images/pu/hero-aerial-hills-wide.jpg" width="2000" height="1125" alt="" />
+          <img class="hero-bg" src="images/pu/hero-aerial-campus.jpg" width="2000" height="1125" alt="" />
+        </div>
         <div class="hero-shade" aria-hidden="true"></div>
         <app-particles [density]="1.5" [opacity]="0.75" />
         <div class="wrap hero-inner">
@@ -256,6 +263,33 @@ const HIGHLIGHTS = [
     </div>
   `,
   styles: `
+    /* Banner slideshow: five photos, 6 s each, each fading in over the last and drifting slowly. */
+    .hero-slides { position: absolute; inset: 0; }
+    .hero-slides .hero-bg { opacity: 0; object-position: 50% 55%; animation: slide 30s linear infinite; }
+    .hero-slides .hero-bg:nth-child(1) { animation-delay: 0s; }
+    .hero-slides .hero-bg:nth-child(2) { animation-delay: 6s; }
+    .hero-slides .hero-bg:nth-child(3) { animation-delay: 12s; }
+    .hero-slides .hero-bg:nth-child(4) { animation-delay: 18s; }
+    .hero-slides .hero-bg:nth-child(5) { animation-delay: 24s; }
+    @keyframes slide {
+      0% { opacity: 0; transform: scale(1.1); }
+      5% { opacity: 1; }
+      20% { opacity: 1; }
+      26% { opacity: 0; transform: scale(1); }
+      100% { opacity: 0; transform: scale(1); }
+    }
+    /* The first photo shows straight away on the first pass. */
+    .hero-slides .hero-bg:nth-child(1) { animation-name: slide-first, slide; animation-duration: 6s, 30s; animation-delay: 0s, 30s; animation-iteration-count: 1, infinite; animation-timing-function: linear; animation-fill-mode: forwards, none; }
+    @keyframes slide-first {
+      0% { opacity: 1; transform: scale(1.06); }
+      80% { opacity: 1; }
+      100% { opacity: 0; transform: scale(1); }
+    }
+    @media (max-width: 560px) { .hero-slides { inset: 0 0 auto; height: 300px; } .hero-slides .hero-bg { height: 300px; } }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-slides .hero-bg { animation: none; opacity: 0; }
+      .hero-slides .hero-bg:first-child { opacity: 1; }
+    }
     .stages.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .stage .numeral { font-style: normal; letter-spacing: 0.02em; }
     .more { margin-top: var(--space-5); text-align: center; }

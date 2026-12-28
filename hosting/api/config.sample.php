@@ -47,5 +47,10 @@ return [
 
     // Where submissions (CSV files and photos) are kept. Leave empty to use a folder next to
     // the website folder (outside public_html), so they can't be opened from the web.
+    // Optional: copy every submission into a Google Sheet (see hosting/google-sheet/Code.gs and hosting/README.md).
+    'google_sheet' => [
+        'url' => '',     // the Apps Script web app URL ending in /exec
+        'secret' => '',  // the same text as SECRET in Code.gs
+    ],
     'storage_dir' => '',
 ];

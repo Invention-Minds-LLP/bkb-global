@@ -2,9 +2,10 @@ import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { SiteFooter } from './layout/site-footer';
 import { SiteHeader } from './layout/site-header';
+import { QuickBar } from './layout/quick-bar';
 
 @Component({
-  imports: [RouterOutlet, SiteHeader, SiteFooter],
+  imports: [RouterOutlet, SiteHeader, SiteFooter, QuickBar],
   selector: 'app-root',
   template: `
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -13,6 +14,7 @@ import { SiteHeader } from './layout/site-header';
       <router-outlet />
     </main>
     <app-site-footer />
+    <app-quick-bar />
   `,
   styles: `
     :host { display: block; overflow-x: clip; }

@@ -21,6 +21,7 @@ export const SCHOOL_SITE: SiteConfig = {
     email: CONTACT.email,
     address: CONTACT.address,
     maps: CONTACT.maps,
+    whatsapp: CONTACT.whatsapp,
   },
   cta: {
     eyebrow: 'Admissions 2027–28',

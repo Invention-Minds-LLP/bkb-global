@@ -99,3 +99,20 @@ the old files; the form submissions are stored outside `public_html` and are not
 - The campus switch and the "Visit BKG PU College" button link to the real domains on any address other
   than `localhost` and `*.netlify.app`.
 - The Netlify test sites keep working as before and still use Netlify Forms.
+
+## Copying form submissions into a Google Sheet (optional)
+
+Every submission is emailed and saved on the server. It can also be added as a row in a Google Sheet,
+one tab per form (for example "BKG PU College website – PU online application"). Both websites can share one sheet.
+
+1. In Google Drive, create a spreadsheet, for example "BKG website enquiries".
+2. In it: *Extensions → Apps Script*. Delete what is there and paste the contents of `hosting/google-sheet/Code.gs`.
+3. Change `const SECRET = 'CHANGE-ME';` to a long random word, and save.
+4. *Deploy → New deployment →* type *Web app*; *Execute as: Me*; *Who has access: Anyone* → *Deploy*,
+   allow the permissions, and copy the **Web app URL** (it ends in `/exec`).
+5. On each website, open `public_html/api/config.php` in File Manager and fill in:
+   `'google_sheet' => ['url' => '<the /exec URL>', 'secret' => '<the same word as SECRET>']`.
+6. Send a test enquiry: a new tab with a header row appears in the sheet.
+
+Photos from the application forms are not put in the sheet; the row says the photo is attached to the email.
+If the sheet can't be reached, the website still emails and saves the submission and logs the failure.

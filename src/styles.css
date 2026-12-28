@@ -796,3 +796,8 @@ app-particles ~ * {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Room for the quick-contact strip along the bottom on phones (layout/quick-bar.ts). */
+@media (max-width: 640px) {
+  body { padding-bottom: 52px; }
+}
