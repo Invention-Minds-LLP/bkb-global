@@ -89,7 +89,7 @@ import { FOOD, HOSTEL, SAFETY, SPORTS } from '../../pu-data';
         </div>
         <div class="sports">
           <figure class="pg-photo" appReveal revealFrom="left">
-            <img src="images/pu/sports-centre.jpg" width="1600" height="901" loading="lazy" alt="The indoor sports hall" />
+            <img src="images/pu/sports-team.jpg" width="1600" height="901" loading="lazy" alt="Teammates cheering and lifting a player on the basketball court" />
           </figure>
           <div class="lists">
             <div appReveal="100" revealFrom="right">

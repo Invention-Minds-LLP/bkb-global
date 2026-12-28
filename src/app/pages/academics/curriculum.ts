@@ -49,8 +49,8 @@ const TRADITIONS = ['Aksharabhyasam and Vidyarambham', 'Agnihotram', 'Saraswati 
           </ul>
         </div>
         <figure class="pg-photo" appReveal="150" revealFrom="right">
-          <img src="images/bkg/rooftop-telescope.jpg" width="1600" height="901" loading="lazy"
-            alt="The school telescope on the rooftop, with the Sandur hills behind" />
+          <img src="images/bkg/telescope-students.jpg" width="1600" height="901" loading="lazy"
+            alt="Two senior students with notebooks at the school telescope on the rooftop, the Sandur hills behind" />
         </figure>
       </div>
     </section>

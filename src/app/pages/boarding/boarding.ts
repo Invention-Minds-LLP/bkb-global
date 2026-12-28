@@ -104,8 +104,8 @@ const FACILITIES = [
           <a class="btn btn-outline" routerLink="/boarding/safety-health" appReveal="320">Safety and health on campus</a>
         </div>
         <figure class="pg-photo" appReveal revealFrom="left">
-          <img src="images/bkg/dining-hall.jpg" width="1600" height="901" loading="lazy"
-            alt="The school dining hall with long tables" />
+          <img src="images/bkg/dining-lunch.jpg" width="1600" height="901" loading="lazy"
+            alt="Students smiling over lunch together in the school dining hall" />
         </figure>
       </div>
     </section>

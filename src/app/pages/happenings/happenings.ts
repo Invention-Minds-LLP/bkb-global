@@ -40,7 +40,7 @@ const PHOTOS: Photo[] = [
   { src: 'moment-sports-day.jpg', w: 1600, h: 901, cat: 'sport', caption: 'Skating', alt: 'Students roller-skating along the campus avenue' },
   { src: 'moment-dance.jpg', w: 1600, h: 728, cat: 'sport', caption: 'Badminton', alt: 'Two students playing badminton in the indoor hall' },
   { src: 'moment-ncc.jpg', w: 1600, h: 1067, cat: 'ceremonies', caption: 'NCC parade', alt: 'NCC cadets marching in step on the parade ground' },
-  { src: 'moment-mealtime-prayer.jpg', w: 1600, h: 901, cat: 'values', caption: 'Lunch time', alt: 'A pre-primary child eating lunch in the classroom' },
+  { src: 'lunch-together.jpg', w: 1600, h: 901, cat: 'values', caption: 'Lunch time', alt: 'Pre-primary children having lunch together at their classroom tables' },
   { src: 'moment-guests.jpg', w: 1600, h: 1066, cat: 'values', caption: 'School bus', alt: 'A school bus on the campus drive' },
   { src: 'moment-march.jpg', w: 1600, h: 1067, cat: 'ceremonies', caption: 'Scouts & Guides parade', alt: 'Scouts and Guides on parade in front of the academic block' },
   { src: 'agnihotram.jpg', w: 1600, h: 1069, cat: 'values', caption: 'Meditation', alt: 'Students meditating cross-legged in the prayer room' },

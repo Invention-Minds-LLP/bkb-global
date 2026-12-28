@@ -25,7 +25,7 @@ const ROW_B: Moment[] = [
   { src: 'moment-folk-dance.jpg', w: 1600, h: 1067, caption: 'Kabaddi', alt: 'Boys playing kabaddi on the school ground' },
   { src: 'moment-sports-day.jpg', w: 1600, h: 901, caption: 'Skating', alt: 'Students roller-skating along the campus avenue' },
   { src: 'moment-tree-planting.jpg', w: 1600, h: 1200, caption: 'Reading outdoors', alt: 'Boys in blazers reading together on the lawn' },
-  { src: 'moment-mealtime-prayer.jpg', w: 1600, h: 901, caption: 'Lunch time', alt: 'A pre-primary child eating lunch in the classroom' },
+  { src: 'lunch-together.jpg', w: 1600, h: 901, caption: 'Lunch time', alt: 'Pre-primary children having lunch together at their classroom tables' },
   { src: 'moment-march.jpg', w: 1600, h: 1067, caption: 'Scouts & Guides parade', alt: 'Scouts and Guides on parade in front of the academic block' },
   { src: 'moment-band.jpg', w: 1600, h: 903, caption: 'NCC cadets', alt: 'NCC cadets lined up on the ground in front of the school' },
   { src: 'moment-scouts.jpg', w: 1600, h: 1067, caption: 'Scouts & Guides', alt: 'Scouts in uniform standing in line' },

@@ -29,7 +29,7 @@ const CARE = [
             <figcaption><strong>Spiritual roots</strong> Agnihotram, Saraswati Vandana, yoga and meditation</figcaption>
           </figure>
           <figure class="tile" appReveal="100" revealFrom="down">
-            <img src="images/bkg/basketball-play.jpg" width="1600" height="1067" loading="lazy"
+            <img src="images/bkg/basketball-court.jpg" width="1600" height="1067" loading="lazy"
               alt="Boys playing basketball on the outdoor court" />
             <figcaption><strong>Sport</strong> Basketball, tennis, swimming and athletics</figcaption>
           </figure>

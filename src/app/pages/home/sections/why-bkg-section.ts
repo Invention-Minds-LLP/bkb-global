@@ -43,8 +43,8 @@ const COMPETENCIES = [
         <div class="media" appReveal="150" revealFrom="right">
           <img class="m1" src="images/bkg/student-speaker.jpg" width="1600" height="1067" loading="lazy"
             alt="A student addressing the whole school from the lectern at morning assembly" />
-          <img class="m2" src="images/bkg/group-discussion.jpg" width="1600" height="1067" loading="lazy"
-            alt="Students talking through a problem together around a classroom table" />
+          <img class="m2" src="images/bkg/group-work-table.jpg" width="1600" height="1067" loading="lazy"
+            alt="Five students working through their books together at a classroom table" />
         </div>
       </div>
 

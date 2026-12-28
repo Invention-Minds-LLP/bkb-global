@@ -14,11 +14,11 @@ const SMILE = [
   { letter: 'M', title: 'Mental intelligence', text: 'Questioning, enquiry and independent thinking, with a scientific, solution-oriented outlook.',
     detail: 'Seminars, debates, quizzes, research, self and peer assessment',
     photos: [['student-speaker.jpg', 'A student addressing the whole school from the lectern at morning assembly'],
-      ['group-discussion.jpg', 'Students talking through a problem together around a classroom table'],
+      ['group-work-table.jpg', 'Five students working through their books together at a classroom table'],
       ['chess.jpg', 'Two students in blazers playing chess'],
       ['rooftop-telescope.jpg', 'The school telescope on the rooftop, with the Sandur hills behind'],
       ['classwork-from-above.jpg', 'Students working through their notebooks together, seen from above'],
-      ['primary-reading.jpg', 'A primary student reading along in her textbook']] },
+      ['worksheet-pair.jpg', 'Two students solving a worksheet together in class']] },
   { letter: 'I', title: 'Infrastructure & facilities', text: 'Smart classrooms, science and English language labs, and a 4.5-acre playing area.',
     detail: '17-acre campus, swimming pool, basketball and tennis courts',
     photos: [['campus-aerial-hills.jpg', 'The BKG campus from the air, with the Sandur hills behind'],
@@ -42,7 +42,7 @@ const SMILE = [
       ['pre-primary-rabbits.jpg', 'Pre-primary children running on the lawn with the school rabbits'],
       ['pre-primary-action-song.jpg', 'Pre-primary children doing an action song in their classroom'],
       ['lunch-friends.jpg', 'Two students smiling at lunch in the dining hall'],
-      ['basketball-play.jpg', 'Boys playing basketball on the outdoor court']] },
+      ['basketball-court.jpg', 'Boys playing basketball on the outdoor court']] },
 ];
 
 @Component({
