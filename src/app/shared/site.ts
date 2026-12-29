@@ -96,11 +96,9 @@ export function siteUrl(id: SiteConfig['id']): string {
   return host.endsWith('.netlify.app') ? TEST[id] : LIVE[id];
 }
 
-/** The bkgedu.in page with the campus flight (the virtual tour). */
+/** The Virtual tour page (the campus film) on the school website. */
 export function tourUrl(): string {
-  const host = typeof location !== 'undefined' ? location.hostname : '';
-  if (/^(localhost|127\.0\.0\.1)$/.test(host)) return 'http://localhost:8080/';
-  return host.endsWith('.netlify.app') ? 'https://bkg-global-edu.netlify.app/' : 'https://bkgedu.in/';
+  return siteUrl('school') + '/about/virtual-tour';
 }
 
 /** Campuses in the switcher, marking the one this site belongs to. */

@@ -1,5 +1,4 @@
-import { Component, inject, signal } from '@angular/core';
-import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
+import { Component, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { Icon } from '../../shared/icon';
 import { PageHero } from '../../shared/page-hero';
@@ -7,8 +6,7 @@ import { RevealDirective } from '../../shared/reveal.directive';
 import { STAGES } from '../../shared/school-data';
 import { VisitForm } from '../../shared/visit-form';
 
-/* The campus film from the school's existing homepage (YouTube GByDjPu5QEw). */
-const VIDEO_ID = 'GByDjPu5QEw';
+/* The school's campus film (6½ minutes), served from this website: video/campus-tour.mp4. */
 
 const AREAS = [
   { title: 'Campus & Sandur', text: 'Academic blocks, pool, grounds and the hills around.', link: '/about/campus', icon: 'leaf' },
@@ -32,11 +30,11 @@ const AREAS = [
         </div>
         <div class="player gold-cap" appReveal="120" revealFrom="zoom">
           @if (playing()) {
-            <iframe [src]="embedUrl" title="BKG Global School campus film" allow="autoplay; encrypted-media; picture-in-picture"
-              allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            <video src="video/campus-tour.mp4" poster="video/campus-tour-poster.jpg" controls autoplay playsinline preload="auto"
+              aria-label="BKG Global School campus film"></video>
           } @else {
             <button type="button" class="poster" (click)="play()" aria-label="Play the BKG Global School campus film">
-              <img src="images/bkg/main-building-drive.jpg" width="2400" height="1600" alt="" loading="lazy" />
+              <img src="video/campus-tour-poster.jpg" width="1280" height="720" alt="" loading="lazy" />
               <span class="play" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="34" height="34"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
               </span>
@@ -44,7 +42,7 @@ const AREAS = [
             </button>
           }
         </div>
-        <p class="note" appReveal>The film plays from YouTube. It loads only when you press play.</p>
+        <p class="note" appReveal>The film has sound. It loads only when you press play.</p>
       </div>
     </section>
 
@@ -96,7 +94,7 @@ const AREAS = [
       background: var(--navy-deep);
       box-shadow: 0 30px 60px rgb(11 24 56 / 0.2);
     }
-    .player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .player video { position: absolute; inset: 0; width: 100%; height: 100%; background: #000; }
     .poster { position: absolute; inset: 0; display: grid; place-items: center; width: 100%; padding: 0; border: 0; cursor: pointer; background: none; }
     .poster img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 800ms var(--ease-out); }
     .poster::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, rgb(11 24 56 / 0.7), rgb(11 24 56 / 0.15)); }
@@ -124,9 +122,6 @@ export class VirtualTourPage {
   protected readonly stages = STAGES;
   protected readonly areas = AREAS;
   protected readonly playing = signal(false);
-  protected readonly embedUrl: SafeResourceUrl = inject(DomSanitizer).bypassSecurityTrustResourceUrl(
-    `https://www.youtube-nocookie.com/embed/${VIDEO_ID}?autoplay=1&rel=0&modestbranding=1`,
-  );
 
   protected play(): void {
     this.playing.set(true);

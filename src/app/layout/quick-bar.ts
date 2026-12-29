@@ -3,7 +3,7 @@ import { RouterLink } from '@angular/router';
 import { SITE, tourUrl } from '../shared/site';
 
 /* Icon-only contact bar fixed to the right edge (a strip along the bottom on phones), the same as on bkgedu.in.
-   Admissions, call, WhatsApp, and the virtual tour (the campus flight on bkgedu.in). */
+   Admissions, call, WhatsApp, and the virtual tour (the campus film on the school website). */
 @Component({
   selector: 'app-quick-bar',
   imports: [RouterLink],
@@ -18,9 +18,15 @@ import { SITE, tourUrl } from '../shared/site';
       <a [href]="site.contact.whatsapp" target="_blank" rel="noopener" data-tip="WhatsApp" aria-label="WhatsApp (opens in a new tab)">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-4A8.5 8.5 0 1 1 8 18.8z" /><path d="M9 8.5c0 3.2 2.8 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2z" /></svg>
       </a>
-      <a class="accent" [href]="tour" target="_blank" rel="noopener" data-tip="Virtual tour" aria-label="Virtual tour of the campus (opens in a new tab)">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="M10 8.8v6.4l5.2-3.2z" /></svg>
-      </a>
+      @if (site.id === 'school') {
+        <a class="accent" routerLink="/about/virtual-tour" data-tip="Virtual tour" aria-label="Virtual tour: the campus film">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="M10 8.8v6.4l5.2-3.2z" /></svg>
+        </a>
+      } @else {
+        <a class="accent" [href]="tour" target="_blank" rel="noopener" data-tip="Virtual tour" aria-label="Virtual tour: the campus film (opens in a new tab)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="M10 8.8v6.4l5.2-3.2z" /></svg>
+        </a>
+      }
     </nav>
   `,
   styles: `

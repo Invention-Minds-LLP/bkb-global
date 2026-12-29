@@ -49,6 +49,16 @@ export class SiteHeader {
     this.openGroup.update((current) => (current === key ? null : key));
   }
 
+  /** Desktop: pointing at another menu closes one that was opened by a click, so only one shows at a time. */
+  protected onGroupHover(key: string): void {
+    if (!this.menuOpen() && this.openGroup() !== null && this.openGroup() !== key) this.openGroup.set(null);
+  }
+
+  /** Desktop: a menu opened by a click closes when the pointer leaves it. */
+  protected onGroupLeave(key: string): void {
+    if (!this.menuOpen() && this.openGroup() === key) this.openGroup.set(null);
+  }
+
   /** Close a desktop dropdown when focus leaves it. */
   protected onGroupFocusOut(event: FocusEvent, key: string): void {
     const next = event.relatedTarget as Node | null;

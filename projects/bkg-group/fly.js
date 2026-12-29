@@ -3,6 +3,18 @@
    intro and the captions fade in and out over the flight. With reduced motion (or no
    JavaScript, or if the frames cannot load) the page stays a plain photo story. */
 (() => {
+  // On the Netlify test address, links to the two websites go to their Netlify test sites.
+  if (location.hostname.endsWith('.netlify.app')) {
+    const test = { 'bkgglobalschool.com': 'bkg-global.netlify.app', 'bkgpucollege.com': 'bkg-global-pu.netlify.app' };
+    document.querySelectorAll('a[href^="https://bkg"]').forEach((a) => {
+      const u = new URL(a.href);
+      if (test[u.hostname]) {
+        u.hostname = test[u.hostname];
+        a.href = u.href;
+      }
+    });
+  }
+
   const bar = document.querySelector('.bar');
   const onBar = () => bar && bar.classList.toggle('solid', window.scrollY > 40);
   addEventListener('scroll', onBar, { passive: true });

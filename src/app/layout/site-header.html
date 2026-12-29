@@ -55,7 +55,7 @@
         @for (g of site.nav; track g.key) {
           @if (g.children) {
             <li class="group" [class.open]="openGroup() === g.key" [class.current]="isCurrent(g)"
-              (focusout)="onGroupFocusOut($event, g.key)">
+              (focusout)="onGroupFocusOut($event, g.key)" (mouseenter)="onGroupHover(g.key)" (mouseleave)="onGroupLeave(g.key)">
               <button type="button" class="top" (click)="toggleGroup(g.key)"
                 [attr.aria-expanded]="openGroup() === g.key" [attr.aria-controls]="'sub-' + g.key">
                 {{ g.label }}
