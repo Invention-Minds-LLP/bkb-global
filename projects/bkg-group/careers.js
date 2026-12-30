@@ -7,7 +7,8 @@
    Sheet columns: Institution | Category | Position | Section | Openings | Status
    A row shows while Openings is above 0 and Status isn't "Closed". If the sheet can't be read,
    the list in the HTML stays. See hosting/README.md. */
-const SHEET_CSV = '';
+const SHEET_CSV =
+  'https://docs.google.com/spreadsheets/d/e/2PACX-1vQedQOlD2AsCF1tTXHH4oxBIQGgBwHaPmK2RkRani4SyGzRXE09DsR-6cyTTx2w0x04gdNb_NIh0ARL/pub?gid=894139438&single=true&output=csv';
 
 (() => {
   const grid = document.querySelector('[data-jobs]');
