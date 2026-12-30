@@ -24,7 +24,7 @@ const SITES = {
     posts: 'projects/pu-college/src/app/pages/blog/posts.ts',
     routes: 'projects/pu-college/src/app/app.routes.ts',
   },
-  group: { static: 'projects/bkg-group', origin: 'https://bkgedu.in' },
+  group: { static: 'projects/bkg-group', origin: 'https://bkgedu.in', pages: ['', 'careers'], formsFrom: 'careers/index.html' },
 };
 
 const wanted = process.argv.slice(2).filter((a) => a in SITES);
@@ -56,11 +56,12 @@ for (const id of ids) {
   fs.rmSync(path.join(out, '_headers'));
 
   fs.writeFileSync(path.join(out, '.htaccess'), htaccess(domain, redirects, headers, !site.static));
-  const urls = site.static ? [''] : sitemapUrls(site);
-  fs.writeFileSync(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\n${site.static ? '' : 'Disallow: /api/\n'}\nSitemap: ${origin}/sitemap.xml\n`);
+  const urls = site.static ? site.pages || [''] : sitemapUrls(site);
+  const hasForms = !site.static || !!site.formsFrom;
+  fs.writeFileSync(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\n${hasForms ? 'Disallow: /api/\n' : ''}\nSitemap: ${origin}/sitemap.xml\n`);
   fs.writeFileSync(path.join(out, 'sitemap.xml'), sitemap(origin, urls));
 
-  if (site.static) {
+  if (!hasForms) {
     zipUp(out, domain);
     console.log(`=== ${domain}: ready in dist/hosting/${domain} (one page, no forms)`);
     continue;
@@ -70,7 +71,7 @@ for (const id of ids) {
   const api = path.join(out, 'api');
   fs.mkdirSync(api, { recursive: true });
   fs.copyFileSync(path.join(root, 'hosting/api/form.php'), path.join(api, 'form.php'));
-  const forms = formsFromIndex(fs.readFileSync(path.join(out, 'index.html'), 'utf8'));
+  const forms = formsFromIndex(fs.readFileSync(path.join(out, site.formsFrom || 'index.html'), 'utf8'));
   fs.writeFileSync(path.join(api, 'forms.json'), JSON.stringify(forms, null, 2));
   fs.writeFileSync(
     path.join(api, '.htaccess'),
@@ -109,13 +110,18 @@ function zipUp(out, domain) {
 }
 
 function formsFromIndex(html) {
+  // Attributes may come in any order; the hidden "form-name" and spam-trap fields aren't data.
   const forms = {};
-  for (const m of html.matchAll(/<form\s+name="([^"]+)"[^>]*>([\s\S]*?)<\/form>/g)) {
-    const names = [...m[2].matchAll(/<(?:input|textarea|select)\b[^>]*\bname="([^"]+)"/g)].map((x) => x[1]);
-    const file = (m[2].match(/<input\b[^>]*type="file"[^>]*name="([^"]+)"/) || [])[1] || null;
-    forms[m[1]] = { fields: names.filter((n) => n !== 'bot-field' && n !== file), file };
+  for (const m of html.matchAll(/<form\b([^>]*)>([\s\S]*?)<\/form>/g)) {
+    const formName = (m[1].match(/\bname="([^"]+)"/) || [])[1];
+    if (!formName) continue;
+    const tags = [...m[2].matchAll(/<(?:input|textarea|select)\b[^>]*>/g)].map((x) => x[0]);
+    const nameOf = (tag) => (tag.match(/\bname="([^"]+)"/) || [])[1];
+    const file = nameOf(tags.find((tag) => /\btype="file"/.test(tag)) || '') || null;
+    const names = tags.map(nameOf).filter((n) => n && n !== 'bot-field' && n !== 'form-name' && n !== file);
+    forms[formName] = { fields: [...new Set(names)], file };
   }
-  if (!Object.keys(forms).length) throw new Error('No hidden forms found in index.html');
+  if (!Object.keys(forms).length) throw new Error('No forms found in the page');
   return forms;
 }
 

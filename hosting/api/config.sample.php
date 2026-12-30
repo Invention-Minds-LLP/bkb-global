@@ -23,6 +23,7 @@ return [
         'admission-enquiry' => 'Campus visit request',
         'contact' => 'Website message',
         'admission-application' => 'Online application',
+        'job-application' => 'Job application',   // bkgedu.in careers page
         'pu-enquiry' => 'PU admission enquiry',
         'pu-contact' => 'Website message',
         'pu-application' => 'PU online application',

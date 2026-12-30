@@ -116,3 +116,23 @@ one tab per form (for example "BKG PU College website – PU online application"
 
 Photos from the application forms are not put in the sheet; the row says the photo is attached to the email.
 If the sheet can't be reached, the website still emails and saves the submission and logs the failure.
+
+## bkgedu.in careers page: vacancies from a Google Sheet
+
+`bkgedu.in/careers/` lists the vacancies and has an online application form (CV as PDF or Word, up to 5 MB).
+Applications are emailed to the recipients in `hosting/group.config.php` (uploaded as `api/config.php`),
+and the CV is attached. A copy of each one is also saved on the server in `bkg-form-submissions/bkgedu.in/`.
+
+The vacancy list can come from a Google Sheet, so the office can update it without a developer:
+
+1. The sheet has these columns: **Institution | Category | Position | Section | Openings | Status**
+   (a template is in `hosting/google-sheet/vacancies-template.csv`).
+   - **Category:** "Teaching" or "Admin & support".
+   - **Section:** e.g. Primary, High School. Rows with the same position are shown on one card.
+   - **Openings:** a row is shown while this is above 0.
+   - **Status:** a row is hidden if this is "Closed", "Filled" or "On hold".
+2. In the sheet, choose **File → Share → Publish to web**, pick the vacancies tab and **Comma-separated values (.csv)**, then **Publish**. Copy the link.
+3. Put the link in `careers.js`, in `const SHEET_CSV = '…';`, and upload `careers.js` again.
+
+The website reads the sheet on every visit. Google refreshes the published copy within about 5 minutes of an edit.
+If the sheet can't be read, the page shows the list that is written into `careers/index.html`.

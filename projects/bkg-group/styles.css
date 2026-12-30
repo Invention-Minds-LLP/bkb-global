@@ -1589,3 +1589,329 @@ h2 {
     height: 40px;
   }
 }
+
+/* ---------- Careers page (careers/index.html) ---------- */
+
+.jobs-hero {
+  padding: clamp(130px, 16vw, 190px) 0 clamp(56px, 7vw, 88px);
+  background:
+    linear-gradient(100deg, rgba(11, 24, 56, 0.96) 0%, rgba(11, 24, 56, 0.86) 55%, rgba(19, 40, 94, 0.7) 100%),
+    url('images/campus/courtyard-sm.webp') center / cover;
+  color: var(--white);
+}
+
+.jobs-hero h1 {
+  max-width: 18ch;
+  margin: 0;
+  font-size: clamp(2.4rem, 5.6vw, 4.2rem);
+  line-height: 1.04;
+  letter-spacing: -0.01em;
+}
+
+.jobs-lede {
+  max-width: 58ch;
+  margin: 20px 0 0;
+  font-size: 1.1875rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.jobs-figures {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 40px;
+  margin: 40px 0 0;
+  padding: 26px 0 0;
+  list-style: none;
+  border-top: 1px solid rgba(201, 162, 76, 0.4);
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.jobs-figures b {
+  display: block;
+  font-size: clamp(2rem, 3.6vw, 2.8rem);
+  line-height: 1;
+  color: var(--gold);
+}
+
+.openings {
+  padding: clamp(64px, 8vw, 104px) 0;
+  background: var(--paper);
+}
+
+.openings-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px 32px;
+  margin-bottom: 32px;
+}
+
+.openings-head h2 {
+  margin: 0;
+  color: var(--navy-deep);
+}
+
+.job-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.job-filter button {
+  min-height: 40px;
+  padding: 8px 18px;
+  border: 1px solid rgba(19, 40, 94, 0.25);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--navy);
+  font: 700 0.9375rem var(--serif);
+  cursor: pointer;
+  transition: background-color 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+
+.job-filter button:hover {
+  border-color: var(--navy);
+}
+
+.job-filter button[aria-pressed='true'] {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--white);
+}
+
+.job-filter button:focus-visible,
+.job-apply:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.job-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.job {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 24px 20px;
+  border-radius: var(--radius-l);
+  background: var(--white);
+  border-top: 3px solid var(--gold);
+  box-shadow: 0 18px 40px -28px rgba(11, 24, 56, 0.4);
+  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+
+.job[hidden] {
+  display: none;
+}
+
+.job:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 24px 44px -26px rgba(11, 24, 56, 0.45);
+}
+
+.job[data-group='pu'] {
+  border-top-color: #6aa6d8;
+}
+
+.job[data-group='staff'] {
+  border-top-color: var(--navy);
+}
+
+.job-org {
+  margin: 0 0 8px;
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-text);
+}
+
+.job h3 {
+  margin: 0 0 14px;
+  font-size: 1.5rem;
+  line-height: 1.15;
+  color: var(--navy-deep);
+}
+
+.job-sections {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+}
+
+.job-sections li {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--paper);
+  font-size: 0.9375rem;
+  color: var(--ink-soft);
+}
+
+.job-sections b {
+  color: var(--navy);
+}
+
+.job-total {
+  margin: auto 0 14px;
+  color: var(--ink-soft);
+}
+
+.job-total b {
+  font-size: 1.25rem;
+  color: var(--navy-deep);
+}
+
+.job-apply {
+  align-self: flex-start;
+  color: var(--navy);
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 2px solid var(--gold);
+}
+
+.job-apply span {
+  display: inline-block;
+  transition: transform 0.3s var(--ease);
+}
+
+.job-apply:hover span {
+  transform: translateX(4px);
+}
+
+.jobs-empty {
+  margin: 0;
+  padding: 24px;
+  border-radius: var(--radius-l);
+  background: var(--white);
+  color: var(--ink-soft);
+}
+
+.apply {
+  padding: clamp(64px, 8vw, 104px) 0;
+  background: var(--navy-deep);
+  color: var(--white);
+}
+
+.apply-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 40px clamp(32px, 5vw, 72px);
+  align-items: start;
+}
+
+.apply h2 {
+  margin: 0;
+  color: var(--white);
+}
+
+.apply-intro p:not(.eyebrow) {
+  margin: 16px 0 0;
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.apply-intro a {
+  color: var(--gold-light);
+  font-weight: 700;
+}
+
+.apply-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 20px;
+  padding: clamp(22px, 3vw, 34px);
+  border-radius: var(--radius-l);
+  background: var(--white);
+  color: var(--ink);
+}
+
+.apply-form .field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.apply-form .full {
+  grid-column: 1 / -1;
+}
+
+.apply-form label {
+  font-weight: 700;
+  font-size: 0.9375rem;
+  color: var(--navy-deep);
+}
+
+.apply-form label span {
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+
+.apply-form input,
+.apply-form select,
+.apply-form textarea {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid #c8cddb;
+  border-radius: 8px;
+  background: var(--white);
+  font: 1rem var(--serif);
+  color: var(--ink);
+}
+
+.apply-form input[type='file'] {
+  padding: 9px;
+  background: var(--paper);
+}
+
+.apply-form input:focus-visible,
+.apply-form select:focus-visible,
+.apply-form textarea:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 1px;
+  border-color: var(--navy);
+}
+
+.apply-send {
+  flex-direction: row !important;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 20px !important;
+}
+
+.apply-send .btn {
+  border: 0;
+  cursor: pointer;
+}
+
+.apply-send .btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.apply-status {
+  margin: 0;
+  font-weight: 700;
+  color: #1d6b3a;
+}
+
+.apply-status.bad {
+  color: #a3261b;
+}
+
+@media (max-width: 900px) {
+  .apply-inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .apply-form {
+    grid-template-columns: 1fr;
+  }
+}

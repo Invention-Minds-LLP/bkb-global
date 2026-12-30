@@ -112,29 +112,46 @@ if (count($filled) < 2) {
 
 $id = date('Ymd-His') . '-' . bin2hex(random_bytes(3));
 
-/* Optional photo (online application): JPG, PNG or WebP up to 5 MB. */
+/* Optional file: a photo (online application: JPG, PNG or WebP) or a CV (job application: PDF or Word), up to 5 MB. */
 $attachment = null;
 if (!empty($form['file'])) {
+    $isCv = $form['file'] === 'cv';
+    $what = $isCv ? 'CV' : 'photo';
     $f = $_FILES[$form['file']] ?? null;
     if ($f && ($f['error'] ?? UPLOAD_ERR_NO_FILE) !== UPLOAD_ERR_NO_FILE) {
         if ($f['error'] !== UPLOAD_ERR_OK || $f['size'] > 5 * 1024 * 1024) {
-            fail(400, 'The photo could not be uploaded. Please use a JPG or PNG under 2 MB.');
+            fail(400, $isCv ? 'The CV could not be uploaded. Please use a PDF or Word file under 5 MB.' : 'The photo could not be uploaded. Please use a JPG or PNG under 2 MB.');
         }
-        $info = @getimagesize($f['tmp_name']);
-        $types = [IMAGETYPE_JPEG => 'jpg', IMAGETYPE_PNG => 'png', IMAGETYPE_WEBP => 'webp'];
-        if (!$info || !isset($types[$info[2]])) {
-            fail(400, 'The photo must be a JPG, PNG or WebP image.');
+        if ($isCv) {
+            /* Check the file's first bytes, not just its name. */
+            $head = (string) @file_get_contents($f['tmp_name'], false, null, 0, 8);
+            $name = strtolower((string) ($f['name'] ?? ''));
+            if (strncmp($head, '%PDF', 4) === 0) {
+                [$ext, $mime] = ['pdf', 'application/pdf'];
+            } elseif (strncmp($head, "PK\x03\x04", 4) === 0 && substr($name, -5) === '.docx') {
+                [$ext, $mime] = ['docx', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'];
+            } elseif (strncmp($head, "\xD0\xCF\x11\xE0", 4) === 0 && substr($name, -4) === '.doc') {
+                [$ext, $mime] = ['doc', 'application/msword'];
+            } else {
+                fail(400, 'The CV must be a PDF or Word (.doc, .docx) file.');
+            }
+        } else {
+            $info = @getimagesize($f['tmp_name']);
+            $types = [IMAGETYPE_JPEG => 'jpg', IMAGETYPE_PNG => 'png', IMAGETYPE_WEBP => 'webp'];
+            if (!$info || !isset($types[$info[2]])) {
+                fail(400, 'The photo must be a JPG, PNG or WebP image.');
+            }
+            [$ext, $mime] = [$types[$info[2]], $info['mime']];
         }
-        $ext = $types[$info[2]];
-        $dir = $storage . '/' . $formName . '-photos';
+        $dir = $storage . '/' . $formName . ($isCv ? '-cvs' : '-photos');
         if (!is_dir($dir)) {
             @mkdir($dir, 0750, true);
         }
         $path = $dir . '/' . $id . '.' . $ext;
         if (!move_uploaded_file($f['tmp_name'], $path)) {
-            fail(500, 'The photo could not be saved.');
+            fail(500, 'The ' . $what . ' could not be saved.');
         }
-        $attachment = ['path' => $path, 'name' => 'photo-' . $id . '.' . $ext, 'type' => $info['mime']];
+        $attachment = ['path' => $path, 'name' => ($isCv ? 'cv-' : 'photo-') . $id . '.' . $ext, 'type' => $mime];
         $values[$form['file']] = basename($path);
     }
 }
@@ -190,7 +207,7 @@ $sheet = $config['google_sheet'] ?? [];
 if (!empty($sheet['url'])) {
     $sheetValues = $values;
     if (!empty($form['file']) && array_key_exists($form['file'], $sheetValues)) {
-        $sheetValues[$form['file']] = $attachment ? 'Photo attached to the email (' . $attachment['name'] . ')' : '';
+        $sheetValues[$form['file']] = $attachment ? (($form['file'] === 'cv' ? 'CV' : 'Photo') . ' attached to the email (' . $attachment['name'] . ')') : '';
     }
     $titleOf = $config['form_titles'][$formName] ?? $formName;
     $ok = bkg_post_json((string) $sheet['url'], [
