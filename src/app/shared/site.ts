@@ -25,6 +25,19 @@ export interface Phone {
   href: string;
 }
 
+export interface SocialLink {
+  label: string;
+  icon: 'facebook' | 'instagram' | 'youtube' | 'linkedin' | 'x';
+  url: string;
+}
+
+/** The BKG Group's own accounts: the same on all three websites. */
+export const GROUP_SOCIAL: SocialLink[] = [
+  { label: 'YouTube', icon: 'youtube', url: 'https://www.youtube.com/@bkgglobalschoolsandur3669' },
+  { label: 'LinkedIn', icon: 'linkedin', url: 'https://www.linkedin.com/company/bkg-group-of-institutions/' },
+  { label: 'X', icon: 'x', url: 'https://x.com/bkg_groups' },
+];
+
 export interface Campus {
   /** Short name in the campus switcher. */
   label: string;
@@ -54,6 +67,8 @@ export interface SiteConfig {
     maps: string;
     /** WhatsApp chat link for the side contact bar. */
     whatsapp: string;
+    /** Social accounts, shown as icons in the footer. */
+    social: SocialLink[];
   };
   /** Closing band at the end of inner pages. */
   cta: {

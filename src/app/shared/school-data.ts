@@ -29,7 +29,8 @@ export const CONTACT = {
   phone2: { label: '094826 84477', href: 'tel:+919482684477' },
   email: { label: 'info@bkgglobalschool.com', href: 'mailto:info@bkgglobalschool.com' },
   whatsapp: 'https://api.whatsapp.com/send?phone=919482684477',
-  facebook: 'https://www.facebook.com/Bkgglobalschool/',
+  facebook: 'https://www.facebook.com/Bkgglobalschool',
+  instagram: 'https://www.instagram.com/bkg_global_school_83o975/',
   address: ['Ballari Road, Krishna Nagar', 'Sandur-583119, Ballari District', 'Karnataka'],
   maps: 'https://www.google.com/maps/search/?api=1&query=BKG+Global+School+Sandur',
 };

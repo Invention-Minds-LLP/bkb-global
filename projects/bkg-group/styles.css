@@ -1266,6 +1266,56 @@ h2 {
   text-decoration: underline;
 }
 
+.foot-social,
+.foot-social ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.foot-social {
+  gap: 10px 22px;
+}
+
+.soc-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.soc-group > span {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.foot-social a {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(201, 162, 76, 0.55);
+  border-radius: 50%;
+  color: var(--gold);
+  transition: background-color 0.25s var(--ease), color 0.25s var(--ease), transform 0.25s var(--ease);
+}
+
+.foot-social a:hover,
+.foot-social a:focus-visible {
+  background: var(--gold);
+  color: var(--navy-deep);
+  transform: translateY(-2px);
+}
+
+.foot-social a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
 .legal {
   flex-basis: 100%;
   margin: 10px 0 0;

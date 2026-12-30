@@ -14,8 +14,8 @@ export const PU_CONTACT = {
   address: ['Ballari Road, Krishna Nagar', 'Sandur-583119, Ballari District', 'Karnataka'],
   maps: 'https://www.google.com/maps/search/?api=1&query=BKG+PU+College+Sandur',
   hours: 'Monday to Saturday',
-  facebook: 'https://www.facebook.com/BKGPUC',
-  instagram: 'https://www.instagram.com/bkg_pu_college_cc0396/',
+  facebook: 'https://www.facebook.com/profile.php?id=100092441900091',
+  instagram: 'https://www.instagram.com/bkg_pu_college/',
   /** Admissions desk in Bengaluru, from the 2025 flyers. */
   cityOffice: {
     name: 'Corporate office, Bengaluru',

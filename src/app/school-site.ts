@@ -1,6 +1,6 @@
 import { NAV } from './layout/nav';
 import { CONTACT } from './shared/school-data';
-import { SiteConfig, campuses } from './shared/site';
+import { GROUP_SOCIAL, SiteConfig, campuses } from './shared/site';
 
 /* BKG Global School: values for the shared header, footer, closing band, forms and SEO. */
 export const SCHOOL_SITE: SiteConfig = {
@@ -22,6 +22,11 @@ export const SCHOOL_SITE: SiteConfig = {
     address: CONTACT.address,
     maps: CONTACT.maps,
     whatsapp: CONTACT.whatsapp,
+    social: [
+      { label: 'Facebook', icon: 'facebook', url: CONTACT.facebook },
+      { label: 'Instagram', icon: 'instagram', url: CONTACT.instagram },
+      ...GROUP_SOCIAL,
+    ],
   },
   cta: {
     eyebrow: 'Admissions 2027–28',

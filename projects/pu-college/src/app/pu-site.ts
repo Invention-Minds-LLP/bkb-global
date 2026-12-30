@@ -1,4 +1,4 @@
-import { SiteConfig, campuses } from '../../../../src/app/shared/site';
+import { GROUP_SOCIAL, SiteConfig, campuses } from '../../../../src/app/shared/site';
 import { POSTS } from './pages/blog/posts';
 import { ADMISSION_YEAR, PU_CONTACT } from './pu-data';
 
@@ -46,6 +46,11 @@ export const PU_SITE: SiteConfig = {
     maps: PU_CONTACT.maps,
     // The college lists no WhatsApp number of its own; the group's admissions WhatsApp is used.
     whatsapp: 'https://api.whatsapp.com/send?phone=919482684477',
+    social: [
+      { label: 'Facebook', icon: 'facebook', url: PU_CONTACT.facebook },
+      { label: 'Instagram', icon: 'instagram', url: PU_CONTACT.instagram },
+      ...GROUP_SOCIAL,
+    ],
   },
   cta: {
     eyebrow: `Admissions ${ADMISSION_YEAR}`,
