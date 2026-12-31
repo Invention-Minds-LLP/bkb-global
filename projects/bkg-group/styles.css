@@ -1965,3 +1965,141 @@ h2 {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------- Careers: the application popup ---------- */
+.apply:has(.apply-cta) {
+  padding: clamp(48px, 6vw, 80px) 0;
+}
+
+.apply:has(.apply-cta) .apply-inner {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+}
+
+.apply:has(.apply-cta) .apply-intro {
+  max-width: 680px;
+}
+
+.apply-cta .btn {
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .apply:has(.apply-cta) .apply-inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+.apply-dialog {
+  width: min(760px, calc(100vw - 32px));
+  max-height: calc(100dvh - 48px);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-l);
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: 0 30px 80px rgba(6, 16, 46, 0.45);
+  overflow: hidden;
+}
+
+.apply-dialog[open] {
+  display: flex;
+  flex-direction: column;
+  animation: apply-in 0.32s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.apply-dialog::backdrop {
+  background: rgba(6, 16, 46, 0.62);
+  backdrop-filter: blur(4px);
+}
+
+.apply-dialog[open]::backdrop {
+  animation: apply-fade 0.32s ease;
+}
+
+html:has(.apply-dialog[open]) {
+  overflow: hidden;
+}
+
+@keyframes apply-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.98);
+  }
+}
+
+@keyframes apply-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+.apply-dialog-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: clamp(20px, 3vw, 28px) clamp(22px, 3vw, 34px);
+  background: var(--navy-deep);
+  color: var(--white);
+}
+
+.apply-dialog-head .eyebrow {
+  margin: 0 0 6px;
+}
+
+.apply-dialog-head h2 {
+  margin: 0;
+  color: var(--white);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.apply-close {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--white);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.apply-close:hover,
+.apply-close:focus-visible {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--navy-deep);
+  outline: none;
+}
+
+.apply-dialog-body {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.apply-dialog .apply-form {
+  border-radius: 0;
+}
+
+@media (max-width: 560px) {
+  .apply-dialog {
+    width: 100vw;
+    max-width: 100vw;
+    height: 100dvh;
+    max-height: 100dvh;
+    border-radius: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .apply-dialog[open],
+  .apply-dialog[open]::backdrop {
+    animation: none;
+  }
+}

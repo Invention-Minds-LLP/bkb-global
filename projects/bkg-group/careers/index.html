@@ -15,9 +15,9 @@
     <link rel="icon" href="/favicon.ico?v=4" sizes="any" />
     <link rel="icon" type="image/png" href="/images/favicon-32.png?v=4" />
     <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=4" />
-    <link rel="stylesheet" href="/styles.css?v=202612301630" />
+    <link rel="stylesheet" href="/styles.css?v=202612311200" />
     <script src="/fly.js?v=202612291730" defer></script>
-    <script src="/careers.js?v=202612301500" defer></script>
+    <script src="/careers.js?v=202612311200" defer></script>
   </head>
   <body class="careers-page">
     <a class="skip" href="#openings">Skip to the vacancies</a>
@@ -38,7 +38,7 @@
       <section class="jobs-hero" aria-labelledby="jobs-title">
         <div class="wrap">
           <p class="eyebrow">Careers · Academic year 2027–28</p>
-          <h1 id="jobs-title">Your talent, our pride: careers at BKG</h1>
+          <h1 id="jobs-title">Right talent. Right platform. That’s BKG.</h1>
           <p class="jobs-lede">BKG Global School (CBSE, Pre-KG to Class X) and BKG PU College share one residential campus below the Sandur hills. We are looking for teachers and staff to join us for the 2027–28 academic year.</p>
           <ul class="jobs-figures" aria-label="Open positions">
             <li><b data-total>25</b> openings</li>
@@ -160,88 +160,105 @@
         </div>
       </section>
 
-      <section class="apply" id="apply" aria-labelledby="apply-title">
+      <section class="apply" aria-labelledby="apply-title">
         <div class="wrap apply-inner">
           <div class="apply-intro">
             <p class="eyebrow">Apply online</p>
-            <h2 id="apply-title">Send us your application</h2>
-            <p>Choose the position, fill in your details and attach your CV. Our team reads every application and will contact shortlisted candidates by phone or email.</p>
+            <h2 id="apply-title">Don’t see your role? Apply anyway</h2>
+            <p>Choose a position, or “Other / future openings”, fill in your details and attach your CV. Our team reads every application and will contact shortlisted candidates by phone or email.</p>
             <p class="apply-note">Questions? Call <a href="tel:+918395260477">08395-260477</a>.</p>
           </div>
-          <form class="apply-form" name="job-application" method="post" action="/api/form.php" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" data-apply>
-            <input type="hidden" name="form-name" value="job-application" />
-            <p class="visually-hidden"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
-            <div class="field full">
-              <label for="f-position">Position applied for</label>
-              <select id="f-position" name="position" required>
-                <option value="">Choose a position</option>
-                  <option>English Teacher – BKG Global School</option>
-                  <option>Hindi Teacher – BKG Global School</option>
-                  <option>Sanskrit Teacher – BKG Global School</option>
-                  <option>Mathematics Teacher – BKG Global School</option>
-                  <option>Science Teacher – BKG Global School</option>
-                  <option>Mother Teacher – BKG Global School</option>
-                  <option>Associate Teacher – BKG Global School</option>
-                  <option>AI Teacher – BKG Global School</option>
-                  <option>Librarian – BKG Global School</option>
-                  <option>Music Teacher – BKG Global School</option>
-                  <option>Senior Mathematics Faculty – BKG PU College</option>
-                  <option>DTP Operator – BKG PU College</option>
-                  <option>Hostel Warden (Girls) – BKG PU College</option>
-                  <option>Marketing Executive – BKG Global School</option>
-                  <option>Other / future openings</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="f-name">Full name</label>
-              <input id="f-name" name="name" autocomplete="name" required />
-            </div>
-            <div class="field">
-              <label for="f-phone">Mobile number</label>
-              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9+ ()-]{10,15}" required />
-            </div>
-            <div class="field">
-              <label for="f-email">Email</label>
-              <input id="f-email" name="email" type="email" autocomplete="email" required />
-            </div>
-            <div class="field">
-              <label for="f-city">Current city</label>
-              <input id="f-city" name="city" autocomplete="address-level2" />
-            </div>
-            <div class="field">
-              <label for="f-qualification">Highest qualification</label>
-              <input id="f-qualification" name="qualification" placeholder="e.g. M.Sc., B.Ed." required />
-            </div>
-            <div class="field">
-              <label for="f-experience">Teaching / work experience</label>
-              <select id="f-experience" name="experience" required>
-                <option value="">Choose</option>
-                <option>Fresher</option>
-                <option>Less than 2 years</option>
-                <option>2–5 years</option>
-                <option>5–10 years</option>
-                <option>More than 10 years</option>
-              </select>
-            </div>
-            <div class="field full">
-              <label for="f-current">Current school or employer <span>(optional)</span></label>
-              <input id="f-current" name="currentEmployer" />
-            </div>
-            <div class="field full">
-              <label for="f-message">A few words about you <span>(optional)</span></label>
-              <textarea id="f-message" name="message" rows="4"></textarea>
-            </div>
-            <div class="field full">
-              <label for="f-cv">Your CV <span>(PDF or Word, up to 5 MB)</span></label>
-              <input id="f-cv" name="cv" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required />
-            </div>
-            <div class="field full apply-send">
-              <button class="btn btn-gold" type="submit">Submit application <span aria-hidden="true">→</span></button>
-              <p class="apply-status" role="status" aria-live="polite" data-status></p>
-            </div>
-          </form>
+          <div class="apply-cta">
+            <a class="btn btn-gold" href="#apply" data-open-apply>Send your application <span aria-hidden="true">→</span></a>
+          </div>
         </div>
       </section>
+
+      <dialog class="apply-dialog" id="apply" aria-labelledby="apply-dialog-title">
+        <div class="apply-dialog-head">
+          <div>
+            <p class="eyebrow">Careers at BKG · 2027–28</p>
+            <h2 id="apply-dialog-title">Send us your application</h2>
+          </div>
+          <button class="apply-close" type="button" data-close-apply aria-label="Close the application form">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <div class="apply-dialog-body">
+              <form class="apply-form" name="job-application" method="post" action="/api/form.php" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" data-apply>
+                <input type="hidden" name="form-name" value="job-application" />
+                <p class="visually-hidden"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+                <div class="field full">
+                  <label for="f-position">Position applied for</label>
+                  <select id="f-position" name="position" required>
+                    <option value="">Choose a position</option>
+                      <option>English Teacher – BKG Global School</option>
+                      <option>Hindi Teacher – BKG Global School</option>
+                      <option>Sanskrit Teacher – BKG Global School</option>
+                      <option>Mathematics Teacher – BKG Global School</option>
+                      <option>Science Teacher – BKG Global School</option>
+                      <option>Mother Teacher – BKG Global School</option>
+                      <option>Associate Teacher – BKG Global School</option>
+                      <option>AI Teacher – BKG Global School</option>
+                      <option>Librarian – BKG Global School</option>
+                      <option>Music Teacher – BKG Global School</option>
+                      <option>Senior Mathematics Faculty – BKG PU College</option>
+                      <option>DTP Operator – BKG PU College</option>
+                      <option>Hostel Warden (Girls) – BKG PU College</option>
+                      <option>Marketing Executive – BKG Global School</option>
+                      <option>Other / future openings</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="f-name">Full name</label>
+                  <input id="f-name" name="name" autocomplete="name" required />
+                </div>
+                <div class="field">
+                  <label for="f-phone">Mobile number</label>
+                  <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9+ ()-]{10,15}" required />
+                </div>
+                <div class="field">
+                  <label for="f-email">Email</label>
+                  <input id="f-email" name="email" type="email" autocomplete="email" required />
+                </div>
+                <div class="field">
+                  <label for="f-city">Current city</label>
+                  <input id="f-city" name="city" autocomplete="address-level2" />
+                </div>
+                <div class="field">
+                  <label for="f-qualification">Highest qualification</label>
+                  <input id="f-qualification" name="qualification" placeholder="e.g. M.Sc., B.Ed." required />
+                </div>
+                <div class="field">
+                  <label for="f-experience">Teaching / work experience</label>
+                  <select id="f-experience" name="experience" required>
+                    <option value="">Choose</option>
+                    <option>Fresher</option>
+                    <option>Less than 2 years</option>
+                    <option>2–5 years</option>
+                    <option>5–10 years</option>
+                    <option>More than 10 years</option>
+                  </select>
+                </div>
+                <div class="field full">
+                  <label for="f-current">Current school or employer <span>(optional)</span></label>
+                  <input id="f-current" name="currentEmployer" />
+                </div>
+                <div class="field full">
+                  <label for="f-message">A few words about you <span>(optional)</span></label>
+                  <textarea id="f-message" name="message" rows="4"></textarea>
+                </div>
+                <div class="field full">
+                  <label for="f-cv">Your CV <span>(PDF or Word, up to 5 MB)</span></label>
+                  <input id="f-cv" name="cv" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required />
+                </div>
+                <div class="field full apply-send">
+                  <button class="btn btn-gold" type="submit">Submit application <span aria-hidden="true">→</span></button>
+                  <p class="apply-status" role="status" aria-live="polite" data-status></p>
+                </div>
+              </form>
+        </div>
+      </dialog>
     </main>
 
     <footer class="foot">

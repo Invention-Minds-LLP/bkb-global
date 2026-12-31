@@ -17,6 +17,10 @@ const SHEET_CSV =
   const form = document.querySelector('[data-apply]');
   const status = document.querySelector('[data-status]');
   let filter = 'all';
+  const say = (text, bad) => {
+    status.textContent = text;
+    status.classList.toggle('bad', !!bad);
+  };
 
   /* ---------- Filter ---------- */
   const applyFilter = () => {
@@ -36,14 +40,37 @@ const SHEET_CSV =
     }),
   );
 
-  /* ---------- "Apply" on a vacancy picks it in the form ---------- */
-  grid.addEventListener('click', (ev) => {
-    const a = ev.target.closest('.job-apply');
-    if (!a) return;
-    const want = a.dataset.position;
-    const opt = [...select.options].find((o) => o.value === want || o.text === want);
-    if (opt) select.value = opt.value || opt.text;
+  /* ---------- The application popup ---------- */
+  const dialog = document.getElementById('apply');
+  let opener = null;
+  const openApply = (position, from) => {
+    if (position) {
+      const opt = [...select.options].find((o) => o.value === position || o.text === position);
+      if (opt) select.value = opt.value || opt.text;
+    }
+    say('');
+    opener = from || null;
+    if (!dialog.open) dialog.showModal();
+    (position && select.value ? form.elements.name : select).focus();
+  };
+  const closeApply = () => dialog.open && dialog.close();
+  dialog.addEventListener('close', () => {
+    if (location.hash === '#apply') history.replaceState(null, '', location.pathname + location.search);
+    opener?.focus();
   });
+  /* Every "Apply" link on the page (header, vacancy cards, the band below the list) opens the popup. */
+  document.addEventListener('click', (ev) => {
+    const a = ev.target.closest('a[href="#apply"]');
+    if (!a) return;
+    ev.preventDefault();
+    openApply(a.dataset.position, a);
+  });
+  dialog.querySelector('[data-close-apply]').addEventListener('click', closeApply);
+  /* A click on the dimmed area outside the panel closes it. */
+  dialog.addEventListener('click', (ev) => {
+    if (ev.target === dialog) closeApply();
+  });
+  if (location.hash === '#apply') openApply();
 
   /* ---------- Vacancies from the Google Sheet ---------- */
   const parseCsv = (text) => {
@@ -149,10 +176,6 @@ const SHEET_CSV =
 
   /* ---------- The application form ---------- */
   const endpoint = location.hostname.endsWith('.netlify.app') ? '/' : '/api/form.php';
-  const say = (text, bad) => {
-    status.textContent = text;
-    status.classList.toggle('bad', !!bad);
-  };
   form.addEventListener('submit', async (ev) => {
     ev.preventDefault();
     const cv = form.elements.cv.files[0];
